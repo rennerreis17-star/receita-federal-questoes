@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-03",
+ "titulo": "Questões do dia 03/12/2026",
+ "questoes": [
+  {
+   "id": "20261203-001",
+   "m": "port",
+   "r": "Colocação pronominal",
+   "e": "Assinale a frase em que a colocação do pronome oblíquo átono está de acordo com a norma-padrão.",
+   "a": [
+    "Não falaram-me sobre o novo prazo.",
+    "Me informaram que o edital foi publicado.",
+    "Quem lhe entregou o relatório de fiscalização?",
+    "Tudo esclareceu-se após a reunião.",
+    "Os fiscais haviam informado-me do resultado."
+   ],
+   "c": 2,
+   "x": "Palavras atrativas exigem próclise: pronomes interrogativos (quem), negação (não), pronomes indefinidos (tudo) e certos advérbios. Por isso “Quem lhe entregou” está correto. Correções: “Não me falaram”; “Tudo se esclareceu”; no início do período a norma-padrão pede ênclise (“Informaram-me”); e não se usa ênclise ao particípio (“me haviam informado” ou “haviam-me informado”).",
+   "f": "Norma-padrão: próclise obrigatória com palavras atrativas; vedadas a próclise no início do período e a ênclise ao particípio."
+  },
+  {
+   "id": "20261203-002",
+   "m": "ingl",
+   "r": "Modais",
+   "e": "In the sentence “Taxpayers must file the annual return by April 30”, the modal verb “must” expresses:",
+   "a": [
+    "possibility",
+    "obligation",
+    "ability",
+    "suggestion",
+    "permission"
+   ],
+   "c": 1,
+   "x": "“Must” expressa obrigação ou necessidade forte, típica de prazos legais: o contribuinte é obrigado a entregar a declaração. “May” e “might” indicam possibilidade ou permissão, “can” indica capacidade e “should” indica conselho ou sugestão, sem a mesma força.",
+   "f": "Modal verbs: must (obrigação), should (conselho), may (permissão/possibilidade), can (capacidade)."
+  },
+  {
+   "id": "20261203-003",
+   "m": "rlm",
+   "r": "Teorema de Bayes",
+   "e": "Em uma fiscalização, 10% das declarações têm irregularidade. Um sistema sinaliza 90% das declarações irregulares e, por engano, também sinaliza 20% das regulares. Escolhendo-se ao acaso uma declaração sinalizada, a probabilidade de ela ser irregular é:",
+   "a": [
+    "90%",
+    "10%",
+    "9%",
+    "27%",
+    "cerca de 33%"
+   ],
+   "c": 4,
+   "x": "P(sinalizada) = 0,10 × 0,90 + 0,90 × 0,20 = 0,09 + 0,18 = 0,27. P(irregular | sinalizada) = 0,09 ÷ 0,27 = 1/3 ≈ 33%. Responder 90% confunde com a probabilidade inversa (sinalizar, dado que é irregular); 9% é só a interseção, sem dividir pelo total de sinalizadas; 27% é o total de sinalizadas.",
+   "f": "Teorema de Bayes: P(A|B) = P(B|A) × P(A) ÷ P(B)."
+  },
+  {
+   "id": "20261203-004",
+   "m": "const",
+   "r": "Nacionalidade",
+   "e": "Segundo a Constituição Federal, é cargo privativo de brasileiro nato:",
+   "a": [
+    "Ministro do Supremo Tribunal Federal",
+    "Senador da República",
+    "Ministro do Superior Tribunal de Justiça",
+    "Governador de Estado",
+    "Ministro de Estado da Fazenda"
+   ],
+   "c": 0,
+   "x": "O art. 12, §3º, lista os cargos privativos de brasileiro nato: Presidente e Vice-Presidente da República, Presidente da Câmara, Presidente do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa. Senador e Governador podem ser naturalizados (o nato só é exigido para presidir o Senado); STJ não está no rol; entre os Ministros de Estado, só o da Defesa.",
+   "f": "CF/88, art. 12, §3º."
+  },
+  {
+   "id": "20261203-005",
+   "m": "adm",
+   "r": "Improbidade administrativa",
+   "e": "Após a Lei 14.230/2021, para a configuração de ato de improbidade administrativa exige-se:",
+   "a": [
+    "culpa grave, em todas as modalidades",
+    "apenas o dano ao erário, independentemente de elemento subjetivo",
+    "dolo no enriquecimento ilícito e culpa no dano ao erário",
+    "dolo, em todas as modalidades",
+    "a mera voluntariedade do agente"
+   ],
+   "c": 3,
+   "x": "A Lei 14.230/2021 alterou a Lei 8.429/1992 e passou a exigir dolo para todas as modalidades: enriquecimento ilícito, dano ao erário e violação de princípios. Acabou a improbidade culposa, que antes existia para o dano ao erário. A lei diz expressamente que a mera voluntariedade do agente não basta: é preciso a vontade livre e consciente de alcançar o resultado ilícito.",
+   "f": "Lei 8.429/1992, art. 1º, §§1º e 2º, com redação da Lei 14.230/2021."
+  },
+  {
+   "id": "20261203-006",
+   "m": "eco",
+   "r": "Estruturas de mercado",
+   "e": "Em concorrência perfeita, no equilíbrio de longo prazo, as firmas:",
+   "a": [
+    "obtêm lucro econômico positivo.",
+    "fixam o preço acima do custo marginal.",
+    "enfrentam curva de demanda negativamente inclinada.",
+    "obtêm lucro econômico nulo, com preço igual ao custo médio mínimo.",
+    "diferenciam seus produtos para conquistar clientes."
+   ],
+   "c": 3,
+   "x": "Com livre entrada e saída, lucros extraordinários atraem novas firmas até desaparecerem: no longo prazo, P = CMg = CMe mínimo e o lucro econômico é zero (lucro normal). Cada firma é tomadora de preço e enfrenta demanda horizontal, por isso não fixa preço acima do custo marginal. Diferenciação de produto é típica da concorrência monopolística.",
+   "f": "Teoria microeconômica das estruturas de mercado: equilíbrio de longo prazo em concorrência perfeita."
+  },
+  {
+   "id": "20261203-007",
+   "m": "agp",
+   "r": "Gestão por competências",
+   "e": "Na gestão por competências, a lacuna (gap) de competências corresponde à diferença entre:",
+   "a": [
+    "as competências necessárias para alcançar os objetivos e as já existentes na organização",
+    "o salário pago e a produtividade do servidor",
+    "as metas institucionais e o orçamento disponível",
+    "o número de cargos vagos e de cargos ocupados",
+    "o desempenho de dois servidores da mesma equipe"
+   ],
+   "c": 0,
+   "x": "O mapeamento de competências identifica o que a estratégia exige e compara com o que a organização já possui. A diferença é a lacuna, que orienta capacitação, seleção e alocação de pessoas. As demais alternativas tratam de remuneração, orçamento, quadro de pessoal ou comparação individual, e não de competências.",
+   "f": "Modelo de gestão por competências; Decreto 9.991/2019 (Política Nacional de Desenvolvimento de Pessoas)."
+  },
+  {
+   "id": "20261203-008",
+   "m": "dados",
+   "r": "Qualidade de dados",
+   "e": "Um cadastro de contribuintes apresenta o mesmo CPF registrado duas vezes, cada registro com um endereço diferente. As dimensões de qualidade de dados mais diretamente afetadas são:",
+   "a": [
+    "volume e velocidade",
+    "disponibilidade e latência",
+    "unicidade e consistência",
+    "granularidade e variedade",
+    "criptografia e anonimização"
+   ],
+   "c": 2,
+   "x": "Unicidade: cada entidade deve aparecer uma única vez, e o CPF duplicado viola isso. Consistência: o mesmo dado não pode ter valores conflitantes, e dois endereços para o mesmo contribuinte violam isso. Volume, velocidade e variedade são características do big data; disponibilidade e latência são de infraestrutura; criptografia e anonimização são de segurança e privacidade.",
+   "f": "Dimensões de qualidade de dados: completude, unicidade, consistência, validade, exatidão e atualidade."
+  },
+  {
+   "id": "20261203-009",
+   "m": "cont",
+   "r": "Impairment",
+   "e": "Um equipamento tem valor contábil de R$ 500.000. Seu valor justo líquido de despesas de venda é R$ 380.000 e seu valor em uso é R$ 420.000. Pelo CPC 01, a perda por redução ao valor recuperável é de:",
+   "a": [
+    "R$ 120.000",
+    "R$ 0",
+    "R$ 20.000",
+    "R$ 40.000",
+    "R$ 80.000"
+   ],
+   "c": 4,
+   "x": "Valor recuperável = o MAIOR entre valor justo líquido (380.000) e valor em uso (420.000) = 420.000. Perda = 500.000 − 420.000 = 80.000. Usar o menor valor daria 120.000, erro comum. Se o valor recuperável fosse maior que o contábil, não haveria perda a reconhecer.",
+   "f": "CPC 01 (R1): valor recuperável = maior entre o valor justo líquido de despesas de venda e o valor em uso."
+  },
+  {
+   "id": "20261203-010",
+   "m": "aud",
+   "r": "Materialidade",
+   "e": "Sobre materialidade na auditoria de demonstrações contábeis, é correto afirmar:",
+   "a": [
+    "É fixada por norma em 5% do lucro antes dos tributos.",
+    "É definida por julgamento profissional; distorções são relevantes se puderem influenciar as decisões econômicas dos usuários.",
+    "Considera apenas aspectos quantitativos.",
+    "Uma vez definida no planejamento, não pode ser revista.",
+    "Equivale ao risco de detecção aceitável."
+   ],
+   "c": 1,
+   "x": "A materialidade depende do julgamento profissional do auditor. Costuma partir de um percentual de um referencial (lucro, receita, ativo), mas nenhuma norma fixa esse percentual. Considera aspectos quantitativos e qualitativos, como a natureza da distorção, e deve ser revista se surgirem informações novas durante o trabalho. Risco de detecção é outro conceito.",
+   "f": "NBC TA 320: materialidade no planejamento e na execução da auditoria."
+  },
+  {
+   "id": "20261203-011",
+   "m": "trib",
+   "r": "Prescrição",
+   "e": "Constituído definitivamente o crédito tributário, a ação para a sua cobrança prescreve em:",
+   "a": [
+    "10 anos",
+    "5 anos, contados da constituição definitiva",
+    "5 anos, contados da ocorrência do fato gerador",
+    "3 anos",
+    "20 anos"
+   ],
+   "c": 1,
+   "x": "Pelo art. 174 do CTN, a prescrição (prazo para cobrar) é de 5 anos contados da constituição definitiva do crédito. Não confunda com a decadência (prazo para constituir o crédito pelo lançamento), também de 5 anos, mas contada do fato gerador no lançamento por homologação (art. 150, §4º) ou do primeiro dia do exercício seguinte (art. 173, I).",
+   "f": "CTN, arts. 150, §4º, 173 e 174."
+  },
+  {
+   "id": "20261203-012",
+   "m": "prev",
+   "r": "Dependentes",
+   "e": "São dependentes de primeira classe do segurado do Regime Geral de Previdência Social, entre outros:",
+   "a": [
+    "os pais",
+    "o irmão não emancipado menor de 21 anos",
+    "o tio que viva sob dependência econômica",
+    "os avós",
+    "o cônjuge, o companheiro e o filho não emancipado menor de 21 anos"
+   ],
+   "c": 4,
+   "x": "Pelo art. 16 da Lei 8.213/1991: 1ª classe, cônjuge, companheiro e filho não emancipado menor de 21 anos ou inválido ou com deficiência intelectual, mental ou grave; 2ª classe, os pais; 3ª classe, o irmão nas mesmas condições do filho. A existência de dependente de uma classe exclui as seguintes. Tios e avós não são dependentes.",
+   "f": "Lei 8.213/1991, art. 16."
+  },
+  {
+   "id": "20261203-013",
+   "m": "legt",
+   "r": "Simples Nacional",
+   "e": "Sobre o Simples Nacional, instituído pela LC 123/2006, é correto afirmar:",
+   "a": [
+    "É regime de recolhimento unificado de tributos, por documento único de arrecadação, para microempresas e empresas de pequeno porte.",
+    "Abrange obrigatoriamente o IOF e o Imposto de Importação.",
+    "A adesão é obrigatória para toda microempresa.",
+    "Aplica-se a qualquer empresa, independentemente da receita bruta.",
+    "Substitui também o recolhimento do FGTS."
+   ],
+   "c": 0,
+   "x": "O Simples Nacional reúne vários tributos (como IRPJ, CSLL, PIS, Cofins, IPI, ICMS, ISS e a contribuição patronal, conforme o caso) em uma guia única, o DAS. A opção é facultativa e depende de limite de receita bruta (empresa de pequeno porte até R$ 4,8 milhões por ano). Não abrange IOF, Imposto de Importação nem FGTS, entre outros.",
+   "f": "LC 123/2006, arts. 3º, 12, 13 e 16."
+  },
+  {
+   "id": "20261203-014",
+   "m": "ci",
+   "r": "Salvaguardas",
+   "e": "A medida de defesa comercial aplicada diante de aumento repentino das importações que cause ou ameace causar prejuízo grave à indústria doméstica, mesmo sem prática desleal, é:",
+   "a": [
+    "o direito antidumping",
+    "a medida compensatória",
+    "a restrição voluntária de exportação",
+    "a salvaguarda",
+    "a Tarifa Externa Comum"
+   ],
+   "c": 3,
+   "x": "A salvaguarda protege temporariamente a indústria diante de um surto de importações, sem exigir prática desleal. Antidumping combate exportação a preço abaixo do valor normal; medidas compensatórias combatem subsídios. Ambas pressupõem prática desleal. Restrições voluntárias de exportação são proibidas pelo Acordo sobre Salvaguardas da OMC.",
+   "f": "Art. XIX do GATT 1994 e Acordo sobre Salvaguardas da OMC."
+  },
+  {
+   "id": "20261203-015",
+   "m": "adu",
+   "r": "Trânsito aduaneiro",
+   "e": "O regime aduaneiro especial que permite o transporte de mercadoria, sob controle aduaneiro, de um ponto a outro do território aduaneiro, com suspensão do pagamento de tributos, é o:",
+   "a": [
+    "drawback",
+    "regime de admissão temporária",
+    "trânsito aduaneiro",
+    "entreposto aduaneiro",
+    "Recof"
+   ],
+   "c": 2,
+   "x": "Trânsito aduaneiro: a mercadoria segue, por exemplo, do porto de chegada até um porto seco no interior, onde será feito o despacho, sem pagar tributos no trajeto. Drawback desonera insumos de produtos exportados; admissão temporária permite a permanência temporária de bens no país; entreposto permite armazenagem com suspensão; Recof atende a industrialização por empresas habilitadas.",
+   "f": "Regulamento Aduaneiro (Decreto 6.759/2009), art. 315."
+  }
+ ]
+}

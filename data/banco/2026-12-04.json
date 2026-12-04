@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-04",
+ "titulo": "Questões do dia 04/12/2026",
+ "questoes": [
+  {
+   "id": "20261204-001",
+   "m": "port",
+   "r": "Funções do QUE",
+   "e": "Assinale a opção em que o vocábulo QUE exerce a função de pronome relativo.",
+   "a": [
+    "Espero que o edital seja publicado ainda este mês.",
+    "A candidata estudou tanto que foi aprovada em primeiro lugar.",
+    "O auditor que analisou o processo solicitou nova diligência.",
+    "Que prova difícil foi aplicada no domingo!",
+    "Ninguém sabia que o prazo de impugnação já havia terminado."
+   ],
+   "c": 2,
+   "x": "O pronome relativo retoma um termo antecedente e pode ser substituído por “o qual / a qual”. Em “O auditor que analisou o processo”, o QUE retoma “auditor” (o auditor, o qual analisou o processo) e ainda funciona como sujeito de “analisou”. Nas opções A e E, o QUE é conjunção integrante: introduz oração subordinada substantiva objetiva direta (espero isso; ninguém sabia isso), sem retomar nenhum termo. Na B, forma com “tanto” a locução consecutiva (tanto... que), indicando consequência. Na D, é determinante de valor exclamativo/intensivo ligado ao substantivo “prova”. Teste prático: se dá para trocar por “o qual” e há antecedente, é relativo; se dá para trocar por “isso”, é integrante.",
+   "f": "Gramática normativa: pronomes relativos e conjunções subordinativas (integrantes e consecutivas)."
+  },
+  {
+   "id": "20261204-002",
+   "m": "ingl",
+   "r": "Phrasal verbs",
+   "e": "Read the text: “After the annual audit, the tax office decided to look into the company's offshore transactions. Inspectors will also go over the invoices issued in the last three years.” In the text, the phrasal verb “look into” is closest in meaning to:",
+   "a": [
+    "investigate",
+    "disregard",
+    "postpone",
+    "approve",
+    "disclose"
+   ],
+   "c": 0,
+   "x": "“Look into” significa examinar, investigar algo com atenção, o que combina com o contexto: após a auditoria, o fisco decidiu investigar as transações offshore. O próprio texto reforça o sentido com “go over the invoices” (revisar as notas fiscais). “Disregard” (ignorar) é o oposto do sentido pretendido. “Postpone” corresponde a outro phrasal verb, “put off” (adiar). “Approve” (aprovar) e “disclose” (divulgar, revelar) não têm relação com o verbo. Atenção: o sentido do phrasal verb muda com a partícula: “look into” (investigar), “look after” (cuidar), “look up” (procurar uma informação), “look forward to” (aguardar com expectativa).",
+   "f": "Vocabulário: phrasal verbs com look (look into = investigate)."
+  },
+  {
+   "id": "20261204-003",
+   "m": "rlm",
+   "r": "Juros compostos",
+   "e": "Um contribuinte aplicou R$ 10.000,00 a juros compostos de 10% ao mês, sem retiradas. Ao final de 3 meses, o valor dos juros obtidos foi de:",
+   "a": [
+    "R$ 3.000,00",
+    "R$ 3.100,00",
+    "R$ 3.210,00",
+    "R$ 3.300,00",
+    "R$ 3.310,00"
+   ],
+   "c": 4,
+   "x": "No regime composto, os juros de cada mês incidem sobre o montante acumulado: M = C × (1 + i)^n. Assim, M = 10.000 × (1,1)^3 = 10.000 × 1,331 = 13.310. Os juros são J = M − C = 13.310 − 10.000 = R$ 3.310,00. Mês a mês: 10.000 → 11.000 → 12.100 → 13.310. A alternativa A (R$ 3.000) é a armadilha dos juros simples (10.000 × 0,10 × 3). As alternativas B, C e D são valores intermediários que aparecem quando se erra a capitalização: os juros de cada mês devem ser 1.000, 1.100 e 1.210, somando 3.310. Regra: em juros compostos, use sempre a potência, nunca a multiplicação simples da taxa pelo prazo.",
+   "f": "Matemática financeira: M = C(1 + i)^n; J = M − C."
+  },
+  {
+   "id": "20261204-004",
+   "m": "const",
+   "r": "Processo legislativo: medidas provisórias",
+   "e": "Sobre as medidas provisórias, nos termos do art. 62 da Constituição Federal, é correto afirmar que:",
+   "a": [
+    "podem tratar de matéria reservada a lei complementar, desde que haja relevância e urgência.",
+    "a medida provisória que implique instituição ou majoração de impostos, ressalvados os casos previstos na própria Constituição, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada.",
+    "têm prazo de vigência de cento e vinte dias, improrrogável.",
+    "a medida provisória rejeitada pode ser reeditada na mesma sessão legislativa, se mantida a urgência.",
+    "o prazo de vigência corre normalmente durante os períodos de recesso do Congresso Nacional."
+   ],
+   "c": 1,
+   "x": "A alternativa B reproduz o § 2º do art. 62: MP que institui ou majora impostos só produz efeitos no exercício seguinte se convertida em lei até o fim do exercício em que foi editada. As ressalvas são II, IE, IPI, IOF e o imposto extraordinário de guerra (art. 154, II). A está errada: é vedada MP sobre matéria reservada a lei complementar (§ 1º, III). C está errada: o prazo é de 60 dias, prorrogável uma vez por igual período (§§ 3º e 7º); os “120 dias” são a soma, não um prazo único. D está errada: é vedada a reedição, na mesma sessão legislativa, de MP rejeitada ou que tenha perdido eficácia por decurso de prazo (§ 10). E está errada: o prazo fica suspenso durante o recesso (§ 4º).",
+   "f": "CF/1988, art. 62, §§ 1º, III, 2º, 3º, 4º, 7º e 10."
+  },
+  {
+   "id": "20261204-005",
+   "m": "adm",
+   "r": "Poderes administrativos",
+   "e": "Acerca dos poderes administrativos, assinale a afirmativa correta.",
+   "a": [
+    "O poder disciplinar alcança qualquer particular que descumpra normas administrativas, ainda que sem vínculo especial com a Administração.",
+    "O poder regulamentar autoriza o decreto executivo a criar obrigações não previstas em lei, desde que necessárias à fiel execução desta.",
+    "A Lei 9.784/1999 veda, em qualquer hipótese, a delegação de competência entre órgãos administrativos.",
+    "A aplicação de multa a estabelecimento comercial por descumprimento de norma sanitária é manifestação do poder de polícia, que tem como atributos, em regra, discricionariedade, autoexecutoriedade e coercibilidade.",
+    "A avocação de competência de órgão subordinado é a regra no processo administrativo federal e dispensa justificativa."
+   ],
+   "c": 3,
+   "x": "O poder de polícia é a atividade que limita ou disciplina direitos e liberdades em favor do interesse público (o CTN, art. 78, traz seu conceito legal). A multa sanitária ao comércio é exemplo clássico, e a doutrina aponta como atributos a discricionariedade, a autoexecutoriedade e a coercibilidade. A está errada: o poder disciplinar só atinge servidores e quem tem vínculo especial com a Administração (ex.: contratados); sobre o particular em geral incide o poder de polícia. B está errada: o decreto regulamentar não pode inovar na ordem jurídica criando obrigações sem lei. C está errada: a delegação é permitida (art. 12), salvo nas hipóteses do art. 13 (atos normativos, recursos administrativos e competência exclusiva). E está errada: a avocação é excepcional e temporária, exigindo motivos relevantes devidamente justificados (art. 15).",
+   "f": "CTN, art. 78; Lei 9.784/1999, arts. 12, 13 e 15; CF/1988, art. 84, IV."
+  },
+  {
+   "id": "20261204-006",
+   "m": "eco",
+   "r": "Balanço de pagamentos",
+   "e": "De acordo com a metodologia do Manual de Balanço de Pagamentos do FMI (BPM6), adotada pelo Banco Central do Brasil, o pagamento de juros da dívida externa por residentes a credores não residentes é registrado:",
+   "a": [
+    "na conta de renda primária, como despesa (débito) das transações correntes.",
+    "na conta financeira, como redução de passivos externos.",
+    "na conta capital, por se tratar de remuneração de capital.",
+    "na conta de renda secundária, como transferência unilateral.",
+    "na balança de serviços, como serviço financeiro."
+   ],
+   "c": 0,
+   "x": "No BPM6, as transações correntes se dividem em balança comercial (bens), serviços, renda primária e renda secundária. A renda primária registra a remuneração dos fatores de produção: salários, lucros, dividendos e juros. Assim, juros pagos a não residentes são despesa (débito) de renda primária. B está errada: a conta financeira registra a amortização do principal, não os juros. C está errada: a conta capital registra transferências de capital e ativos não financeiros não produzidos (ex.: marcas e direitos de exploração), apesar do nome tentador. D está errada: a renda secundária abrange transferências sem contrapartida, como doações e remessas de imigrantes. E está errada: juros não são serviço; tarifas bancárias é que entram em serviços financeiros.",
+   "f": "FMI, Manual de Balanço de Pagamentos, 6ª edição (BPM6); metodologia do Banco Central do Brasil."
+  },
+  {
+   "id": "20261204-007",
+   "m": "agp",
+   "r": "Gestão de projetos: caminho crítico",
+   "e": "Um projeto de modernização de sistemas tem as seguintes atividades: A (3 dias, sem predecessora); B (5 dias, após A); C (2 dias, após A); D (4 dias, após C); E (1 dia, após B e D). Pelo método do caminho crítico (CPM), a duração mínima do projeto e a folga da atividade B são, respectivamente:",
+   "a": [
+    "9 dias; B está no caminho crítico e não tem folga.",
+    "9 dias; folga de 1 dia.",
+    "10 dias; folga de 1 dia.",
+    "10 dias; B está no caminho crítico e não tem folga.",
+    "15 dias; nenhuma atividade tem folga."
+   ],
+   "c": 2,
+   "x": "Há dois caminhos até E. Caminho A-B-E: 3 + 5 + 1 = 9 dias. Caminho A-C-D-E: 3 + 2 + 4 + 1 = 10 dias. O caminho crítico é o mais longo, pois E só começa quando B e D terminam; logo, a duração mínima do projeto é 10 dias. B não está no caminho crítico: termina no dia 8, mas E só começa no dia 9 (fim de D), então B pode atrasar 1 dia sem atrasar o projeto (folga = 10 − 9 = 1). A e D erram ao colocar B no caminho crítico, só porque é a atividade mais longa. A alternativa E soma todas as durações (3 + 5 + 2 + 4 + 1 = 15), ignorando que B e C/D correm em paralelo. Regra: duração do projeto = caminho mais longo; atividades críticas têm folga zero.",
+   "f": "Método do Caminho Crítico (CPM); PMBOK, gerenciamento do cronograma."
+  },
+  {
+   "id": "20261204-008",
+   "m": "dados",
+   "r": "Indicadores de desempenho",
+   "e": "Uma unidade da Receita Federal acompanha três indicadores de um programa de conformidade: I. custo médio por declaração processada; II. percentual da meta anual de fiscalizações efetivamente cumprida; III. variação do nível de conformidade espontânea dos contribuintes após o programa. Esses indicadores medem, respectivamente:",
+   "a": [
+    "eficácia, eficiência e efetividade.",
+    "efetividade, eficácia e eficiência.",
+    "eficiência, efetividade e eficácia.",
+    "economicidade, eficiência e eficácia.",
+    "eficiência, eficácia e efetividade."
+   ],
+   "c": 4,
+   "x": "Eficiência relaciona produtos e recursos usados (fazer mais com menos): custo por declaração processada é típico indicador de eficiência (I). Eficácia mede o alcance de metas de produto, ou seja, se se entregou o que foi planejado: o percentual da meta de fiscalizações cumprida (II). Efetividade mede o impacto, a mudança real provocada na sociedade ou no público-alvo: a variação da conformidade espontânea após o programa (III). D é tentadora, mas economicidade se refere ao custo de obter os insumos (comprar bem), não ao custo por unidade de produto entregue. A e B trocam eficiência com eficácia, confusão clássica. Dica: eficiência = como (recursos); eficácia = quanto (metas); efetividade = para quê (impacto).",
+   "f": "Modelo de cadeia de valor e dos 6Es do desempenho (Guia Referencial para Medição de Desempenho, GesPública)."
+  },
+  {
+   "id": "20261204-009",
+   "m": "cont",
+   "r": "Ativo intangível (CPC 04)",
+   "e": "De acordo com o Pronunciamento Técnico CPC 04 (R1) – Ativo Intangível, assinale a afirmativa correta.",
+   "a": [
+    "Os gastos incorridos na fase de pesquisa de um projeto interno podem ser ativados se a entidade demonstrar a viabilidade técnica do produto.",
+    "O ativo intangível com vida útil indefinida não deve ser amortizado, devendo ser testado quanto à recuperabilidade anualmente e sempre que houver indício de perda.",
+    "As marcas geradas internamente devem ser reconhecidas no ativo pelo seu valor justo.",
+    "O ágio derivado da expectativa de rentabilidade futura (goodwill) gerado internamente pode ser reconhecido como ativo quando houver laudo de avaliação independente.",
+    "Os gastos com treinamento de pessoal, por gerarem benefícios futuros, devem ser reconhecidos como ativo intangível."
+   ],
+   "c": 1,
+   "x": "Pelo CPC 04, o intangível de vida útil indefinida (sem limite previsível para gerar benefícios) não é amortizado; em vez disso, é testado para impairment anualmente e sempre que houver indício de desvalorização, e a classificação de vida indefinida deve ser revista a cada período. A está errada: gastos de pesquisa são sempre despesa quando incorridos; só os da fase de desenvolvimento podem ser ativados, se atendidos critérios como viabilidade técnica e intenção de concluir. C está errada: marcas, títulos de publicações e listas de clientes gerados internamente não são reconhecidos como ativo. D está errada: o goodwill gerado internamente nunca é reconhecido, com ou sem laudo; só o adquirido numa combinação de negócios. E está errada: treinamento é despesa, pois a entidade não controla os empregados treinados.",
+   "f": "CPC 04 (R1) – Ativo Intangível: pesquisa e desenvolvimento, itens gerados internamente e vida útil indefinida."
+  },
+  {
+   "id": "20261204-010",
+   "m": "aud",
+   "r": "Eventos subsequentes",
+   "e": "Na auditoria das demonstrações contábeis de 31/12/X1 da Cia. Beta, o auditor soube, em 20/02/X2, antes da emissão do seu relatório, que o principal cliente da companhia teve a falência decretada. As evidências mostram que a situação financeira desse cliente já era crítica no fim de X1, e não houve perda estimada sobre o saldo a receber. Nesse caso:",
+   "a": [
+    "trata-se de evento subsequente que não origina ajuste, cabendo apenas divulgação em nota explicativa.",
+    "o fato não é evento subsequente, pois ocorreu após a data de encerramento do exercício.",
+    "o auditor não tem responsabilidade sobre o fato, já que eventos posteriores à data das demonstrações estão fora do escopo da auditoria.",
+    "trata-se de evento subsequente que origina ajuste, pois evidencia condição já existente na data do balanço, devendo a perda ser reconhecida nas demonstrações de X1.",
+    "a perda deve ser reconhecida apenas em X2, e o auditor deve emitir opinião com ressalva em X1."
+   ],
+   "c": 3,
+   "x": "Eventos subsequentes são os que ocorrem entre a data das demonstrações e a data do relatório do auditor (e fatos conhecidos depois dela). O CPC 24 os divide em: (1) eventos que originam ajuste, pois evidenciam condições que já existiam na data do balanço; e (2) eventos que não originam ajuste, pois decorrem de condições surgidas depois (só divulgação, se relevantes). A falência do cliente após o encerramento, com situação já crítica antes, é o exemplo clássico de evento que origina ajuste: confirma uma perda que já existia em 31/12/X1. Por isso A está errada. B está errada: é justamente por ocorrer após o encerramento que se trata de evento subsequente. C está errada: a NBC TA 560 exige procedimentos para identificar eventos até a data do relatório. E está errada: a perda pertence a X1; ressalva só caberia se a administração se recusasse a ajustar.",
+   "f": "NBC TA 560 – Eventos Subsequentes; CPC 24 – Evento Subsequente, itens 3, 8 e 9."
+  },
+  {
+   "id": "20261204-011",
+   "m": "trib",
+   "r": "Decadência",
+   "e": "Uma empresa, sujeita a tributo federal lançado por homologação, deixou de declarar e de pagar qualquer valor referente a fato gerador ocorrido em março de 2020. Em fevereiro de 2026, a Receita Federal iniciou fiscalização sobre esse período. Considerando o CTN e a jurisprudência do STJ, é correto afirmar que:",
+   "a": [
+    "o direito de lançar já se extinguiu, pois o prazo decadencial, regido pelo art. 173, I, do CTN, iniciou-se em 1º/1/2021 e terminou em 31/12/2025.",
+    "o direito de lançar extinguiu-se em março de 2025, pois o prazo de cinco anos é contado da ocorrência do fato gerador, nos termos do art. 150, § 4º, do CTN.",
+    "ainda é possível lançar, pois o prazo de cinco anos para a cobrança é de prescrição e só começa a correr após a fiscalização.",
+    "ainda é possível lançar, pois, sem pagamento, aplica-se a soma dos prazos dos arts. 150, § 4º, e 173, I, do CTN, totalizando dez anos.",
+    "ainda é possível lançar, pois, sem declaração, o prazo decadencial só começa quando a Receita Federal toma conhecimento do fato."
+   ],
+   "c": 0,
+   "x": "No lançamento por homologação, o art. 150, § 4º (5 anos contados do fato gerador) só se aplica quando há pagamento antecipado, ainda que parcial, e não há dolo, fraude ou simulação. Sem declaração e sem pagamento, não há o que homologar, e vale a regra geral do art. 173, I: 5 anos contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado (Súmula 555 do STJ). Fato gerador em 2020, lançamento possível em 2020, prazo de 1º/1/2021 a 31/12/2025. Em 2026, houve decadência. B aplica a regra errada (exige pagamento). C confunde decadência (prazo para lançar) com prescrição (prazo para cobrar o crédito já constituído). D é a antiga tese dos “cinco mais cinco”, rejeitada pelo STJ. E não tem base legal: o prazo não depende do conhecimento do Fisco.",
+   "f": "CTN, arts. 150, § 4º, 156, V, e 173, I; Súmula 555 do STJ."
+  },
+  {
+   "id": "20261204-012",
+   "m": "prev",
+   "r": "Carência",
+   "e": "Segundo a Lei 8.213/1991, independe de carência a concessão de:",
+   "a": [
+    "auxílio-reclusão.",
+    "aposentadoria por idade.",
+    "salário-maternidade à segurada contribuinte individual.",
+    "auxílio por incapacidade temporária decorrente de doença comum, não relacionada ao trabalho nem prevista em lista específica.",
+    "salário-família."
+   ],
+   "c": 4,
+   "x": "Carência é o número mínimo de contribuições mensais exigido para ter direito ao benefício. O art. 26 da Lei 8.213/1991 lista os que independem de carência, entre eles pensão por morte, salário-família e auxílio-acidente. A está errada: desde a Lei 13.846/2019, o auxílio-reclusão exige 24 contribuições mensais (art. 25, IV). B está errada: a aposentadoria por idade exige 180 contribuições (art. 25, II). C está errada: para contribuinte individual, segurada especial e facultativa, o salário-maternidade exige 10 contribuições (art. 25, III); só é dispensado para empregada, empregada doméstica e trabalhadora avulsa. D está errada: o auxílio por incapacidade temporária exige 12 contribuições, salvo acidente de qualquer natureza, doença profissional ou do trabalho e doenças da lista do Ministério.",
+   "f": "Lei 8.213/1991, arts. 25 e 26."
+  },
+  {
+   "id": "20261204-013",
+   "m": "legt",
+   "r": "PIS/Cofins: regime cumulativo",
+   "e": "A Comercial Alfa Ltda., optante pelo lucro presumido, auferiu em um mês receita bruta de vendas de R$ 1.000.000,00 e adquiriu mercadorias para revenda no valor de R$ 600.000,00. Considerando as regras gerais do PIS/Pasep e da Cofins, sem regimes especiais, o valor total das duas contribuições devidas no mês é de:",
+   "a": [
+    "R$ 92.500,00",
+    "R$ 37.000,00",
+    "R$ 36.500,00",
+    "R$ 14.600,00",
+    "zero, pois as compras geram créditos superiores ao débito."
+   ],
+   "c": 2,
+   "x": "Empresas do lucro presumido (e do arbitrado) ficam fora da não cumulatividade e recolhem PIS e Cofins pelo regime cumulativo, com alíquotas de 0,65% e 3%, sobre a receita bruta e sem direito a créditos. Conta: 1.000.000 × 3,65% = 36.500 (PIS 6.500 + Cofins 30.000). A (92.500) aplica as alíquotas do regime não cumulativo (1,65% + 7,6% = 9,25%) sem descontar créditos. B (37.000) aplica o não cumulativo com crédito sobre as compras: 9,25% × (1.000.000 − 600.000). Esse seria o resultado no lucro real, não no presumido. D aplica 3,65% sobre a diferença, misturando os dois regimes. E está errada porque no cumulativo não há créditos. Lembre que PIS e Cofins serão substituídos pela CBS, conforme a EC 132/2023.",
+   "f": "Lei 9.718/1998 (regime cumulativo); Lei 10.637/2002, art. 8º, II; Lei 10.833/2003, art. 10, II."
+  },
+  {
+   "id": "20261204-014",
+   "m": "ci",
+   "r": "Teoria das vantagens comparativas",
+   "e": "Considere dois países e dois bens, com o trabalho como único fator de produção. No Brasil, produzir uma unidade de café exige 2 horas e uma unidade de tecido, 4 horas. No país X, uma unidade de café exige 6 horas e uma de tecido, 5 horas. Segundo o modelo ricardiano, é correto afirmar que:",
+   "a": [
+    "como o Brasil tem vantagem absoluta nos dois bens, não há ganhos com o comércio entre os países.",
+    "o Brasil deve especializar-se em café e o país X em tecido, pois o custo de oportunidade do café é menor no Brasil (0,5 tecido) do que em X (1,2 tecido).",
+    "o Brasil deve especializar-se em tecido e o país X em café.",
+    "o país X não tem vantagem comparativa em nenhum bem, por ser menos produtivo em ambos.",
+    "a especialização é determinada pela vantagem absoluta, de modo que o Brasil deve produzir os dois bens."
+   ],
+   "c": 1,
+   "x": "O Brasil gasta menos horas nos dois bens, ou seja, tem vantagem absoluta em ambos. Mas, para Ricardo, o que importa é a vantagem comparativa, isto é, o menor custo de oportunidade. No Brasil, 1 café custa 2/4 = 0,5 tecido; em X, 1 café custa 6/5 = 1,2 tecido. Logo, o café é relativamente mais barato no Brasil. Para o tecido, no Brasil 1 tecido custa 4/2 = 2 cafés; em X, 5/6 ≈ 0,83 café. Logo, X tem vantagem comparativa em tecido. A e E aplicam a lógica de Adam Smith (vantagem absoluta), que o modelo ricardiano supera. D está errada: todo país tem vantagem comparativa em algum bem quando os custos relativos diferem. C inverte a especialização.",
+   "f": "David Ricardo, teoria das vantagens comparativas: custo de oportunidade = horas do bem ÷ horas do outro bem."
+  },
+  {
+   "id": "20261204-015",
+   "m": "adu",
+   "r": "Valoração aduaneira",
+   "e": "Sobre os métodos de valoração aduaneira previstos no Acordo sobre a Implementação do Artigo VII do GATT 1994 (Acordo de Valoração Aduaneira), aplicado no Brasil, assinale a afirmativa correta.",
+   "a": [
+    "Os métodos podem ser aplicados em qualquer ordem, à escolha da autoridade aduaneira, conforme a conveniência da fiscalização.",
+    "O primeiro método a ser aplicado é o do valor de transação de mercadorias idênticas.",
+    "Na falta de outro método aplicável, a autoridade aduaneira pode adotar preços mínimos de referência fixados administrativamente.",
+    "Os métodos são aplicados em ordem sequencial, começando pelo valor de transação da própria mercadoria, e, a pedido do importador, pode ser invertida a ordem de aplicação dos métodos do valor dedutivo e do valor computado.",
+    "A vinculação entre comprador e vendedor impede, por si só, a utilização do valor de transação."
+   ],
+   "c": 3,
+   "x": "O Acordo de Valoração Aduaneira prevê seis métodos aplicados em ordem sequencial: (1) valor de transação da mercadoria importada; (2) valor de transação de mercadorias idênticas; (3) de mercadorias similares; (4) valor dedutivo; (5) valor computado; (6) último recurso (critérios razoáveis). A única flexibilização é a possibilidade de o importador pedir a inversão entre o 4º e o 5º métodos. A está errada por ignorar a sequência obrigatória. B está errada: o primeiro método é o valor de transação da própria mercadoria, ou seja, o preço efetivamente pago ou a pagar. C está errada: o Acordo proíbe valores mínimos, arbitrários ou fictícios, inclusive no método do último recurso. E está errada: a vinculação, por si só, não afasta o valor de transação; ele é aceito se a vinculação não tiver influenciado o preço.",
+   "f": "Acordo de Valoração Aduaneira (Artigo VII do GATT 1994), arts. 1º a 7º; Regulamento Aduaneiro (Decreto 6.759/2009)."
+  }
+ ]
+}

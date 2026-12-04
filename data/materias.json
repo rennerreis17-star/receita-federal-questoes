@@ -1,0 +1,107 @@
+[
+  {
+    "id": "port",
+    "nome": "Língua Portuguesa",
+    "mod": 1,
+    "af": false,
+    "cor": "#7C3AED"
+  },
+  {
+    "id": "ingl",
+    "nome": "Língua Inglesa",
+    "mod": 1,
+    "af": false,
+    "cor": "#2563EB"
+  },
+  {
+    "id": "rlm",
+    "nome": "RLM e Estatística",
+    "mod": 1,
+    "af": false,
+    "cor": "#0891B2"
+  },
+  {
+    "id": "const",
+    "nome": "Direito Constitucional",
+    "mod": 1,
+    "af": false,
+    "cor": "#DC2626"
+  },
+  {
+    "id": "adm",
+    "nome": "Direito Administrativo",
+    "mod": 1,
+    "af": false,
+    "cor": "#EA580C"
+  },
+  {
+    "id": "eco",
+    "nome": "Economia e Finanças Públicas",
+    "mod": 1,
+    "af": true,
+    "cor": "#059669"
+  },
+  {
+    "id": "agp",
+    "nome": "Administração Geral e Pública",
+    "mod": 1,
+    "af": false,
+    "cor": "#9333EA"
+  },
+  {
+    "id": "dados",
+    "nome": "Fluência em Dados",
+    "mod": 1,
+    "af": false,
+    "cor": "#DB2777"
+  },
+  {
+    "id": "cont",
+    "nome": "Contabilidade Geral e Avançada",
+    "mod": 2,
+    "af": false,
+    "cor": "#4F46E5"
+  },
+  {
+    "id": "aud",
+    "nome": "Auditoria",
+    "mod": 2,
+    "af": true,
+    "cor": "#0D9488"
+  },
+  {
+    "id": "trib",
+    "nome": "Direito Tributário",
+    "mod": 2,
+    "af": false,
+    "cor": "#B91C1C"
+  },
+  {
+    "id": "prev",
+    "nome": "Direito Previdenciário",
+    "mod": 2,
+    "af": false,
+    "cor": "#CA8A04"
+  },
+  {
+    "id": "legt",
+    "nome": "Legislação Tributária",
+    "mod": 2,
+    "af": false,
+    "cor": "#7E22CE"
+  },
+  {
+    "id": "ci",
+    "nome": "Comércio Internacional",
+    "mod": 2,
+    "af": true,
+    "cor": "#0284C7"
+  },
+  {
+    "id": "adu",
+    "nome": "Legislação Aduaneira",
+    "mod": 2,
+    "af": false,
+    "cor": "#16A34A"
+  }
+]

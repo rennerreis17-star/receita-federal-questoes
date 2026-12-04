@@ -1,0 +1,1478 @@
+{
+ "data": "2026-12-02",
+ "titulo": "Banco inicial",
+ "questoes": [
+  {
+   "id": "20261202-001",
+   "m": "port",
+   "r": "Crase",
+   "e": "Assinale a frase em que o acento indicativo de crase foi empregado corretamente.",
+   "a": [
+    "O analista entregou o relatório à auditora responsável.",
+    "Refiro-me à pessoas que chegaram atrasadas.",
+    "Os candidatos começaram à estudar em dezembro.",
+    "O fiscal fez todo o percurso à pé.",
+    "As partes ficaram frente à frente na audiência."
+   ],
+   "c": 0,
+   "x": "“Entregar algo a alguém” + artigo feminino “a auditora” = à. Nas demais: palavra no plural sem artigo (a pessoas), verbo (a estudar), palavra masculina (a pé) e expressão com palavras repetidas (frente a frente) não admitem crase.",
+   "f": "Norma-padrão: crase = preposição a + artigo a. Não ocorre antes de palavra masculina, verbo, plural sem artigo nem em expressões com palavras repetidas."
+  },
+  {
+   "id": "20261202-002",
+   "m": "port",
+   "r": "Concordância verbal",
+   "e": "Assinale a frase que respeita a norma-padrão quanto à concordância verbal.",
+   "a": [
+    "Fazem dois anos que o último edital foi publicado.",
+    "Haviam muitas dúvidas sobre o novo conteúdo.",
+    "Devem haver mudanças no edital definitivo.",
+    "Existe vários regimes aduaneiros especiais.",
+    "Mais de um candidato faltou à prova objetiva."
+   ],
+   "c": 4,
+   "x": "Com “mais de um”, o verbo fica, em regra, no singular. “Fazer” indicando tempo e “haver” no sentido de existir são impessoais (faz, havia, deve haver). “Existir” concorda com o sujeito: existem vários regimes.",
+   "f": "Concordância verbal: haver (existir) e fazer (tempo) são impessoais; “mais de um” pede verbo no singular."
+  },
+  {
+   "id": "20261202-003",
+   "m": "port",
+   "r": "Pontuação",
+   "e": "Assinale a frase corretamente pontuada.",
+   "a": [
+    "Os auditores, analisaram todos os documentos.",
+    "A Receita Federal, divulgou o conteúdo programático.",
+    "O candidato que estudou todos os dias, foi aprovado.",
+    "Em novembro, a Receita Federal divulgou o conteúdo programático.",
+    "Analistas e auditores, farão a mesma prova de Português."
+   ],
+   "c": 3,
+   "x": "A vírgula após adjunto adverbial deslocado (“Em novembro”) é correta. Nas demais, a vírgula separa indevidamente o sujeito do verbo.",
+   "f": "Pontuação: não se separa sujeito e verbo por vírgula; adjunto adverbial deslocado admite vírgula."
+  },
+  {
+   "id": "20261202-004",
+   "m": "port",
+   "r": "Conectivos",
+   "e": "“Embora o conteúdo seja provisório, os candidatos já começaram a estudar.” A substituição que mantém o sentido e a correção do trecho é:",
+   "a": [
+    "Porque o conteúdo é provisório,",
+    "Apesar de o conteúdo ser provisório,",
+    "Como o conteúdo é provisório,",
+    "Visto que o conteúdo é provisório,",
+    "Logo que o conteúdo foi provisório,"
+   ],
+   "c": 1,
+   "x": "“Embora” tem valor concessivo, assim como “apesar de”. “Porque”, “como” e “visto que” indicam causa; “logo que” indica tempo.",
+   "f": "Conjunções concessivas: embora, ainda que, apesar de (que), conquanto, mesmo que."
+  },
+  {
+   "id": "20261202-005",
+   "m": "port",
+   "r": "Voz passiva",
+   "e": "A transposição de “A Receita Federal divulgou os conteúdos” para a voz passiva analítica, com correção, é:",
+   "a": [
+    "Os conteúdos divulgaram-se a Receita Federal.",
+    "Divulgou-se os conteúdos pela Receita Federal.",
+    "Os conteúdos foram divulgados pela Receita Federal.",
+    "A Receita Federal tem divulgado os conteúdos.",
+    "Os conteúdos haviam sido divulgando pela Receita."
+   ],
+   "c": 2,
+   "x": "Passiva analítica = verbo ser + particípio, mantendo o tempo verbal (divulgou → foram divulgados). “Divulgou-se os conteúdos” é passiva sintética com erro de concordância (o certo seria divulgaram-se os conteúdos).",
+   "f": "Voz passiva analítica: verbo ser + particípio, no mesmo tempo do verbo da voz ativa."
+  },
+  {
+   "id": "20261202-006",
+   "m": "port",
+   "r": "Regência",
+   "e": "Assinale a frase correta quanto à regência verbal, segundo a norma-padrão.",
+   "a": [
+    "O candidato assistiu ao vídeo sobre crédito tributário.",
+    "Prefiro estudar Contabilidade do que Economia.",
+    "Todos devem obedecer o edital.",
+    "Esqueci do prazo de inscrição.",
+    "Ele aspira o cargo de auditor-fiscal."
+   ],
+   "c": 0,
+   "x": "“Assistir” no sentido de ver exige a preposição “a”. Corrigindo: prefiro X a Y; obedecer ao edital; esqueci o prazo (ou esqueci-me do prazo); aspira ao cargo.",
+   "f": "Regência: assistir (ver) a; preferir algo a algo; obedecer a; esquecer algo ou esquecer-se de; aspirar (desejar) a."
+  },
+  {
+   "id": "20261202-007",
+   "m": "ingl",
+   "r": "Falsos cognatos",
+   "e": "In the sentence “The new rule was actually published last week”, the word “actually” means:",
+   "a": [
+    "atualmente",
+    "na verdade",
+    "eventualmente",
+    "atualizado",
+    "agora"
+   ],
+   "c": 1,
+   "x": "“Actually” é falso cognato: significa “na verdade, de fato”. “Atualmente” seria “currently” ou “nowadays”.",
+   "f": "Vocabulário: actually = na verdade; currently/nowadays = atualmente."
+  },
+  {
+   "id": "20261202-008",
+   "m": "ingl",
+   "r": "Conectivos",
+   "e": "In “Although tax revenue increased, public debt remained high”, the word “although” introduces an idea of:",
+   "a": [
+    "cause",
+    "conclusion",
+    "time",
+    "addition",
+    "concession (contrast)"
+   ],
+   "c": 4,
+   "x": "“Although” (embora) introduz concessão/contraste, como “even though” e “despite the fact that”.",
+   "f": "Conectivos de concessão: although, though, even though, despite, in spite of."
+  },
+  {
+   "id": "20261202-009",
+   "m": "ingl",
+   "r": "Vocabulário fiscal",
+   "e": "In the expression “customs authorities”, the word “customs” refers to:",
+   "a": [
+    "costumes e tradições",
+    "clientes",
+    "alfândega / aduana",
+    "impostos sobre a renda",
+    "tribunais"
+   ],
+   "c": 2,
+   "x": "“Customs” = alfândega. “Customs duties” são os direitos aduaneiros (tributos sobre importação).",
+   "f": "Vocabulário: customs = alfândega; customs duties = direitos aduaneiros."
+  },
+  {
+   "id": "20261202-010",
+   "m": "ingl",
+   "r": "Compreensão",
+   "e": "“Generative AI tools can produce fluent text that is factually wrong, a phenomenon known as hallucination. For this reason, many tax administrations require human review of AI outputs.” According to the text:",
+   "a": [
+    "AI tools never make factual mistakes.",
+    "Tax administrations have banned generative AI.",
+    "Human review of AI outputs is optional.",
+    "Hallucination is fluent content that may be factually incorrect.",
+    "Fluent text is always accurate."
+   ],
+   "c": 3,
+   "x": "O texto define hallucination como texto fluente porém factualmente errado e, por isso, exige revisão humana.",
+   "f": "Leitura: a resposta está na definição dada na primeira frase do texto."
+  },
+  {
+   "id": "20261202-011",
+   "m": "ingl",
+   "r": "Vocabulário fiscal",
+   "e": "In “The government decided to levy a new tax on imports”, the verb “levy” means:",
+   "a": [
+    "isentar",
+    "cobrar / instituir",
+    "reembolsar",
+    "auditar",
+    "declarar"
+   ],
+   "c": 1,
+   "x": "“To levy a tax” = cobrar/instituir um tributo. Isentar seria “to exempt”.",
+   "f": "Vocabulário: to levy = cobrar/impor tributo; to exempt = isentar."
+  },
+  {
+   "id": "20261202-012",
+   "m": "rlm",
+   "r": "Negação da condicional",
+   "e": "A negação de “Se o contribuinte declarar, então não será multado” é:",
+   "a": [
+    "Se o contribuinte não declarar, então será multado.",
+    "O contribuinte não declara e não é multado.",
+    "O contribuinte declara e é multado.",
+    "O contribuinte declara ou não é multado.",
+    "Se o contribuinte for multado, então não declarou."
+   ],
+   "c": 2,
+   "x": "~(p → q) ≡ p ∧ ~q. Com p = declarar e q = não ser multado: “declara E é multado”.",
+   "f": "Lógica: ~(p → q) ≡ p ∧ ~q."
+  },
+  {
+   "id": "20261202-013",
+   "m": "rlm",
+   "r": "Equivalências",
+   "e": "Uma proposição logicamente equivalente a “Se chove, então a rua fica molhada” é:",
+   "a": [
+    "Se a rua fica molhada, então chove.",
+    "Se não chove, então a rua não fica molhada.",
+    "Não chove e a rua fica molhada.",
+    "Chove e a rua fica molhada.",
+    "Se a rua não fica molhada, então não chove."
+   ],
+   "c": 4,
+   "x": "Contrapositiva: p → q ≡ ~q → ~p. “Se a rua fica molhada, então chove” é a recíproca e “Se não chove, a rua não fica molhada” é a inversa; nenhuma delas é equivalente.",
+   "f": "Lógica: p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q."
+  },
+  {
+   "id": "20261202-014",
+   "m": "rlm",
+   "r": "Quantificadores",
+   "e": "A negação de “Todos os auditores são contadores” é:",
+   "a": [
+    "Nenhum auditor é contador.",
+    "Algum contador não é auditor.",
+    "Todos os auditores não são contadores.",
+    "Algum auditor não é contador.",
+    "Nenhum contador é auditor."
+   ],
+   "c": 3,
+   "x": "Negação de “todo A é B” = “algum A não é B” (pelo menos um auditor não é contador).",
+   "f": "Quantificadores: ~(todo A é B) ≡ algum A não é B."
+  },
+  {
+   "id": "20261202-015",
+   "m": "rlm",
+   "r": "Combinação",
+   "e": "De um grupo de 6 analistas, quantas comissões diferentes de 3 pessoas podem ser formadas?",
+   "a": [
+    "20",
+    "120",
+    "18",
+    "216",
+    "60"
+   ],
+   "c": 0,
+   "x": "A ordem não importa: C(6,3) = 6!/(3!·3!) = 20. 120 seria o arranjo A(6,3).",
+   "f": "Combinação: C(n,p) = n! / [p! (n − p)!]."
+  },
+  {
+   "id": "20261202-016",
+   "m": "rlm",
+   "r": "Probabilidade",
+   "e": "Lançando-se dois dados honestos, a probabilidade de a soma ser 7 é:",
+   "a": [
+    "1/12",
+    "7/36",
+    "1/6",
+    "1/3",
+    "5/36"
+   ],
+   "c": 2,
+   "x": "Casos favoráveis: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 de 36 → 1/6.",
+   "f": "Probabilidade clássica: P = casos favoráveis ÷ casos possíveis."
+  },
+  {
+   "id": "20261202-017",
+   "m": "rlm",
+   "r": "Estatística descritiva",
+   "e": "Para o conjunto de dados {2, 4, 4, 5, 10}, é correto afirmar que:",
+   "a": [
+    "a média é 4.",
+    "a mediana é 5.",
+    "a média é 6.",
+    "a moda e a mediana são iguais a 4.",
+    "a amplitude é 10."
+   ],
+   "c": 3,
+   "x": "Média = 25/5 = 5; mediana (valor central) = 4; moda (mais frequente) = 4; amplitude = 10 − 2 = 8.",
+   "f": "Medidas de posição: média = soma ÷ n; mediana = valor central do rol; moda = valor mais frequente."
+  },
+  {
+   "id": "20261202-018",
+   "m": "rlm",
+   "r": "Porcentagem",
+   "e": "Um preço sofreu aumento de 20% e, em seguida, redução de 20%. Em relação ao preço inicial, o preço final:",
+   "a": [
+    "ficou igual.",
+    "diminuiu 4%.",
+    "aumentou 4%.",
+    "diminuiu 2%.",
+    "diminuiu 20%."
+   ],
+   "c": 1,
+   "x": "Variações percentuais sucessivas não se somam: multiplicam-se. 1,20 × 0,80 = 0,96, ou seja, o preço final é 96% do inicial, uma redução de 4%. Somar +20% e −20% e concluir que “ficou igual” é a pegadinha clássica.",
+   "f": "Variações sucessivas: multiplique os fatores (1 + i₁) × (1 + i₂)."
+  },
+  {
+   "id": "20261202-019",
+   "m": "const",
+   "r": "Remédios constitucionais",
+   "e": "Para assegurar o conhecimento de informações relativas à sua pessoa, constantes de registros de entidades governamentais, o cidadão deve utilizar:",
+   "a": [
+    "habeas data",
+    "mandado de injunção",
+    "habeas corpus",
+    "ação popular",
+    "mandado de segurança coletivo"
+   ],
+   "c": 0,
+   "x": "Art. 5º, LXXII, CF: habeas data serve para conhecer ou retificar informações pessoais em registros públicos ou de caráter público.",
+   "f": "CF/88, art. 5º, LXXII."
+  },
+  {
+   "id": "20261202-020",
+   "m": "const",
+   "r": "Administração Pública",
+   "e": "NÃO é princípio expresso no caput do art. 37 da Constituição Federal:",
+   "a": [
+    "legalidade",
+    "moralidade",
+    "eficiência",
+    "publicidade",
+    "razoabilidade"
+   ],
+   "c": 4,
+   "x": "O caput traz LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência. Razoabilidade é princípio implícito.",
+   "f": "CF/88, art. 37, caput."
+  },
+  {
+   "id": "20261202-021",
+   "m": "const",
+   "r": "Servidores",
+   "e": "O servidor nomeado para cargo de provimento efetivo em virtude de concurso público adquire estabilidade após:",
+   "a": [
+    "2 anos de efetivo exercício",
+    "a posse, independentemente de prazo",
+    "5 anos de efetivo exercício",
+    "1 ano de efetivo exercício",
+    "3 anos de efetivo exercício"
+   ],
+   "c": 4,
+   "x": "Art. 41 da CF (redação da EC 19/1998): 3 anos de efetivo exercício, com avaliação especial de desempenho.",
+   "f": "CF/88, art. 41."
+  },
+  {
+   "id": "20261202-022",
+   "m": "const",
+   "r": "Competência tributária",
+   "e": "A competência residual para instituir novos impostos, não previstos na Constituição, pertence:",
+   "a": [
+    "aos Estados, por lei ordinária",
+    "à União, mediante lei complementar",
+    "aos Municípios, por lei complementar",
+    "à União, por medida provisória",
+    "ao Distrito Federal, por lei ordinária"
+   ],
+   "c": 1,
+   "x": "Art. 154, I, CF: a União pode instituir, mediante lei complementar, impostos não cumulativos e sem fato gerador ou base de cálculo próprios dos já previstos.",
+   "f": "CF/88, art. 154, I."
+  },
+  {
+   "id": "20261202-023",
+   "m": "const",
+   "r": "Remédios constitucionais",
+   "e": "Pode impetrar mandado de segurança coletivo:",
+   "a": [
+    "qualquer cidadão",
+    "associação constituída há pelo menos seis meses",
+    "apenas o Ministério Público",
+    "partido político com representação no Congresso Nacional",
+    "qualquer pessoa física"
+   ],
+   "c": 3,
+   "x": "Art. 5º, LXX, CF: partido político com representação no Congresso Nacional e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos 1 ano.",
+   "f": "CF/88, art. 5º, LXX."
+  },
+  {
+   "id": "20261202-024",
+   "m": "const",
+   "r": "Controle de constitucionalidade",
+   "e": "NÃO é legitimado para propor ação direta de inconstitucionalidade (ADI):",
+   "a": [
+    "Presidente da República",
+    "Procurador-Geral da República",
+    "Advogado-Geral da União",
+    "Conselho Federal da OAB",
+    "Governador de Estado"
+   ],
+   "c": 2,
+   "x": "O AGU não está no rol do art. 103 da CF; ele é citado para defender o ato impugnado (art. 103, §3º).",
+   "f": "CF/88, art. 103, caput e §3º."
+  },
+  {
+   "id": "20261202-025",
+   "m": "adm",
+   "r": "Atos administrativos",
+   "e": "Sobre a revogação do ato administrativo, é correto afirmar que:",
+   "a": [
+    "decorre de conveniência e oportunidade e produz efeitos ex nunc.",
+    "pode ser feita pelo Judiciário no exercício da função jurisdicional.",
+    "decorre de ilegalidade e produz efeitos ex tunc.",
+    "atinge também os atos vinculados.",
+    "deve ocorrer no prazo decadencial de 5 anos."
+   ],
+   "c": 0,
+   "x": "Revogação: mérito (conveniência e oportunidade), só pela própria Administração, efeitos ex nunc. Anulação é que decorre de ilegalidade, com efeitos ex tunc.",
+   "f": "Súmula 473 do STF; Lei 9.784/1999, art. 53."
+  },
+  {
+   "id": "20261202-026",
+   "m": "adm",
+   "r": "Atributos",
+   "e": "O atributo que permite à Administração executar suas decisões diretamente, sem precisar recorrer ao Poder Judiciário, é a:",
+   "a": [
+    "presunção de legitimidade",
+    "imperatividade",
+    "autoexecutoriedade",
+    "tipicidade",
+    "motivação"
+   ],
+   "c": 2,
+   "x": "Autoexecutoriedade é a possibilidade de a Administração executar seus atos por meios próprios, como na apreensão de mercadorias.",
+   "f": "Atributos do ato administrativo: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade."
+  },
+  {
+   "id": "20261202-027",
+   "m": "adm",
+   "r": "Lei 9.784/1999",
+   "e": "Segundo a Lei 9.784/1999, o direito da Administração de anular atos de que decorram efeitos favoráveis aos destinatários decai em:",
+   "a": [
+    "2 anos, em qualquer caso",
+    "não há prazo para anular atos ilegais",
+    "10 anos, salvo comprovada má-fé",
+    "3 anos, contados da publicação",
+    "5 anos, salvo comprovada má-fé"
+   ],
+   "c": 4,
+   "x": "Art. 54 da Lei 9.784/1999: 5 anos contados da data em que os atos foram praticados, salvo comprovada má-fé.",
+   "f": "Lei 9.784/1999, art. 54."
+  },
+  {
+   "id": "20261202-028",
+   "m": "adm",
+   "r": "Responsabilidade civil",
+   "e": "Um servidor da Receita, dirigindo veículo oficial a serviço, causa dano a um particular. Pela regra do art. 37, §6º, da CF:",
+   "a": [
+    "a União responde subjetivamente, devendo a vítima provar culpa.",
+    "a União responde objetivamente, com direito de regresso contra o servidor em caso de dolo ou culpa.",
+    "apenas o servidor responde, com seu patrimônio.",
+    "não há responsabilidade se o servidor agiu sem dolo.",
+    "a vítima deve acionar primeiro o servidor e depois a União."
+   ],
+   "c": 1,
+   "x": "Responsabilidade objetiva do Estado (basta dano e nexo causal), com ação regressiva contra o agente que agiu com dolo ou culpa.",
+   "f": "CF/88, art. 37, §6º."
+  },
+  {
+   "id": "20261202-029",
+   "m": "adm",
+   "r": "Lei 8.112/1990",
+   "e": "NÃO é forma de vacância de cargo público prevista na Lei 8.112/1990:",
+   "a": [
+    "reversão",
+    "readaptação",
+    "promoção",
+    "falecimento",
+    "aposentadoria"
+   ],
+   "c": 0,
+   "x": "Art. 33: exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento. Reversão é forma de provimento.",
+   "f": "Lei 8.112/1990, arts. 8º e 33."
+  },
+  {
+   "id": "20261202-030",
+   "m": "adm",
+   "r": "Licitações",
+   "e": "NÃO é modalidade de licitação prevista na Lei 14.133/2021:",
+   "a": [
+    "pregão",
+    "concorrência",
+    "diálogo competitivo",
+    "tomada de preços",
+    "leilão"
+   ],
+   "c": 3,
+   "x": "A Lei 14.133/2021 prevê pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite deixaram de existir.",
+   "f": "Lei 14.133/2021, art. 28."
+  },
+  {
+   "id": "20261202-031",
+   "m": "eco",
+   "r": "Falhas de mercado",
+   "e": "As características que definem um bem público puro são:",
+   "a": [
+    "rivalidade e exclusão",
+    "rivalidade e não exclusão",
+    "não rivalidade e não exclusão",
+    "não rivalidade e exclusão",
+    "produção estatal e gratuidade"
+   ],
+   "c": 2,
+   "x": "Bem público puro: o consumo de um não reduz o do outro (não rivalidade) e não é possível impedir o consumo (não exclusão). Ex.: defesa nacional.",
+   "f": "Teoria dos bens públicos (Samuelson)."
+  },
+  {
+   "id": "20261202-032",
+   "m": "eco",
+   "r": "Funções do governo",
+   "e": "A tributação progressiva da renda combinada com transferências a famílias pobres é típica da função:",
+   "a": [
+    "alocativa",
+    "regulatória concorrencial",
+    "estabilizadora",
+    "reguladora monetária",
+    "distributiva"
+   ],
+   "c": 4,
+   "x": "A função distributiva ajusta a distribuição de renda considerada socialmente justa.",
+   "f": "Funções do governo segundo Musgrave: alocativa, distributiva e estabilizadora."
+  },
+  {
+   "id": "20261202-033",
+   "m": "eco",
+   "r": "Elasticidade",
+   "e": "Se a demanda por um bem é inelástica, um aumento no seu preço provoca:",
+   "a": [
+    "aumento da receita total",
+    "queda da receita total",
+    "receita total constante",
+    "aumento da quantidade demandada",
+    "deslocamento da curva de oferta"
+   ],
+   "c": 0,
+   "x": "Com demanda inelástica, a quantidade cai proporcionalmente menos que o aumento do preço, logo a receita total (P × Q) sobe.",
+   "f": "Elasticidade-preço: |E| < 1 indica demanda inelástica; receita total = P × Q."
+  },
+  {
+   "id": "20261202-034",
+   "m": "eco",
+   "r": "Teoria da tributação",
+   "e": "Um tributo é considerado regressivo quando:",
+   "a": [
+    "sua alíquota aumenta com a renda.",
+    "tem a mesma alíquota e o mesmo peso relativo para todos.",
+    "incide apenas sobre o patrimônio.",
+    "onera proporcionalmente mais quem tem menor renda.",
+    "é cobrado somente em situações de guerra."
+   ],
+   "c": 3,
+   "x": "No regressivo, a carga em relação à renda é maior para os mais pobres; é o caso comum dos tributos sobre consumo.",
+   "f": "Teoria da tributação: tributos progressivos, proporcionais e regressivos pela relação carga ÷ renda."
+  },
+  {
+   "id": "20261202-035",
+   "m": "eco",
+   "r": "Orçamento",
+   "e": "Segundo a Constituição, a Lei Orçamentária Anual (LOA) compreende:",
+   "a": [
+    "apenas o orçamento fiscal.",
+    "o orçamento fiscal, o de investimento das empresas estatais e o da seguridade social.",
+    "o plano plurianual e as metas fiscais.",
+    "as diretrizes e prioridades para o exercício seguinte.",
+    "apenas os orçamentos da seguridade social e de investimentos."
+   ],
+   "c": 1,
+   "x": "Art. 165, §5º, da CF. Metas e prioridades pertencem à LDO; o PPA é lei própria.",
+   "f": "CF/88, art. 165, §5º."
+  },
+  {
+   "id": "20261202-036",
+   "m": "eco",
+   "r": "LRF",
+   "e": "Pela Lei de Responsabilidade Fiscal, o limite da despesa total com pessoal da União, em relação à receita corrente líquida, é de:",
+   "a": [
+    "40%",
+    "54%",
+    "60%",
+    "50%",
+    "65%"
+   ],
+   "c": 3,
+   "x": "Art. 19 da LC 101/2000: União 50%; Estados e Municípios 60%.",
+   "f": "LC 101/2000 (LRF), art. 19."
+  },
+  {
+   "id": "20261202-037",
+   "m": "agp",
+   "r": "Modelos",
+   "e": "Formalidade, impessoalidade e profissionalismo são características centrais do modelo:",
+   "a": [
+    "patrimonialista",
+    "burocrático",
+    "gerencial",
+    "da nova gestão pública",
+    "societal"
+   ],
+   "c": 1,
+   "x": "O modelo burocrático (weberiano) se baseia em regras formais, impessoalidade e profissionalização para combater o patrimonialismo.",
+   "f": "Max Weber: tipo ideal da burocracia."
+  },
+  {
+   "id": "20261202-038",
+   "m": "agp",
+   "r": "Modelos",
+   "e": "O Plano Diretor da Reforma do Aparelho do Estado (1995) buscou implantar no Brasil a administração:",
+   "a": [
+    "patrimonialista",
+    "burocrática",
+    "gerencial, com foco em resultados",
+    "militar",
+    "colegiada"
+   ],
+   "c": 2,
+   "x": "O Plano Diretor de 1995 marcou a reforma gerencial: foco em resultados, eficiência e controle a posteriori.",
+   "f": "Plano Diretor da Reforma do Aparelho do Estado (1995)."
+  },
+  {
+   "id": "20261202-039",
+   "m": "agp",
+   "r": "Governança",
+   "e": "NÃO é princípio da governança pública previsto no Decreto 9.203/2017:",
+   "a": [
+    "integridade",
+    "transparência",
+    "capacidade de resposta",
+    "confiabilidade",
+    "centralização decisória"
+   ],
+   "c": 4,
+   "x": "Os princípios são capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência.",
+   "f": "Decreto 9.203/2017, art. 3º."
+  },
+  {
+   "id": "20261202-040",
+   "m": "agp",
+   "r": "Motivação",
+   "e": "Segundo Herzberg, salário e condições de trabalho são fatores:",
+   "a": [
+    "higiênicos, que evitam a insatisfação.",
+    "motivacionais, que geram satisfação.",
+    "de autorrealização.",
+    "irrelevantes para o desempenho.",
+    "de estima, ligados ao reconhecimento."
+   ],
+   "c": 0,
+   "x": "Fatores higiênicos (extrínsecos) previnem insatisfação; fatores motivacionais (reconhecimento, responsabilidade) geram satisfação.",
+   "f": "Teoria dos dois fatores de Frederick Herzberg."
+  },
+  {
+   "id": "20261202-041",
+   "m": "agp",
+   "r": "Planejamento",
+   "e": "O planejamento de longo prazo, que envolve a organização como um todo e é conduzido pela alta administração, é o:",
+   "a": [
+    "estratégico",
+    "tático",
+    "operacional",
+    "departamental",
+    "orçamentário"
+   ],
+   "c": 0,
+   "x": "Estratégico: longo prazo e organização inteira. Tático: médio prazo, áreas. Operacional: curto prazo, tarefas.",
+   "f": "Níveis de planejamento: estratégico, tático e operacional."
+  },
+  {
+   "id": "20261202-042",
+   "m": "dados",
+   "r": "IA generativa",
+   "e": "Em modelos de linguagem de grande escala (LLMs), “alucinação” é:",
+   "a": [
+    "a falha de conexão com a internet.",
+    "a geração de conteúdo plausível, mas falso ou sem base nos dados.",
+    "a recusa do modelo em responder.",
+    "o treinamento com dados rotulados.",
+    "a criptografia das respostas."
+   ],
+   "c": 1,
+   "x": "Alucinação: o modelo produz respostas fluentes e convincentes, porém incorretas ou inventadas. Por isso a supervisão humana é essencial.",
+   "f": "Conceitos de IA generativa e uso responsável; Política de IA da RFB (Portaria RFB nº 647/2026)."
+  },
+  {
+   "id": "20261202-043",
+   "m": "dados",
+   "r": "IA generativa",
+   "e": "Viés algorítmico ocorre quando:",
+   "a": [
+    "o algoritmo é executado muito lentamente.",
+    "o modelo tem poucos parâmetros.",
+    "o sistema produz resultados sistematicamente injustos ou distorcidos, muitas vezes herdados dos dados de treinamento.",
+    "os dados são armazenados em nuvem.",
+    "o código-fonte é aberto."
+   ],
+   "c": 2,
+   "x": "Viés algorítmico é a distorção sistemática nos resultados, que pode vir de dados históricos enviesados ou de escolhas de projeto.",
+   "f": "Ética em IA: viés, equidade e explicabilidade."
+  },
+  {
+   "id": "20261202-044",
+   "m": "dados",
+   "r": "Engenharia de prompts",
+   "e": "É boa prática de engenharia de prompts:",
+   "a": [
+    "usar comandos vagos para dar liberdade ao modelo.",
+    "aceitar a primeira resposta sem verificação.",
+    "inserir dados sigilosos de contribuintes sem necessidade.",
+    "fornecer contexto, o formato esperado da resposta e exemplos.",
+    "evitar indicar o objetivo da tarefa."
+   ],
+   "c": 3,
+   "x": "Prompts claros, com contexto, objetivo, formato e exemplos, geram respostas melhores. Dados sigilosos exigem cuidado e respostas devem ser verificadas.",
+   "f": "Boas práticas de engenharia de prompts."
+  },
+  {
+   "id": "20261202-045",
+   "m": "dados",
+   "r": "Aprendizado de máquina",
+   "e": "Treinar um modelo com declarações já classificadas como “regular” ou “irregular” para prever a classe de novas declarações é exemplo de aprendizado:",
+   "a": [
+    "não supervisionado",
+    "por agrupamento",
+    "por reforço",
+    "generativo",
+    "supervisionado"
+   ],
+   "c": 4,
+   "x": "No aprendizado supervisionado, o modelo aprende com dados rotulados (com a resposta conhecida).",
+   "f": "Aprendizado de máquina: supervisionado (dados rotulados), não supervisionado (agrupamento), por reforço (recompensa)."
+  },
+  {
+   "id": "20261202-046",
+   "m": "dados",
+   "r": "LGPD",
+   "e": "Segundo a LGPD (Lei 13.709/2018), é exemplo de dado pessoal sensível:",
+   "a": [
+    "número do CPF",
+    "endereço residencial",
+    "dado referente à saúde",
+    "endereço de e-mail",
+    "valor da renda anual"
+   ],
+   "c": 2,
+   "x": "Art. 5º, II: origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, dado de saúde, vida sexual, dado genético ou biométrico.",
+   "f": "Lei 13.709/2018 (LGPD), art. 5º, II."
+  },
+  {
+   "id": "20261202-047",
+   "m": "dados",
+   "r": "Visualização",
+   "e": "Para mostrar a evolução da arrecadação mensal ao longo de três anos, o gráfico mais adequado é o de:",
+   "a": [
+    "pizza",
+    "radar",
+    "dispersão sem eixo de tempo",
+    "linhas",
+    "rosca"
+   ],
+   "c": 3,
+   "x": "Séries temporais são melhor representadas em gráfico de linhas. Pizza e rosca mostram partes de um todo.",
+   "f": "Boas práticas de visualização de dados: linhas para séries temporais."
+  },
+  {
+   "id": "20261202-048",
+   "m": "cont",
+   "r": "Operações com mercadorias",
+   "e": "Uma empresa tinha estoque inicial de R$ 10.000, comprou R$ 50.000 em mercadorias e encerrou o período com estoque final de R$ 15.000. O CMV foi de:",
+   "a": [
+    "R$ 35.000",
+    "R$ 75.000",
+    "R$ 55.000",
+    "R$ 60.000",
+    "R$ 45.000"
+   ],
+   "c": 4,
+   "x": "CMV = EI + Compras − EF = 10.000 + 50.000 − 15.000 = 45.000.",
+   "f": "CMV = Estoque inicial + Compras − Estoque final."
+  },
+  {
+   "id": "20261202-049",
+   "m": "cont",
+   "r": "Depreciação",
+   "e": "Máquina adquirida por R$ 120.000, com valor residual de R$ 20.000 e vida útil de 10 anos. Pelo método linear, a depreciação anual é:",
+   "a": [
+    "R$ 12.000",
+    "R$ 10.000",
+    "R$ 14.000",
+    "R$ 8.000",
+    "R$ 20.000"
+   ],
+   "c": 1,
+   "x": "Valor depreciável = 120.000 − 20.000 = 100.000; ÷ 10 anos = 10.000 por ano.",
+   "f": "CPC 27: depreciação = (custo − valor residual) ÷ vida útil."
+  },
+  {
+   "id": "20261202-050",
+   "m": "cont",
+   "r": "Escrituração",
+   "e": "O lançamento correto pela compra de mercadorias a prazo (desconsiderando tributos) é:",
+   "a": [
+    "D – Estoques; C – Fornecedores",
+    "D – Fornecedores; C – Estoques",
+    "D – Caixa; C – Estoques",
+    "D – Estoques; C – Caixa",
+    "D – CMV; C – Fornecedores"
+   ],
+   "c": 0,
+   "x": "Aumenta o ativo (débito em Estoques) e surge uma obrigação (crédito em Fornecedores).",
+   "f": "Método das partidas dobradas."
+  },
+  {
+   "id": "20261202-051",
+   "m": "cont",
+   "r": "Equação patrimonial",
+   "e": "Uma entidade apresenta Ativo de R$ 500.000 e Passivo (exigível) de R$ 300.000. O Patrimônio Líquido é de:",
+   "a": [
+    "R$ 800.000",
+    "R$ 0",
+    "R$ 300.000",
+    "R$ 200.000",
+    "R$ 500.000"
+   ],
+   "c": 3,
+   "x": "Pela equação patrimonial, A = P + PL, logo PL = 500.000 − 300.000 = 200.000. Patrimônio líquido positivo indica que os bens e direitos superam as obrigações com terceiros.",
+   "f": "Equação patrimonial: Ativo = Passivo + Patrimônio Líquido."
+  },
+  {
+   "id": "20261202-052",
+   "m": "cont",
+   "r": "DFC",
+   "e": "Na Demonstração dos Fluxos de Caixa elaborada pelo método indireto, o fluxo das atividades operacionais parte do:",
+   "a": [
+    "lucro líquido do período",
+    "saldo inicial de caixa",
+    "total de recebimentos de clientes",
+    "patrimônio líquido final",
+    "valor das vendas brutas"
+   ],
+   "c": 0,
+   "x": "No método indireto, ajusta-se o lucro líquido pelos itens que não afetam caixa (depreciação, por exemplo) e pelas variações de ativos e passivos operacionais.",
+   "f": "CPC 03 (R2): Demonstração dos Fluxos de Caixa, métodos direto e indireto."
+  },
+  {
+   "id": "20261202-053",
+   "m": "cont",
+   "r": "Estoques",
+   "e": "Em um período de preços crescentes, o critério PEPS, comparado à média ponderada, resulta em:",
+   "a": [
+    "CMV maior e lucro menor",
+    "estoque final menor",
+    "CMV menor e lucro maior",
+    "mesmo CMV e mesmo lucro",
+    "lucro menor e estoque final maior"
+   ],
+   "c": 2,
+   "x": "No PEPS saem primeiro as unidades mais antigas (mais baratas): CMV menor, lucro maior e estoque final avaliado pelos preços mais recentes.",
+   "f": "CPC 16 (R1): PEPS e custo médio ponderado são permitidos; UEPS não."
+  },
+  {
+   "id": "20261202-054",
+   "m": "cont",
+   "r": "Equivalência patrimonial",
+   "e": "A Cia. A detém 40% da coligada B, avaliada pelo MEP. B apurou lucro de R$ 100.000. Na Cia. A, o efeito é:",
+   "a": [
+    "receita de dividendos de R$ 100.000",
+    "aumento do investimento de R$ 60.000",
+    "redução do investimento em R$ 40.000",
+    "nenhum efeito até a distribuição de dividendos",
+    "aumento do investimento e resultado de equivalência de R$ 40.000"
+   ],
+   "c": 4,
+   "x": "Pelo MEP, a investidora reconhece sua parte no lucro da investida: 40% × 100.000 = 40.000 (D – Investimentos; C – Resultado de equivalência).",
+   "f": "CPC 18 (R2) e Lei 6.404/1976, art. 248: método da equivalência patrimonial."
+  },
+  {
+   "id": "20261202-055",
+   "m": "cont",
+   "r": "Provisões",
+   "e": "Segundo o CPC 25, uma provisão deve ser reconhecida quando:",
+   "a": [
+    "a saída de recursos é apenas possível.",
+    "há obrigação presente, saída de recursos provável e estimativa confiável do valor.",
+    "a saída de recursos é remota.",
+    "a obrigação depende somente de eventos futuros controlados pela entidade.",
+    "o valor não pode ser estimado."
+   ],
+   "c": 1,
+   "x": "Se a saída for apenas possível, trata-se de passivo contingente, que é só divulgado em nota explicativa; se remota, nem é divulgado.",
+   "f": "CPC 25: provisões, passivos contingentes e ativos contingentes."
+  },
+  {
+   "id": "20261202-056",
+   "m": "cont",
+   "r": "Análise",
+   "e": "Ativo Circulante de R$ 300.000 e Passivo Circulante de R$ 200.000. A liquidez corrente é:",
+   "a": [
+    "0,67",
+    "1,50",
+    "2,00",
+    "1,00",
+    "0,50"
+   ],
+   "c": 1,
+   "x": "Liquidez corrente = AC ÷ PC = 300.000 ÷ 200.000 = 1,5. Para cada R$ 1,00 de dívida de curto prazo, a empresa tem R$ 1,50 de bens e direitos de curto prazo para pagá-la.",
+   "f": "Índice de liquidez corrente = Ativo Circulante ÷ Passivo Circulante."
+  },
+  {
+   "id": "20261202-057",
+   "m": "aud",
+   "r": "Relatório",
+   "e": "O auditor obteve evidência suficiente e concluiu que as distorções são relevantes e generalizadas. Ele deve emitir opinião:",
+   "a": [
+    "sem ressalva",
+    "com ressalva",
+    "com abstenção",
+    "adversa",
+    "com parágrafo de ênfase apenas"
+   ],
+   "c": 3,
+   "x": "Distorção relevante e generalizada, com evidência suficiente = opinião adversa (NBC TA 705).",
+   "f": "NBC TA 705: modificações na opinião do auditor independente."
+  },
+  {
+   "id": "20261202-058",
+   "m": "aud",
+   "r": "Relatório",
+   "e": "Quando o auditor não consegue obter evidência suficiente e os possíveis efeitos são relevantes e generalizados, ele:",
+   "a": [
+    "abstém-se de expressar opinião.",
+    "emite opinião adversa.",
+    "emite opinião sem ressalva.",
+    "emite opinião com ressalva.",
+    "deve refazer o planejamento sem emitir relatório."
+   ],
+   "c": 0,
+   "x": "Limitação de escopo com efeitos possíveis relevantes e generalizados = abstenção de opinião.",
+   "f": "NBC TA 705: modificações na opinião do auditor independente."
+  },
+  {
+   "id": "20261202-059",
+   "m": "aud",
+   "r": "Relatório",
+   "e": "Distorções relevantes, mas não generalizadas, levam à opinião:",
+   "a": [
+    "adversa",
+    "sem ressalva",
+    "com ressalva",
+    "abstenção",
+    "com parágrafo de outros assuntos"
+   ],
+   "c": 2,
+   "x": "Relevante e não generalizada = com ressalva. Relevante e generalizada = adversa.",
+   "f": "NBC TA 705: modificações na opinião do auditor independente."
+  },
+  {
+   "id": "20261202-060",
+   "m": "aud",
+   "r": "Risco de auditoria",
+   "e": "O risco de que os procedimentos do auditor não detectem uma distorção relevante é o risco:",
+   "a": [
+    "inerente",
+    "de controle",
+    "de amostragem não estatística",
+    "de negócio",
+    "de detecção"
+   ],
+   "c": 4,
+   "x": "Risco de detecção é o único que depende diretamente do auditor, que o reduz ampliando a natureza, a época e a extensão dos testes.",
+   "f": "NBC TA 200: risco de auditoria = risco de distorção relevante × risco de detecção."
+  },
+  {
+   "id": "20261202-061",
+   "m": "aud",
+   "r": "Evidências",
+   "e": "A evidência obtida por meio de resposta escrita direta de um terceiro ao auditor é a:",
+   "a": [
+    "observação",
+    "inspeção física",
+    "recálculo",
+    "indagação interna",
+    "confirmação externa (circularização)"
+   ],
+   "c": 4,
+   "x": "Confirmação externa (NBC TA 505), como a circularização de bancos e clientes; costuma ser evidência de alta confiabilidade.",
+   "f": "NBC TA 505: confirmações externas."
+  },
+  {
+   "id": "20261202-062",
+   "m": "trib",
+   "r": "Conceito de tributo",
+   "e": "Segundo o art. 3º do CTN, NÃO é característica do tributo:",
+   "a": [
+    "ser prestação pecuniária compulsória",
+    "ser instituído em lei",
+    "ser cobrado mediante atividade administrativa plenamente vinculada",
+    "constituir sanção de ato ilícito",
+    "ser pago em moeda ou cujo valor nela se possa exprimir"
+   ],
+   "c": 3,
+   "x": "Tributo NÃO constitui sanção de ato ilícito; isso é o que o diferencia da multa.",
+   "f": "CTN, art. 3º."
+  },
+  {
+   "id": "20261202-063",
+   "m": "trib",
+   "r": "Suspensão do crédito",
+   "e": "É hipótese de suspensão da exigibilidade do crédito tributário:",
+   "a": [
+    "moratória",
+    "isenção",
+    "anistia",
+    "remissão",
+    "compensação"
+   ],
+   "c": 0,
+   "x": "Suspensão (art. 151 CTN): moratória, depósito integral, reclamações e recursos, liminar em MS, liminar ou tutela em outras ações e parcelamento. Remissão e compensação extinguem; isenção e anistia excluem.",
+   "f": "CTN, arts. 151 (suspensão), 156 (extinção) e 175 (exclusão)."
+  },
+  {
+   "id": "20261202-064",
+   "m": "trib",
+   "r": "Exclusão do crédito",
+   "e": "São hipóteses de exclusão do crédito tributário:",
+   "a": [
+    "remissão e compensação",
+    "isenção e anistia",
+    "moratória e parcelamento",
+    "decadência e prescrição",
+    "transação e pagamento"
+   ],
+   "c": 1,
+   "x": "Art. 175 do CTN: isenção e anistia excluem o crédito tributário.",
+   "f": "CTN, art. 175."
+  },
+  {
+   "id": "20261202-065",
+   "m": "trib",
+   "r": "Anterioridade",
+   "e": "É exceção tanto à anterioridade anual quanto à nonagesimal:",
+   "a": [
+    "IPI",
+    "Imposto de Renda",
+    "Imposto de Importação",
+    "ITR",
+    "IPTU"
+   ],
+   "c": 2,
+   "x": "II, IE, IOF e impostos extraordinários de guerra fogem às duas. O IPI respeita a nonagesimal; o IR respeita a anual.",
+   "f": "CF/88, art. 150, §1º."
+  },
+  {
+   "id": "20261202-066",
+   "m": "trib",
+   "r": "Responsabilidade",
+   "e": "Sobre a denúncia espontânea (art. 138 do CTN), é correto afirmar:",
+   "a": [
+    "exclui a responsabilidade pela infração se acompanhada do pagamento do tributo e dos juros.",
+    "pode ser feita após o início de procedimento de fiscalização.",
+    "dispensa o pagamento do tributo devido.",
+    "exige o pagamento de multa de mora.",
+    "só se aplica a tributos lançados de ofício."
+   ],
+   "c": 0,
+   "x": "Exige pagamento do tributo e dos juros de mora e não vale após o início de procedimento ou medida de fiscalização relacionados à infração.",
+   "f": "CTN, art. 138."
+  },
+  {
+   "id": "20261202-067",
+   "m": "trib",
+   "r": "Competência",
+   "e": "Sobre competência tributária, é correto afirmar:",
+   "a": [
+    "pode ser delegada por lei ordinária.",
+    "é exclusiva dos Estados.",
+    "perde-se pelo seu não exercício.",
+    "pode ser transferida a pessoas de direito privado.",
+    "é indelegável, mas as funções de arrecadar e fiscalizar podem ser atribuídas a outra pessoa jurídica de direito público."
+   ],
+   "c": 4,
+   "x": "Art. 7º do CTN: a competência é indelegável; a capacidade tributária ativa pode ser delegada. O não exercício não a transfere (art. 8º).",
+   "f": "CTN, arts. 7º e 8º."
+  },
+  {
+   "id": "20261202-068",
+   "m": "trib",
+   "r": "Lançamento",
+   "e": "No lançamento por homologação, o sujeito passivo:",
+   "a": [
+    "presta declaração e aguarda o cálculo do Fisco.",
+    "não tem dever de pagar até ser notificado.",
+    "antecipa o pagamento sem prévio exame da autoridade administrativa.",
+    "só paga após decisão judicial.",
+    "fica dispensado de qualquer obrigação acessória."
+   ],
+   "c": 2,
+   "x": "Art. 150 do CTN. Se a lei não fixar prazo, a homologação ocorre em 5 anos a contar do fato gerador (homologação tácita).",
+   "f": "CTN, art. 150, caput e §4º."
+  },
+  {
+   "id": "20261202-069",
+   "m": "trib",
+   "r": "Imunidades",
+   "e": "A imunidade recíproca impede que os entes federativos instituam, uns sobre os outros:",
+   "a": [
+    "qualquer tributo",
+    "impostos sobre patrimônio, renda ou serviços",
+    "taxas de polícia",
+    "contribuições sociais",
+    "contribuições de melhoria"
+   ],
+   "c": 1,
+   "x": "Art. 150, VI, a, CF: a imunidade alcança apenas impostos, e não taxas ou contribuições.",
+   "f": "CF/88, art. 150, VI, a."
+  },
+  {
+   "id": "20261202-070",
+   "m": "prev",
+   "r": "Seguridade social",
+   "e": "A seguridade social compreende ações destinadas a assegurar os direitos relativos à:",
+   "a": [
+    "saúde, educação e previdência",
+    "educação, saúde e moradia",
+    "previdência, trabalho e assistência",
+    "saúde, previdência e assistência social",
+    "assistência, segurança e previdência"
+   ],
+   "c": 3,
+   "x": "Art. 194 da CF: saúde, previdência social e assistência social.",
+   "f": "CF/88, art. 194."
+  },
+  {
+   "id": "20261202-071",
+   "m": "prev",
+   "r": "Seguridade social",
+   "e": "Das áreas da seguridade social, aquela de caráter contributivo e filiação obrigatória é:",
+   "a": [
+    "a saúde",
+    "a assistência social",
+    "nenhuma delas",
+    "todas as três",
+    "a previdência social"
+   ],
+   "c": 4,
+   "x": "A saúde é direito de todos e a assistência é prestada a quem dela necessitar, ambas independentemente de contribuição. A previdência é contributiva (art. 201).",
+   "f": "CF/88, arts. 196, 201 e 203."
+  },
+  {
+   "id": "20261202-072",
+   "m": "prev",
+   "r": "Custeio",
+   "e": "A contribuição a cargo da empresa sobre o total das remunerações pagas aos segurados empregados e avulsos (Lei 8.212/1991, art. 22, I) é de:",
+   "a": [
+    "11%",
+    "15%",
+    "8%",
+    "20%",
+    "27,5%"
+   ],
+   "c": 3,
+   "x": "20% sobre o total das remunerações, além do RAT/SAT e das contribuições a terceiros.",
+   "f": "Lei 8.212/1991, art. 22, I."
+  },
+  {
+   "id": "20261202-073",
+   "m": "prev",
+   "r": "Segurados",
+   "e": "É exemplo de segurado facultativo:",
+   "a": [
+    "o estudante maior de 16 anos sem atividade remunerada",
+    "o empregado doméstico",
+    "o trabalhador avulso",
+    "o empresário individual",
+    "o produtor rural em regime de economia familiar"
+   ],
+   "c": 0,
+   "x": "Facultativo é quem se filia sem exercer atividade que o torne segurado obrigatório (estudante, dona de casa, por exemplo).",
+   "f": "Lei 8.213/1991, art. 13."
+  },
+  {
+   "id": "20261202-074",
+   "m": "prev",
+   "r": "Crimes",
+   "e": "Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal, configura:",
+   "a": [
+    "sonegação fiscal",
+    "estelionato",
+    "apropriação indébita previdenciária",
+    "peculato",
+    "simples infração administrativa"
+   ],
+   "c": 2,
+   "x": "É apropriação indébita previdenciária (art. 168-A do Código Penal): a empresa desconta a contribuição do empregado e não a repassa. A sonegação previdenciária (art. 337-A) é diferente: suprimir ou reduzir contribuição por omissão ou fraude, como não declarar fatos geradores.",
+   "f": "Código Penal, arts. 168-A e 337-A."
+  },
+  {
+   "id": "20261202-075",
+   "m": "legt",
+   "r": "Reforma Tributária",
+   "e": "Com a Reforma Tributária (EC 132/2023), a CBS, de competência da União, substitui:",
+   "a": [
+    "o ICMS e o ISS",
+    "o PIS e a Cofins",
+    "o IPI e o IOF",
+    "o Imposto de Renda",
+    "a CSLL"
+   ],
+   "c": 1,
+   "x": "A CBS (federal) substitui PIS e Cofins. O IBS, compartilhado entre Estados, DF e Municípios, substitui ICMS e ISS.",
+   "f": "CF/88, arts. 195, V (CBS) e 156-A (IBS), com redação da EC 132/2023; LC 214/2025."
+  },
+  {
+   "id": "20261202-076",
+   "m": "legt",
+   "r": "Imposto Seletivo",
+   "e": "O Imposto Seletivo incide sobre:",
+   "a": [
+    "todos os bens e serviços, com alíquota única",
+    "a renda de pessoas físicas",
+    "apenas operações financeiras",
+    "bens e serviços prejudiciais à saúde ou ao meio ambiente",
+    "exclusivamente as exportações"
+   ],
+   "c": 3,
+   "x": "O IS tem função extrafiscal: desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente. Não incide sobre exportações.",
+   "f": "CF/88, art. 153, VIII, com redação da EC 132/2023; LC 214/2025."
+  },
+  {
+   "id": "20261202-077",
+   "m": "legt",
+   "r": "Reforma Tributária",
+   "e": "A competência para instituir o IBS é:",
+   "a": [
+    "compartilhada entre Estados, Distrito Federal e Municípios",
+    "exclusiva da União",
+    "exclusiva dos Municípios",
+    "exclusiva dos Estados",
+    "da União e dos Estados, apenas"
+   ],
+   "c": 0,
+   "x": "O IBS é de competência compartilhada entre Estados, DF e Municípios, com gestão pelo Comitê Gestor.",
+   "f": "CF/88, art. 156-A (EC 132/2023); LC 214/2025."
+  },
+  {
+   "id": "20261202-078",
+   "m": "legt",
+   "r": "CBS",
+   "e": "O mecanismo de split payment previsto para a CBS e o IBS consiste em:",
+   "a": [
+    "parcelar o tributo em 12 meses.",
+    "segregar e recolher o tributo no momento da liquidação financeira (pagamento) da operação.",
+    "dividir a arrecadação entre União e Estados no fim do ano.",
+    "isentar operações de pequeno valor.",
+    "pagar o tributo em duas guias separadas pelo contribuinte."
+   ],
+   "c": 1,
+   "x": "No split payment, o valor do tributo é separado e destinado ao Fisco no momento do pagamento da operação.",
+   "f": "LC 214/2025 (split payment)."
+  },
+  {
+   "id": "20261202-079",
+   "m": "legt",
+   "r": "IRPJ",
+   "e": "Estão obrigadas à apuração pelo lucro real, entre outras, as pessoas jurídicas cuja receita total no ano-calendário anterior seja superior a:",
+   "a": [
+    "R$ 4,8 milhões",
+    "R$ 300 milhões",
+    "R$ 48 milhões",
+    "R$ 100 milhões",
+    "R$ 78 milhões"
+   ],
+   "c": 4,
+   "x": "Art. 14, I, da Lei 9.718/1998 (redação da Lei 12.814/2013): receita total acima de R$ 78 milhões.",
+   "f": "Lei 9.718/1998, art. 14, I."
+  },
+  {
+   "id": "20261202-080",
+   "m": "legt",
+   "r": "IRPJ",
+   "e": "No regime do lucro presumido, a base de cálculo do IRPJ é obtida:",
+   "a": [
+    "pelo lucro contábil ajustado por adições e exclusões.",
+    "pelo valor do patrimônio líquido.",
+    "pela aplicação de percentuais de presunção sobre a receita bruta.",
+    "pela folha de salários.",
+    "pelo arbitramento da autoridade fiscal."
+   ],
+   "c": 2,
+   "x": "Aplicam-se percentuais definidos em lei sobre a receita bruta, conforme a atividade. Adições e exclusões são do lucro real.",
+   "f": "Lei 9.249/1995, art. 15."
+  },
+  {
+   "id": "20261202-081",
+   "m": "legt",
+   "r": "PAF",
+   "e": "Pelo Decreto 70.235/1972, o prazo para o contribuinte apresentar impugnação ao lançamento é de:",
+   "a": [
+    "15 dias",
+    "30 dias",
+    "60 dias",
+    "10 dias",
+    "5 anos"
+   ],
+   "c": 1,
+   "x": "Art. 15: 30 dias contados da data da ciência da intimação da exigência.",
+   "f": "Decreto 70.235/1972, art. 15."
+  },
+  {
+   "id": "20261202-082",
+   "m": "ci",
+   "r": "OMC/GATT",
+   "e": "Pelo princípio da nação mais favorecida, previsto no GATT:",
+   "a": [
+    "cada país pode escolher seus parceiros preferenciais livremente.",
+    "os países em desenvolvimento ficam isentos de tarifas.",
+    "o produto importado deve ter tratamento igual ao nacional após internalizado.",
+    "a vantagem concedida a um membro deve ser estendida imediata e incondicionalmente aos demais.",
+    "proíbe-se a cobrança de qualquer tarifa de importação."
+   ],
+   "c": 3,
+   "x": "Igualar o importado ao nacional após a internalização é o princípio do tratamento nacional, outro pilar do GATT.",
+   "f": "GATT 1994, art. I."
+  },
+  {
+   "id": "20261202-083",
+   "m": "ci",
+   "r": "OMC/GATT",
+   "e": "O princípio que proíbe tratar o produto importado, depois de internalizado, de forma menos favorável que o similar nacional é o:",
+   "a": [
+    "da nação mais favorecida",
+    "da consolidação tarifária",
+    "da reciprocidade",
+    "da transparência",
+    "do tratamento nacional"
+   ],
+   "c": 4,
+   "x": "O tratamento nacional (art. III do GATT) proíbe discriminar o produto importado depois que ele entra no mercado interno, por exemplo com tributos internos maiores. Não impede o imposto de importação na fronteira. Nação mais favorecida trata da igualdade entre os parceiros estrangeiros.",
+   "f": "GATT 1994, art. III."
+  },
+  {
+   "id": "20261202-084",
+   "m": "ci",
+   "r": "Defesa comercial",
+   "e": "Segundo as regras da OMC, configura a prática de dumping:",
+   "a": [
+    "a exportação a preço inferior ao valor normal praticado no mercado do país exportador.",
+    "a concessão de subsídio pelo governo exportador.",
+    "o aumento repentino de importações sem prática desleal.",
+    "a cobrança de tarifa acima da consolidada.",
+    "a imposição de cotas de exportação."
+   ],
+   "c": 0,
+   "x": "Dumping é prática desleal da empresa exportadora. Subsídio leva a medidas compensatórias; surto de importações sem deslealdade leva a salvaguardas.",
+   "f": "Art. VI do GATT 1994 e Acordo Antidumping da OMC; Decreto 8.058/2013."
+  },
+  {
+   "id": "20261202-085",
+   "m": "ci",
+   "r": "Incoterms",
+   "e": "O Incoterm em que o vendedor assume a menor obrigação, apenas disponibilizando a mercadoria em seu estabelecimento, é:",
+   "a": [
+    "DDP",
+    "CIF",
+    "EXW",
+    "FOB",
+    "DAP"
+   ],
+   "c": 2,
+   "x": "EXW (Ex Works): obrigação mínima do vendedor. DDP é o oposto: obrigação máxima.",
+   "f": "Incoterms 2020 (Câmara de Comércio Internacional)."
+  },
+  {
+   "id": "20261202-086",
+   "m": "ci",
+   "r": "Integração regional",
+   "e": "O estágio atual do Mercosul é classificado como:",
+   "a": [
+    "zona de livre comércio pura",
+    "área de preferências tarifárias apenas",
+    "mercado comum plenamente implantado",
+    "união econômica e monetária",
+    "união aduaneira imperfeita"
+   ],
+   "c": 4,
+   "x": "O Mercosul tem Tarifa Externa Comum (TEC), mas com listas de exceção, daí “imperfeita”. O objetivo declarado é o mercado comum.",
+   "f": "Tratado de Assunção (1991) e Tarifa Externa Comum do Mercosul."
+  },
+  {
+   "id": "20261202-087",
+   "m": "adu",
+   "r": "Regimes especiais",
+   "e": "O drawback, na modalidade suspensão, permite:",
+   "a": [
+    "isentar o Imposto de Renda do exportador.",
+    "reimportar mercadoria exportada sem tributos em qualquer caso.",
+    "importar insumos com suspensão de tributos para emprego em produto a ser exportado.",
+    "armazenar mercadorias em recinto alfandegado por prazo indeterminado.",
+    "trazer bagagem acima da cota sem tributação."
+   ],
+   "c": 2,
+   "x": "O drawback é incentivo à exportação: desonera insumos importados (ou adquiridos no mercado interno) usados na produção do bem exportado.",
+   "f": "Regulamento Aduaneiro (Decreto 6.759/2009), art. 383 e seguintes."
+  },
+  {
+   "id": "20261202-088",
+   "m": "adu",
+   "r": "Regimes especiais",
+   "e": "O regime que permite a permanência no País, por prazo fixado, de bens destinados a retornar ao exterior, com suspensão total ou parcial de tributos, é:",
+   "a": [
+    "drawback",
+    "admissão temporária",
+    "exportação temporária",
+    "entreposto aduaneiro na exportação",
+    "trânsito aduaneiro"
+   ],
+   "c": 1,
+   "x": "Admissão temporária (ex.: equipamentos para feiras e eventos). A suspensão parcial ocorre quando o bem é usado na prestação de serviços ou na produção.",
+   "f": "Regulamento Aduaneiro (Decreto 6.759/2009), art. 353 e seguintes."
+  },
+  {
+   "id": "20261202-089",
+   "m": "adu",
+   "r": "Tributos",
+   "e": "O fato gerador do Imposto de Importação é:",
+   "a": [
+    "a saída da mercadoria do país de origem.",
+    "o embarque no exterior.",
+    "o pagamento da fatura comercial.",
+    "a entrada da mercadoria estrangeira no território nacional.",
+    "a venda da mercadoria no mercado interno."
+   ],
+   "c": 3,
+   "x": "Art. 19 do CTN. Para efeito de cálculo, considera-se ocorrido na data do registro da declaração de importação para consumo.",
+   "f": "CTN, art. 19; Regulamento Aduaneiro, arts. 72 e 73."
+  },
+  {
+   "id": "20261202-090",
+   "m": "adu",
+   "r": "Despacho",
+   "e": "No despacho de importação, a seleção para o canal vermelho indica que a mercadoria será desembaraçada após:",
+   "a": [
+    "exame documental e verificação física",
+    "exame documental apenas",
+    "nenhuma verificação",
+    "apenas conferência do valor aduaneiro",
+    "pagamento de multa"
+   ],
+   "c": 0,
+   "x": "Verde: desembaraço automático; amarelo: exame documental; vermelho: documental + físico; cinza: documental, físico e procedimento especial de controle aduaneiro.",
+   "f": "IN SRF 680/2006 (canais de conferência aduaneira)."
+  },
+  {
+   "id": "20261202-091",
+   "m": "adu",
+   "r": "Valoração",
+   "e": "A base de cálculo do Imposto de Importação, quando a alíquota é ad valorem, é:",
+   "a": [
+    "o preço de venda no mercado interno",
+    "o valor declarado livremente pelo importador, sem regras",
+    "o valor aduaneiro apurado segundo o Acordo de Valoração Aduaneira (GATT 1994)",
+    "o custo de produção no Brasil",
+    "o valor da fatura sem frete e seguro, sempre"
+   ],
+   "c": 2,
+   "x": "Valor aduaneiro conforme o Acordo de Valoração; o primeiro método é o do valor de transação.",
+   "f": "Acordo de Valoração Aduaneira (art. VII do GATT 1994); Regulamento Aduaneiro, art. 75."
+  },
+  {
+   "id": "20261202-092",
+   "m": "adu",
+   "r": "Penalidades",
+   "e": "A pena de perdimento consiste:",
+   "a": [
+    "na multa de 1% sobre o valor aduaneiro.",
+    "na devolução da mercadoria ao exterior às custas do Fisco.",
+    "na suspensão do CNPJ por 30 dias.",
+    "na perda da propriedade da mercadoria em favor da União.",
+    "na cobrança em dobro do Imposto de Importação."
+   ],
+   "c": 3,
+   "x": "O perdimento transfere a mercadoria à União, em hipóteses como abandono, ocultação ou falsificação documental. Pode ser convertido em multa se a mercadoria não for localizada.",
+   "f": "Decreto-Lei 1.455/1976, art. 23; Regulamento Aduaneiro, art. 689."
+  }
+ ]
+}

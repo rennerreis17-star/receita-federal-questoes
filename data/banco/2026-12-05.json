@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-05",
+ "titulo": "Questões do dia 05/12/2026",
+ "questoes": [
+  {
+   "id": "20261205-001",
+   "m": "port",
+   "r": "Funções do SE",
+   "e": "Assinale a opção em que o vocábulo SE funciona como partícula apassivadora (pronome apassivador).",
+   "a": [
+    "Precisa-se de auditores com experiência em comércio exterior.",
+    "Publicaram-se os editais do concurso na semana passada.",
+    "O auditor perguntou se o contribuinte havia retificado a declaração.",
+    "Os dois servidores cumprimentaram-se no início da reunião.",
+    "Se o prazo terminar sem pagamento, o crédito será inscrito em dívida ativa."
+   ],
+   "c": 1,
+   "x": "Há partícula apassivadora quando o SE acompanha verbo transitivo direto e a frase pode ser passada para a voz passiva analítica: “Publicaram-se os editais” = “Os editais foram publicados”. Por isso o verbo concorda com o sujeito paciente (“editais”, plural). Na A, o verbo “precisar” é transitivo indireto (precisa-se DE), não admite voz passiva, e o SE é índice de indeterminação do sujeito; o verbo fica sempre no singular. Na C, o SE introduz oração subordinada substantiva (perguntou isso): é conjunção integrante. Na D, é pronome reflexivo recíproco (um cumprimentou o outro). Na E, é conjunção subordinativa condicional (caso o prazo termine). Teste rápido: VTD + SE que permite a troca por “ser + particípio” = apassivadora.",
+   "f": "Gramática normativa: voz passiva sintética, índice de indeterminação do sujeito, pronomes reflexivos e conjunções subordinativas (integrante e condicional)."
+  },
+  {
+   "id": "20261205-002",
+   "m": "ingl",
+   "r": "Referência pronominal",
+   "e": "Read the text: “Last month, the tax office sent warning letters to 2,000 small firms that had not filed their annual returns. Most of them replied within a week, and many said the delay had been caused by problems with their accounting software. The office has now extended the deadline for those firms.” In the text, the pronoun “them” refers to:",
+   "a": [
+    "the warning letters.",
+    "the annual returns.",
+    "the tax office staff.",
+    "the small firms.",
+    "the accounting software problems."
+   ],
+   "c": 3,
+   "x": "Pronomes de referência retomam um termo anterior compatível em número e em sentido. “Them” é plural e é sujeito de “replied” (responderam). Quem pode responder a uma carta de advertência são as empresas que a receberam, ou seja, “the small firms”; a frase seguinte confirma isso ao dizer que “many said the delay had been caused...”, algo que só as empresas poderiam alegar. “The warning letters” (A) e “the annual returns” (B) também são plurais e aparecem antes, mas cartas e declarações não respondem: é a pegadinha da proximidade. “The tax office” (C) é singular e é quem enviou as cartas, não quem respondeu. “Accounting software problems” (E) aparece depois do pronome, então não pode ser seu antecedente.",
+   "f": "Reading comprehension: pronominal reference (anaphora) and agreement in number and meaning."
+  },
+  {
+   "id": "20261205-003",
+   "m": "rlm",
+   "r": "Variância e desvio padrão",
+   "e": "Considere o conjunto de dados {3, 5, 7, 9, 11}, tratado como uma população. Assinale a afirmativa correta.",
+   "a": [
+    "A variância é 8 e, se cada valor for multiplicado por 3, a nova variância será 72.",
+    "A variância é 10 e o desvio padrão é a raiz quadrada de 10.",
+    "A variância é 8 e, se for somado 5 a cada valor, a nova variância será 13.",
+    "O desvio padrão é 8 e, se cada valor for multiplicado por 3, o novo desvio padrão será 24.",
+    "A variância é 8 e, se cada valor for multiplicado por 3, a nova variância será 24."
+   ],
+   "c": 0,
+   "x": "Média = (3+5+7+9+11)/5 = 35/5 = 7. Desvios: -4, -2, 0, 2, 4. Quadrados: 16, 4, 0, 4, 16, soma 40. Variância populacional = 40/5 = 8 (desvio padrão = raiz de 8). Propriedades: somar uma constante a todos os valores não altera a variância (só desloca a média), por isso C está errada (continua 8). Multiplicar todos os valores por k multiplica o desvio padrão por k e a variância por k ao quadrado: 8 x 9 = 72, o que torna A correta e E errada (E multiplicou só por 3). B usa a variância amostral (40/4 = 10), que não se aplica porque o enunciado fala em população. D confunde variância com desvio padrão.",
+   "f": "Estatística descritiva: variância populacional = soma (xi - média)² / N; Var(kX) = k²·Var(X); Var(X + c) = Var(X)."
+  },
+  {
+   "id": "20261205-004",
+   "m": "const",
+   "r": "Direitos políticos",
+   "e": "Acerca dos direitos políticos, nos termos da Constituição Federal de 1988, assinale a afirmativa correta.",
+   "a": [
+    "O alistamento eleitoral e o voto são facultativos para os maiores de dezesseis e menores de dezoito anos e obrigatórios para os analfabetos.",
+    "Os conscritos, durante o período do serviço militar obrigatório, podem alistar-se como eleitores, embora sejam inelegíveis.",
+    "A idade mínima de trinta e cinco anos é condição de elegibilidade para Presidente da República, Senador e Governador de Estado.",
+    "Os analfabetos são alistáveis e elegíveis, desde que comprovem domicílio eleitoral na circunscrição.",
+    "É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos previstos na Constituição, como a condenação criminal transitada em julgado, enquanto durarem seus efeitos."
+   ],
+   "c": 4,
+   "x": "O art. 15 da CF proíbe a cassação de direitos políticos e admite apenas perda ou suspensão nas hipóteses que enumera, entre elas a condenação criminal transitada em julgado, enquanto durarem seus efeitos (inciso III): a alternativa E reproduz essa regra. A erra porque, para os analfabetos, o alistamento e o voto são facultativos, não obrigatórios (art. 14, §1º, II). B erra porque os conscritos, durante o serviço militar obrigatório, sequer podem se alistar (art. 14, §2º). C erra porque a idade mínima de Governador e Vice é 30 anos; 35 anos vale para Presidente, Vice-Presidente e Senador (art. 14, §3º, VI). D erra porque os analfabetos podem votar, mas são inelegíveis (art. 14, §4º).",
+   "f": "CF/1988, art. 14, §§ 1º a 4º, e art. 15, III."
+  },
+  {
+   "id": "20261205-005",
+   "m": "adm",
+   "r": "Serviços públicos: extinção da concessão",
+   "e": "O Município X, por razões de interesse público, decidiu retomar o serviço de transporte coletivo concedido à empresa Y antes do término do prazo contratual, sem que a concessionária tenha cometido qualquer falta. Nos termos da Lei 8.987/1995, essa forma de extinção da concessão:",
+   "a": [
+    "é a caducidade, declarada por decreto do poder concedente, independentemente de indenização.",
+    "é a rescisão, que depende de ação judicial proposta pelo poder concedente.",
+    "é a encampação, que exige lei autorizativa específica e prévio pagamento de indenização.",
+    "é a anulação, que pode ser feita a qualquer tempo, sem direito a indenização.",
+    "é a encampação, que pode ser feita por simples decreto, com indenização paga ao final, em até cinco anos."
+   ],
+   "c": 2,
+   "x": "A retomada do serviço durante o prazo da concessão, por motivo de interesse público e sem culpa da concessionária, chama-se encampação. A Lei 8.987/1995 exige dois requisitos: lei autorizativa específica e prévio pagamento da indenização (art. 37). Por isso E está errada: não basta decreto e a indenização não pode ser posterior. A caducidade (A) pressupõe inexecução total ou parcial do contrato pela concessionária, sendo declarada por decreto após processo administrativo com ampla defesa (art. 38); não é o caso, pois não houve falta. A rescisão (B) é a extinção por iniciativa da concessionária, por descumprimento do poder concedente, e se faz por ação judicial (art. 39). A anulação (D) decorre de ilegalidade, que o enunciado não menciona.",
+   "f": "Lei 8.987/1995, arts. 35, 37, 38 e 39."
+  },
+  {
+   "id": "20261205-006",
+   "m": "eco",
+   "r": "Contas nacionais",
+   "e": "Uma economia apresentou, em determinado ano, os seguintes dados (em bilhões de unidades monetárias): Produto Interno Bruto a preços de mercado = 1.000; impostos indiretos = 150; subsídios = 30; depreciação = 80; renda líquida enviada ao exterior = 40. A Renda Nacional, entendida como o Produto Nacional Líquido a custo de fatores, é igual a:",
+   "a": [
+    "760",
+    "700",
+    "800",
+    "880",
+    "960"
+   ],
+   "c": 0,
+   "x": "Partindo do PIB a preços de mercado, fazem-se três passagens. (1) Interno para nacional: subtrai-se a renda líquida enviada ao exterior: 1.000 - 40 = 960 (PNB pm, alternativa E). (2) Bruto para líquido: subtrai-se a depreciação: 960 - 80 = 880 (PNL pm). (3) Preço de mercado para custo de fatores: subtraem-se os impostos indiretos e somam-se os subsídios: 880 - 150 + 30 = 760. Logo, RN = 760. A alternativa B (700) resulta do erro comum de subtrair os subsídios em vez de somá-los. A C (800) esquece de descontar a renda enviada ao exterior. A D (880) é o PNL a preços de mercado, sem o ajuste de impostos indiretos e subsídios.",
+   "f": "Contabilidade social: PNB = PIB - RLEE; PNL = PNB - depreciação; PNL cf = PNL pm - impostos indiretos + subsídios."
+  },
+  {
+   "id": "20261205-007",
+   "m": "agp",
+   "r": "Liderança situacional",
+   "e": "Helena, chefe de uma equipe da Receita Federal, recebeu servidores recém-empossados, muito motivados e dispostos a assumir tarefas, mas que ainda não dominam os sistemas e os procedimentos de fiscalização. Segundo o modelo de liderança situacional de Hersey e Blanchard, o estilo mais adequado para Helena nesse momento é:",
+   "a": [
+    "determinar, com alta orientação para a tarefa e baixa orientação para o relacionamento.",
+    "compartilhar, com baixa orientação para a tarefa e alta orientação para o relacionamento.",
+    "delegar, com baixa orientação para a tarefa e baixa orientação para o relacionamento.",
+    "deixar a equipe livre (laissez-faire), já que o entusiasmo dispensa orientação.",
+    "persuadir, com alta orientação para a tarefa e alta orientação para o relacionamento."
+   ],
+   "c": 4,
+   "x": "No modelo de Hersey e Blanchard, o estilo depende da maturidade (prontidão) do liderado, que combina capacidade e disposição. Liderados com baixa capacidade e alta disposição (maturidade M2) precisam de muita instrução sobre a tarefa, porque ainda não sabem fazer, e de apoio e explicação, para manter o entusiasmo: é o estilo persuadir (ou vender), alta tarefa e alto relacionamento. Determinar (A) é indicado para M1, quem não sabe e não está disposto. Compartilhar (B) serve a M3, quem sabe fazer mas está inseguro ou pouco motivado. Delegar (C) serve a M4, quem é capaz e disposto. D não é estilo do modelo e ignora que a equipe ainda não domina o trabalho.",
+   "f": "Teoria da Liderança Situacional (Hersey e Blanchard): estilos E1 determinar, E2 persuadir, E3 compartilhar, E4 delegar, ajustados aos níveis de maturidade M1 a M4."
+  },
+  {
+   "id": "20261205-008",
+   "m": "dados",
+   "r": "Tipos de dados",
+   "e": "A equipe de dados de uma unidade fiscal recebe três tipos de informação: tabelas de um banco relacional com colunas fixas, arquivos XML de documentos fiscais eletrônicos e gravações de áudio do atendimento ao contribuinte. Sobre a classificação desses dados, assinale a afirmativa correta.",
+   "a": [
+    "As gravações de áudio são dados estruturados, pois ficam armazenadas em arquivos com formato definido.",
+    "Os arquivos XML são dados semiestruturados, pois têm marcações que organizam a informação de forma hierárquica, sem a rigidez de linhas e colunas de uma tabela relacional.",
+    "As tabelas do banco relacional são dados não estruturados, pois podem conter campos de texto.",
+    "Dados semiestruturados não podem ser lidos por programas de computador sem conversão manual prévia.",
+    "Os três tipos são igualmente estruturados, já que todos estão em formato digital."
+   ],
+   "c": 1,
+   "x": "Dados estruturados seguem um esquema fixo de linhas e colunas, como as tabelas de um banco relacional, e podem ser consultados diretamente com SQL; por isso C está errada (ter campo de texto não muda a natureza da tabela). Dados semiestruturados não ficam em tabelas rígidas, mas carregam marcações (tags, chaves) que descrevem e organizam o conteúdo em hierarquia, como XML e JSON: é o caso dos documentos fiscais eletrônicos, e B está correta. Dados não estruturados não têm organização interna pré-definida, como áudios, imagens, vídeos e textos livres; logo A está errada, pois o formato do arquivo não dá estrutura ao conteúdo. D erra porque XML e JSON são lidos automaticamente por programas (parsers). E erra porque estar em formato digital não torna um dado estruturado.",
+   "f": "Fundamentos de dados: classificação em estruturados, semiestruturados (XML, JSON) e não estruturados (texto livre, áudio, imagem, vídeo)."
+  },
+  {
+   "id": "20261205-009",
+   "m": "cont",
+   "r": "DVA",
+   "e": "A Cia. Delta apresentou, no exercício, os seguintes dados (em R$): vendas de mercadorias, incluídos os tributos incidentes sobre elas, 1.000.000; custo das mercadorias vendidas, materiais, energia e serviços de terceiros, 400.000; salários e encargos, 200.000; depreciação, 50.000; receitas financeiras, 30.000. Na Demonstração do Valor Adicionado (CPC 09), o valor adicionado total a distribuir é:",
+   "a": [
+    "R$ 600.000",
+    "R$ 550.000",
+    "R$ 630.000",
+    "R$ 580.000",
+    "R$ 650.000"
+   ],
+   "c": 3,
+   "x": "Na DVA, as receitas são consideradas pelo valor bruto, incluindo os tributos sobre vendas. Roteiro: receitas 1.000.000 (-) insumos adquiridos de terceiros 400.000 = valor adicionado bruto 600.000 (alternativa A). (-) depreciação 50.000 = valor adicionado líquido produzido pela entidade 550.000 (alternativa B). (+) valor adicionado recebido em transferência (receitas financeiras) 30.000 = valor adicionado total a distribuir 580.000. Os salários e encargos não são deduzidos: eles fazem parte da distribuição do valor adicionado (pessoal), assim como os tributos, os juros e os lucros. A alternativa C (630.000) esquece a depreciação, e a E (650.000) soma a depreciação em vez de subtraí-la.",
+   "f": "CPC 09 – Demonstração do Valor Adicionado (estrutura: receitas, insumos adquiridos de terceiros, retenções, valor adicionado recebido em transferência e distribuição)."
+  },
+  {
+   "id": "20261205-010",
+   "m": "aud",
+   "r": "Amostragem em auditoria",
+   "e": "De acordo com a NBC TA 530 – Amostragem em Auditoria, assinale a afirmativa correta.",
+   "a": [
+    "O risco de amostragem é eliminado quando o auditor utiliza amostragem estatística.",
+    "Risco não resultante da amostragem é o risco de a conclusão do auditor, baseada em amostra, ser diferente da que seria obtida se toda a população fosse submetida ao mesmo procedimento.",
+    "Na amostragem estatística, os itens são selecionados aleatoriamente e a teoria da probabilidade é usada para avaliar os resultados da amostra, inclusive para mensurar o risco de amostragem.",
+    "Selecionar para teste todos os itens acima de determinado valor é uma forma de amostragem estatística.",
+    "Anomalia é a distorção ou o desvio que o auditor considera representativo de distorções ou desvios existentes na população."
+   ],
+   "c": 2,
+   "x": "A NBC TA 530 define amostragem estatística como a abordagem que tem seleção aleatória dos itens e uso da teoria das probabilidades para avaliar os resultados, incluindo a mensuração do risco de amostragem; qualquer abordagem sem essas duas características é não estatística. Por isso C está correta. A erra porque o risco de amostragem existe sempre que se examina menos de 100% da população; a amostragem estatística permite medi-lo, não eliminá-lo. B troca os conceitos: o que ela descreve é justamente o risco de amostragem; o risco não resultante da amostragem decorre de outros fatores, como procedimento inadequado ou erro de interpretação da evidência. D erra porque selecionar itens específicos (por exemplo, todos acima de um valor) não é amostragem. E erra porque anomalia é a distorção comprovadamente NÃO representativa da população.",
+   "f": "NBC TA 530 – Amostragem em Auditoria (definições de risco de amostragem, risco não resultante da amostragem, amostragem estatística e anomalia)."
+  },
+  {
+   "id": "20261205-011",
+   "m": "trib",
+   "r": "Garantias: fraude à execução fiscal",
+   "e": "A empresa Alfa Ltda. teve crédito tributário federal regularmente inscrito em dívida ativa em março. Em maio, antes do ajuizamento da execução fiscal, vendeu seu único imóvel a terceiro, sem reservar outros bens ou rendas para o pagamento da dívida. Nos termos do CTN, essa alienação:",
+   "a": [
+    "não configura fraude, pois a execução fiscal ainda não havia sido ajuizada.",
+    "não configura fraude, pois a presunção só surge após a citação do devedor na execução fiscal.",
+    "só será considerada fraudulenta se a Fazenda provar a má-fé do adquirente, conforme a Súmula 375 do STJ.",
+    "presume-se fraudulenta, ainda que a empresa tivesse reservado bens suficientes ao total pagamento da dívida inscrita.",
+    "presume-se fraudulenta, pois basta a inscrição do crédito em dívida ativa, sendo desnecessários o ajuizamento e a citação."
+   ],
+   "c": 4,
+   "x": "Desde a LC 118/2005, o art. 185 do CTN presume fraudulenta a alienação ou oneração de bens por sujeito passivo em débito com a Fazenda Pública por crédito tributário regularmente inscrito em dívida ativa. O marco é a inscrição, não o ajuizamento nem a citação; logo E está correta, e A e B estão erradas (a exigência de execução em fase de citação era a redação anterior a 2005). C erra porque o STJ, em recurso repetitivo, firmou que a Súmula 375 (que exige registro da penhora ou prova de má-fé) não se aplica às execuções fiscais: a presunção do art. 185 é absoluta e dispensa prova do conluio do adquirente. D erra porque o parágrafo único do art. 185 afasta a presunção quando o devedor reserva bens ou rendas suficientes ao total pagamento da dívida inscrita.",
+   "f": "CTN, art. 185 e parágrafo único (redação da LC 118/2005); STJ, REsp 1.141.990/PR (recurso repetitivo)."
+  },
+  {
+   "id": "20261205-012",
+   "m": "prev",
+   "r": "Salário de contribuição",
+   "e": "Segundo a Lei 8.212/1991, integra o salário de contribuição do segurado empregado:",
+   "a": [
+    "a gratificação natalina (décimo terceiro salário).",
+    "as férias indenizadas e o respectivo adicional constitucional.",
+    "a participação nos lucros ou resultados da empresa, paga de acordo com lei específica.",
+    "a parcela recebida a título de vale-transporte, na forma da legislação própria.",
+    "as importâncias recebidas a título de ganhos eventuais e os abonos expressamente desvinculados do salário."
+   ],
+   "c": 0,
+   "x": "O art. 28, §7º, da Lei 8.212/1991 estabelece que o décimo terceiro salário (gratificação natalina) integra o salário de contribuição, exceto para o cálculo de benefício; por isso a contribuição incide sobre ele, e A está correta. As demais parcelas estão no rol do §9º do mesmo artigo, que lista o que NÃO integra o salário de contribuição: férias indenizadas e o respectivo adicional constitucional (alínea d), pois têm natureza indenizatória; a participação nos lucros ou resultados paga de acordo com lei específica (alínea j); o vale-transporte recebido na forma da legislação própria (alínea f); e os ganhos eventuais e abonos expressamente desvinculados do salário (alínea e, item 7). Atenção: férias gozadas, ao contrário das indenizadas, integram.",
+   "f": "Lei 8.212/1991, art. 28, §7º e §9º."
+  },
+  {
+   "id": "20261205-013",
+   "m": "legt",
+   "r": "IRPJ: lucro arbitrado",
+   "e": "Sobre a apuração do IRPJ com base no lucro arbitrado, assinale a afirmativa correta.",
+   "a": [
+    "O lucro arbitrado só pode ser determinado de ofício pela autoridade fiscal, sendo vedado à pessoa jurídica adotá-lo por iniciativa própria.",
+    "Quando a receita bruta não é conhecida, o lucro não pode ser arbitrado, restando à autoridade fiscal apenas a aplicação de multa.",
+    "É hipótese de arbitramento do lucro a opção indevida da pessoa jurídica pela tributação com base no lucro presumido.",
+    "O arbitramento alcança exclusivamente o IRPJ, sem reflexo na base de cálculo da CSLL.",
+    "Conhecida a receita bruta, o lucro arbitrado é obtido pela aplicação dos mesmos percentuais do lucro presumido, sem qualquer acréscimo."
+   ],
+   "c": 2,
+   "x": "A Lei 8.981/1995 (art. 47) enumera as hipóteses de arbitramento, entre elas a opção indevida pelo lucro presumido, como a de empresa obrigada ao lucro real que escolhe o presumido: C está correta. A erra porque a pessoa jurídica pode fazer o autoarbitramento quando conhece sua receita bruta e ocorre alguma hipótese de arbitramento. B erra porque, desconhecida a receita bruta, a lei prevê bases alternativas (por exemplo, o lucro real conhecido de período anterior, o ativo ou o capital social, com coeficientes próprios). D erra porque o arbitramento também se reflete na CSLL, que possui base de cálculo própria para o lucro arbitrado. E erra porque o art. 16 da Lei 9.249/1995 manda aplicar os percentuais do lucro presumido acrescidos de 20%, o que torna o arbitramento mais oneroso.",
+   "f": "Lei 8.981/1995, arts. 47 e 51; Lei 9.249/1995, art. 16; RIR/2018 (Decreto 9.580/2018)."
+  },
+  {
+   "id": "20261205-014",
+   "m": "ci",
+   "r": "Incoterms 2020: seguro",
+   "e": "Uma exportadora brasileira negocia a venda de máquinas e precisa definir o Incoterm. Segundo as regras Incoterms 2020 da Câmara de Comércio Internacional, assinale a afirmativa correta.",
+   "a": [
+    "No CIF, o vendedor deve contratar seguro com a cobertura mais ampla, correspondente às Cláusulas (A) do Institute Cargo Clauses.",
+    "No CIP, o vendedor deve contratar seguro com cobertura ampla, correspondente às Cláusulas (A), enquanto no CIF a exigência mínima continua sendo a das Cláusulas (C).",
+    "O DAT foi mantido nos Incoterms 2020 para as entregas com a mercadoria descarregada em terminal.",
+    "No FOB, aplicável a qualquer modal, o risco passa ao comprador quando a mercadoria é entregue ao primeiro transportador.",
+    "No DDP, o comprador é responsável pelo desembaraço de importação e pelo pagamento dos tributos devidos na importação."
+   ],
+   "c": 1,
+   "x": "Uma das novidades dos Incoterms 2020 foi diferenciar o seguro: no CIP (qualquer modal), o vendedor deve contratar cobertura ampla, das Cláusulas (A) do Institute Cargo Clauses; no CIF (marítimo e hidroviário), manteve-se a cobertura mínima das Cláusulas (C), embora as partes possam pactuar mais. Em ambos, o valor mínimo segurado é o preço do contrato mais 10%. Por isso B está correta e A, errada. C erra porque o DAT foi substituído pelo DPU (Delivered at Place Unloaded), que admite descarga em qualquer local, não só em terminal. D erra porque o FOB é exclusivo do transporte marítimo e hidroviário, com risco transferido a bordo do navio; a entrega ao primeiro transportador descreve o FCA. E erra porque no DDP o vendedor assume o desembaraço e os tributos de importação: é a obrigação máxima do vendedor.",
+   "f": "Incoterms 2020 (Câmara de Comércio Internacional): regras CIP, CIF, DPU, FOB, FCA e DDP."
+  },
+  {
+   "id": "20261205-015",
+   "m": "adu",
+   "r": "Imposto de Exportação",
+   "e": "Sobre o Imposto de Exportação (IE), assinale a afirmativa correta.",
+   "a": [
+    "O fato gerador é a entrada de mercadoria estrangeira no território aduaneiro.",
+    "As alíquotas só podem ser alteradas por lei e a majoração está sujeita ao princípio da anterioridade anual.",
+    "A base de cálculo é sempre o preço efetivamente faturado, sendo vedado ao Poder Executivo fixar critérios específicos ou pauta de valor mínimo.",
+    "O fato gerador é a saída da mercadoria do território aduaneiro, considerando-se ocorrido na data do registro da exportação no Siscomex.",
+    "O contribuinte do imposto é o transportador que conduz a mercadoria ao exterior."
+   ],
+   "c": 3,
+   "x": "O IE incide sobre mercadoria nacional ou nacionalizada destinada ao exterior e tem como fato gerador a saída do território aduaneiro; para efeito de cálculo, considera-se ocorrido o fato gerador na data do registro da exportação no Siscomex, que marca o momento da apuração. Logo D está correta. A descreve o fato gerador do Imposto de Importação. B erra porque a Constituição faculta ao Poder Executivo alterar as alíquotas do IE, atendidos as condições e os limites da lei (art. 153, §1º), e o imposto é exceção tanto à anterioridade anual quanto à nonagesimal (art. 150, §1º). C erra porque a base é o preço normal que a mercadoria alcançaria em venda em condições de livre concorrência, e o Executivo pode fixar critérios específicos ou pauta de valor mínimo. E erra porque o contribuinte é o exportador.",
+   "f": "CF/1988, arts. 150, §1º, e 153, II e §1º; Decreto-Lei 1.578/1977, arts. 1º, 2º e 5º; Regulamento Aduaneiro (Decreto 6.759/2009)."
+  }
+ ]
+}

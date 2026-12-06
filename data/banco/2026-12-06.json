@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-06",
+ "titulo": "Questões do dia 06/12/2026",
+ "questoes": [
+  {
+   "id": "20261206-001",
+   "m": "port",
+   "r": "Concordância nominal",
+   "e": "Assinale a opção em que a concordância nominal está de acordo com a norma-padrão da língua portuguesa.",
+   "a": [
+    "Seguem anexo as cópias das notas fiscais solicitadas pela fiscalização.",
+    "É proibido a entrada de pessoas estranhas no recinto alfandegado.",
+    "Os fiscais consideraram bastantes os documentos apresentados pela empresa.",
+    "A servidora afirmou que ela mesmo conferiria o lançamento antes do prazo.",
+    "Havia menas pendências no relatório deste mês do que no anterior."
+   ],
+   "c": 2,
+   "x": "Na C, “bastantes” é adjetivo (= suficientes) e funciona como predicativo do objeto “os documentos”; por isso concorda com ele no plural. Quando “bastante” é advérbio (“estudaram bastante”), fica invariável; quando é adjetivo ou pronome, varia. Na A, “anexo” é adjetivo e deve concordar com “as cópias”: “Seguem anexas as cópias”. Na B, expressões como “é proibido”, “é necessário” ficam invariáveis apenas quando o substantivo vem sem determinante; com o artigo “a”, a concordância é obrigatória: “É proibida a entrada”. Na D, “mesmo” com valor de reforço concorda com o pronome: “ela mesma”. Na E, “menos” é invariável; “menas” não existe na norma-padrão.",
+   "f": "Gramática normativa: concordância nominal (anexo, bastante, mesmo, menos, expressões “é proibido/é necessário”)."
+  },
+  {
+   "id": "20261206-002",
+   "m": "ingl",
+   "r": "Tempos verbais",
+   "e": "Read the text: “Since January, the revenue agency has processed more than three million refund claims. Last year, it processed only half that number in the same period, because it was still using paper forms. By the end of next year, officials expect that all claims will have been filed online.” Which statement about the verb tenses in the text is correct?",
+   "a": [
+    "“has processed” refers to an action completed at a specific, finished moment in the past.",
+    "“processed” (second sentence) indicates an action that is still in progress now.",
+    "“was still using” describes a habitual action that happens in the present.",
+    "“will have been filed” means that online filing will only begin after next year.",
+    "“has processed”, together with “since”, links a period that started in the past to the present moment."
+   ],
+   "c": 4,
+   "x": "O present perfect (“has processed”) liga o passado ao presente: o período começou em janeiro e ainda não terminou, e “since” marca justamente esse ponto de partida. Por isso a E está certa e a A está errada: ação em momento passado definido e encerrado pede simple past, como “processed” com “last year”. A B erra porque o simple past indica ação concluída, não em andamento. A C erra porque “was still using” é past continuous: descreve uma situação em curso no passado (o ano anterior), não no presente. A D erra porque o future perfect (“will have been filed”) indica algo que estará concluído ATÉ um ponto futuro (“by the end of next year”), e não algo que só começará depois dele.",
+   "f": "English grammar: present perfect with since/for, simple past, past continuous and future perfect (passive)."
+  },
+  {
+   "id": "20261206-003",
+   "m": "rlm",
+   "r": "Diagramas lógicos",
+   "e": "Considere verdadeiras as seguintes afirmações: “Todos os auditores são contadores.”; “Nenhum contador é estagiário.”; “Alguns servidores são auditores.” A partir delas, é necessariamente verdadeiro que:",
+   "a": [
+    "algum servidor não é estagiário.",
+    "nenhum servidor é estagiário.",
+    "todo contador é auditor.",
+    "algum estagiário é auditor.",
+    "todo servidor é contador."
+   ],
+   "c": 0,
+   "x": "Monte os diagramas: o conjunto dos auditores fica dentro do conjunto dos contadores, e o conjunto dos estagiários fica totalmente fora dos contadores (logo, fora dos auditores). Como há servidores que são auditores, esses servidores estão dentro de “contadores” e, portanto, não são estagiários: existe pelo menos um servidor que não é estagiário (A). A B não se garante: os servidores que não são auditores podem estar fora dos contadores e ser estagiários. A C inverte a inclusão (“todo A é C” não implica “todo C é A”). A D é impossível, pois nenhum auditor pode ser estagiário. A E não se garante, porque só sabemos que ALGUNS servidores são auditores.",
+   "f": "Lógica de argumentação: proposições categóricas (todo, nenhum, algum) e diagramas de Venn-Euler."
+  },
+  {
+   "id": "20261206-004",
+   "m": "const",
+   "r": "TCU: competências do art. 71",
+   "e": "Durante auditoria em um órgão federal, o Tribunal de Contas da União identificou ilegalidades. À luz da Constituição Federal, assinale a afirmativa correta sobre as competências do TCU.",
+   "a": [
+    "Compete ao TCU julgar as contas prestadas anualmente pelo Presidente da República.",
+    "Verificada ilegalidade em contrato administrativo, o TCU deve sustá-lo diretamente, de imediato, comunicando o fato ao Congresso Nacional.",
+    "As decisões do TCU de que resulte imputação de débito só terão eficácia de título executivo após a inscrição em dívida ativa.",
+    "Verificada ilegalidade, o TCU pode assinar prazo para que o órgão adote as providências necessárias e, se não atendido, sustar a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal.",
+    "Compete ao TCU apreciar, para fins de registro, a legalidade dos atos de nomeação para cargos de provimento em comissão."
+   ],
+   "c": 3,
+   "x": "A D reproduz o art. 71, IX e X: o TCU assina prazo para correção e, não atendido, susta o ATO, comunicando a decisão à Câmara e ao Senado. A A erra porque o TCU apenas APRECIA as contas do Presidente, mediante parecer prévio; quem as julga é o Congresso Nacional (art. 49, IX). A B é a pegadinha clássica: no caso de CONTRATO, a sustação é feita diretamente pelo Congresso Nacional; só se o Congresso ou o Executivo não agirem em 90 dias o TCU decide a respeito (art. 71, §§ 1º e 2º). A C erra porque essas decisões já têm eficácia de título executivo (art. 71, § 3º). A E erra porque o registro de admissões exclui expressamente as nomeações para cargo em comissão (art. 71, III).",
+   "f": "CF/1988, art. 71, I, III, IX, X e §§ 1º a 3º; art. 49, IX."
+  },
+  {
+   "id": "20261206-005",
+   "m": "adm",
+   "r": "Organização administrativa: Administração indireta",
+   "e": "Sobre a organização da Administração Pública e as entidades da Administração indireta, assinale a afirmativa correta.",
+   "a": [
+    "Autarquias são criadas por lei específica e, por exercerem atividade típica de Estado, regem-se predominantemente pelo direito privado.",
+    "Empresas públicas e sociedades de economia mista têm sua criação autorizada por lei específica, adquirindo personalidade jurídica com o registro de seus atos constitutivos.",
+    "A sociedade de economia mista pode adotar qualquer das formas societárias admitidas em direito, a exemplo da sociedade limitada.",
+    "Entre a Administração direta e as autarquias existe relação de hierarquia, de modo que o ministro pode rever de ofício qualquer ato da entidade.",
+    "A desconcentração ocorre quando o Estado cria nova pessoa jurídica e a ela transfere a titularidade ou a execução de um serviço."
+   ],
+   "c": 1,
+   "x": "Pelo art. 37, XIX, da CF, a lei específica CRIA a autarquia, mas apenas AUTORIZA a instituição de empresa pública, sociedade de economia mista e fundação; nessas estatais, a personalidade jurídica surge com o registro dos atos constitutivos (B). A A erra no regime: autarquia é pessoa jurídica de direito público. A C erra porque a sociedade de economia mista deve ser sociedade anônima; a empresa pública é que pode adotar qualquer forma admitida em direito (Lei 13.303/2016). A D erra porque entre a Administração direta e a indireta há vinculação e controle finalístico (tutela ou supervisão ministerial), não hierarquia. A E descreve a DEScentralização; desconcentração é a distribuição de competências entre órgãos dentro da mesma pessoa jurídica.",
+   "f": "CF/1988, art. 37, XIX; Lei 13.303/2016; Decreto-Lei 200/1967 (supervisão ministerial)."
+  },
+  {
+   "id": "20261206-006",
+   "m": "eco",
+   "r": "Bens públicos",
+   "e": "A respeito dos bens públicos na teoria econômica, assinale a afirmativa correta.",
+   "a": [
+    "Bem público puro é aquele produzido por empresa estatal ou adquirido pelo governo.",
+    "O bem público puro é não rival e não excludente; o problema do carona (free rider) faz com que o mercado tenda a ofertá-lo em quantidade inferior à socialmente eficiente.",
+    "A defesa nacional é exemplo típico de bem rival e não excludente.",
+    "A demanda agregada por um bem público é obtida pela soma horizontal das demandas individuais, como ocorre com os bens privados.",
+    "Os bens de clube, que são não rivais e excludentes, são o exemplo clássico da tragédia dos comuns."
+   ],
+   "c": 1,
+   "x": "Bem público puro tem duas características: não rivalidade (o consumo de um não reduz o do outro) e não excludabilidade (não dá para impedir quem não paga de usufruir). Como ninguém pode ser excluído, cada pessoa tem incentivo a não revelar sua disposição a pagar (carona), e a oferta privada fica abaixo da eficiente (B), o que justifica a provisão pública. A A confunde a natureza econômica com quem produz o bem. A C erra: a defesa nacional é não rival E não excludente; bem rival e não excludente é recurso comum (ex.: pesca em alto-mar). A D erra: para bens públicos soma-se VERTICALMENTE a disposição a pagar de todos para a mesma quantidade (condição de Samuelson). A E erra: a tragédia dos comuns atinge os recursos comuns (rivais e não excludentes).",
+   "f": "Teoria das finanças públicas: classificação dos bens (rivalidade e excludabilidade), problema do carona e condição de Samuelson."
+  },
+  {
+   "id": "20261206-007",
+   "m": "agp",
+   "r": "Gestão de processos (BPM)",
+   "e": "Ana, chefe de uma equipe da Receita Federal, decidiu reorganizar o fluxo de análise de pedidos de restituição. Ela mapeou o funcionamento atual, identificou gargalos e etapas que não agregavam valor e, só depois, desenhou um novo fluxo. Sobre a gestão por processos, assinale a afirmativa correta.",
+   "a": [
+    "O mapeamento do funcionamento atual feito por Ana corresponde ao modelo TO-BE.",
+    "Processos de suporte são aqueles que entregam valor diretamente ao cliente externo e materializam a missão da organização.",
+    "A reengenharia caracteriza-se por melhorias pequenas, incrementais e contínuas, sem ruptura com o processo vigente.",
+    "Na gestão por processos, a organização é estruturada prioritariamente em funções verticais, e cada departamento otimiza seu desempenho isoladamente.",
+    "A análise do processo atual, com identificação de gargalos e de atividades que não agregam valor, deve preceder o desenho do processo futuro (TO-BE) no ciclo de BPM."
+   ],
+   "c": 4,
+   "x": "No ciclo de BPM, primeiro se modela e analisa o processo como ele é (AS-IS), identificando gargalos, retrabalho e atividades sem valor; depois se desenha o processo como deve ser (TO-BE), implanta-se e monitora-se. Foi exatamente o que Ana fez (E). A A troca os termos: o retrato do funcionamento atual é o AS-IS. A B descreve os processos finalísticos (primários); os de suporte apoiam os finalísticos (ex.: TI, gestão de pessoas). A C descreve a melhoria contínua (kaizen); reengenharia é repensar radicalmente o processo, com ruptura. A D descreve a visão funcional tradicional; a gestão por processos enfatiza o fluxo horizontal, que atravessa departamentos, focado no cliente.",
+   "f": "Gestão de processos: ciclo de vida BPM (CBOK), modelos AS-IS e TO-BE, processos finalísticos, de suporte e gerenciais, melhoria contínua versus reengenharia."
+  },
+  {
+   "id": "20261206-008",
+   "m": "dados",
+   "r": "Viés algorítmico",
+   "e": "Um órgão público treinou um modelo de aprendizado de máquina para priorizar contribuintes para fiscalização. Os dados de treino são as autuações dos últimos dez anos, período em que as fiscalizações se concentraram em poucas regiões do país. Sobre esse cenário, assinale a afirmativa correta.",
+   "a": [
+    "Basta excluir a variável “região” do conjunto de treino para eliminar qualquer viés, pois o modelo deixará de ter acesso a essa informação.",
+    "Se a acurácia global do modelo for alta, fica garantido que ele trata de forma equitativa os contribuintes de todas as regiões.",
+    "Como os dados refletem onde a fiscalização atuou no passado, o modelo tende a reproduzir e reforçar esse padrão; avaliar métricas de desempenho por grupo e auditar o modelo periodicamente são medidas de mitigação.",
+    "Viés algorítmico é um problema exclusivo de modelos de IA generativa, não afetando modelos de classificação.",
+    "Por serem baseadas em dados, as decisões automatizadas são objetivas e dispensam qualquer forma de revisão humana."
+   ],
+   "c": 2,
+   "x": "O histórico mostra onde se fiscalizou, não necessariamente onde há mais irregularidade. O modelo aprende esse padrão, recomenda mais fiscalizações nas mesmas regiões, que geram mais autuações ali e realimentam o modelo: é o ciclo de retroalimentação do viés histórico (C). A A erra porque outras variáveis (CEP, município, atividade) funcionam como proxies e reintroduzem a informação. A B erra porque uma acurácia global alta pode esconder desempenho ruim em grupos minoritários; é preciso medir por grupo. A D erra: o viés afeta qualquer modelo treinado com dados enviesados. A E erra: dados carregam escolhas humanas, e a supervisão humana é princípio de uso responsável de IA; a LGPD prevê o direito de solicitar revisão de decisões tomadas unicamente com base em tratamento automatizado.",
+   "f": "Uso responsável de IA: viés histórico e de amostragem, variáveis proxy, métricas por grupo (fairness); LGPD (Lei 13.709/2018), art. 20."
+  },
+  {
+   "id": "20261206-009",
+   "m": "cont",
+   "r": "PL: reserva legal",
+   "e": "A Cia. Delta, sociedade anônima, apresentava em 31/12/X1: capital social de R$ 1.000.000; reserva legal de R$ 190.000; reservas de capital de R$ 50.000; e nenhum prejuízo acumulado. O lucro líquido do exercício foi de R$ 300.000. De acordo com a Lei 6.404/1976, o valor a ser destinado à reserva legal no exercício é de:",
+   "a": [
+    "R$ 10.000.",
+    "R$ 15.000.",
+    "R$ 0, pois a companhia pode deixar de constituí-la.",
+    "R$ 60.000.",
+    "R$ 5.000."
+   ],
+   "c": 0,
+   "x": "A regra geral é destinar 5% do lucro líquido à reserva legal, antes de qualquer outra destinação: 5% × 300.000 = 15.000. Mas a reserva legal não pode exceder 20% do capital social: 20% × 1.000.000 = 200.000. Como já há 190.000, só cabem mais 200.000 − 190.000 = 10.000 (A). A B ignora o teto de 20%. A C aplica indevidamente a faculdade de não constituir a reserva, que só existe quando a reserva legal somada às reservas de capital ultrapassa 30% do capital: 190.000 + 50.000 = 240.000, abaixo de 300.000, então a constituição é obrigatória. A D usa 20% do lucro, confundindo o teto (sobre o capital) com a alíquota. A E não tem base legal.",
+   "f": "Lei 6.404/1976, art. 193, caput e § 1º."
+  },
+  {
+   "id": "20261206-010",
+   "m": "aud",
+   "r": "Confirmação externa (NBC TA 505)",
+   "e": "Na auditoria das contas a receber de uma companhia, o auditor independente planejou enviar solicitações de confirmação externa a clientes. Sobre esse procedimento, assinale a afirmativa correta.",
+   "a": [
+    "Na confirmação negativa, a ausência de resposta fornece evidência tão persuasiva quanto a resposta obtida em uma confirmação positiva.",
+    "Se não houver resposta a uma solicitação de confirmação positiva, o auditor deve considerar o saldo confirmado, desde que tenha enviado a solicitação ao endereço correto.",
+    "O envio das solicitações pode ser feito pela própria administração da entidade, desde que o auditor revise as respostas recebidas por ela.",
+    "Se a administração se recusar a permitir o envio, o auditor deve indagar os motivos, buscar evidências de sua validade e razoabilidade e aplicar procedimentos alternativos; se a recusa não for razoável, deve comunicar os responsáveis pela governança e avaliar as implicações para a sua opinião.",
+    "As normas exigem confirmação externa de todos os saldos de contas a receber, independentemente da avaliação de riscos e da materialidade."
+   ],
+   "c": 3,
+   "x": "A D resume o tratamento da NBC TA 505 para a recusa da administração: indagar os motivos e buscar evidência de que são válidos e razoáveis, avaliar o efeito sobre os riscos, aplicar procedimentos alternativos e, se a recusa for injustificada ou faltar evidência, comunicar a governança e avaliar a opinião (NBC TA 705). A A erra: o silêncio na confirmação negativa é evidência menos persuasiva, aceitável sozinha só em condições restritas (risco baixo, saldos pequenos e homogêneos, poucas exceções esperadas). A B erra: sem resposta, o auditor aplica procedimentos alternativos (ex.: recebimentos posteriores, documentos de venda). A C erra: o auditor deve manter o controle sobre o envio e o recebimento, para reduzir o risco de interceptação. A E erra: a extensão dos procedimentos depende da avaliação de riscos.",
+   "f": "NBC TA 505 – Confirmações Externas; NBC TA 330; NBC TA 705."
+  },
+  {
+   "id": "20261206-011",
+   "m": "trib",
+   "r": "Extinção do crédito: imputação do pagamento",
+   "e": "A empresa Alfa, como contribuinte, possui simultaneamente três débitos vencidos com o mesmo Município: IPTU de R$ 9.000, taxa de coleta de lixo de R$ 2.000 e contribuição de melhoria de R$ 4.000. Ela efetua um pagamento de R$ 5.000, insuficiente para quitar todos os débitos. Segundo o Código Tributário Nacional, a autoridade administrativa deverá imputar o pagamento:",
+   "a": [
+    "primeiro ao IPTU, depois à taxa e, por fim, à contribuição de melhoria.",
+    "primeiro à contribuição de melhoria, depois à taxa e, por fim, ao IPTU.",
+    "primeiro ao débito de maior valor, ou seja, ao IPTU.",
+    "na ordem crescente dos montantes: taxa, contribuição de melhoria e IPTU.",
+    "primeiro à taxa, depois ao IPTU e, por fim, à contribuição de melhoria."
+   ],
+   "c": 1,
+   "x": "O art. 163 do CTN fixa critérios aplicados na ordem em que estão enumerados: (I) primeiro os débitos por obrigação própria, depois os decorrentes de responsabilidade; (II) primeiro as contribuições de melhoria, depois as taxas e por fim os impostos; (III) ordem crescente dos prazos de prescrição; (IV) ordem decrescente dos montantes. Como todos os débitos são de obrigação própria, o critério I não os diferencia, e o critério II resolve o caso: contribuição de melhoria (4.000), depois taxa (recebe os 1.000 restantes) e, por último, IPTU (B). A A inverte a ordem das espécies. A C aplica o critério do montante (IV), que só é usado se os anteriores não resolverem, e é decrescente. A D usa ordem crescente de valores, que não existe no CTN.",
+   "f": "CTN, art. 163, I a IV."
+  },
+  {
+   "id": "20261206-012",
+   "m": "prev",
+   "r": "Benefícios: auxílio-acidente",
+   "e": "Sobre o auxílio-acidente no Regime Geral de Previdência Social, assinale a afirmativa correta.",
+   "a": [
+    "É devido ao segurado empregado, ao empregado doméstico, ao trabalhador avulso e ao segurado especial, independe de carência e tem natureza indenizatória, podendo ser recebido juntamente com a remuneração do trabalho.",
+    "Corresponde a 91% do salário de benefício e substitui a remuneração do segurado enquanto durar a incapacidade.",
+    "Exige carência de doze contribuições mensais, salvo nos casos de acidente do trabalho.",
+    "É devido a todos os segurados obrigatórios, inclusive ao contribuinte individual que preste serviço por conta própria.",
+    "Pode ser acumulado com qualquer aposentadoria do RGPS, por ter natureza indenizatória."
+   ],
+   "c": 0,
+   "x": "O auxílio-acidente indeniza o segurado que, após consolidação de lesões decorrentes de acidente de qualquer natureza, fica com sequela que reduz sua capacidade para o trabalho habitual. Por ser indenização e não substituição de renda, é pago mesmo que ele continue trabalhando, independe de carência e só alcança empregado, doméstico, avulso e segurado especial (A). A B erra: o valor é de 50% do salário de benefício, e ele não substitui a remuneração. A C erra: a lei dispensa carência para o auxílio-acidente em qualquer caso. A D erra: o contribuinte individual (e o facultativo) não tem direito a esse benefício. A E erra: a lei veda a acumulação do auxílio-acidente com qualquer aposentadoria.",
+   "f": "Lei 8.213/1991, arts. 18, § 1º; 26, I; e 86, caput, §§ 1º e 2º."
+  },
+  {
+   "id": "20261206-013",
+   "m": "legt",
+   "r": "Reforma Tributária: transição",
+   "e": "Considerando as regras de transição da Reforma Tributária do consumo introduzidas pela Emenda Constitucional nº 132/2023, assinale a afirmativa correta.",
+   "a": [
+    "Em 2026, o PIS e a Cofins são extintos, e a CBS passa a ser cobrada em sua alíquota de referência integral.",
+    "O ICMS e o ISS são extintos em 2027, mesmo ano em que a CBS passa a ser cobrada integralmente.",
+    "A partir de 2027, o IPI é integralmente extinto, inclusive em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus.",
+    "Entre 2029 e 2032, as alíquotas do ICMS e do ISS são reduzidas em 50% de uma única vez, sendo extintas em 2033.",
+    "Em 2026, o IBS é exigido à alíquota estadual de 0,1% e a CBS à alíquota de 0,9%, em caráter de teste, podendo o valor pago ser compensado com o PIS e a Cofins."
+   ],
+   "c": 4,
+   "x": "O ano de 2026 é o ano-teste: CBS a 0,9% e IBS a 0,1%, com o valor compensável com PIS/Cofins, para calibrar sistemas e alíquotas (E). A A erra no ano: PIS e Cofins são extintos e a CBS passa a ser cobrada a partir de 2027. A B erra: ICMS e ISS só deixam de existir em 2033. A C é a pegadinha da exceção: a partir de 2027 as alíquotas do IPI são reduzidas a zero, EXCETO para os produtos com industrialização incentivada na Zona Franca de Manaus, para preservar a vantagem competitiva da região. A D erra porque a redução é gradual: as alíquotas de ICMS e ISS passam a 90% em 2029, 80% em 2030, 70% em 2031 e 60% em 2032, com extinção em 2033, enquanto o IBS sobe na proporção inversa.",
+   "f": "EC 132/2023, que incluiu no ADCT as regras de transição (arts. 125 a 129); LC 214/2025."
+  },
+  {
+   "id": "20261206-014",
+   "m": "ci",
+   "r": "Regras de origem",
+   "e": "Em acordos comerciais preferenciais, como os firmados no âmbito do Mercosul, as regras de origem desempenham papel central. Sobre o tema, assinale a afirmativa correta.",
+   "a": [
+    "As regras de origem preferenciais têm por finalidade aplicar a tarifa externa comum aos produtos originários dos países-membros.",
+    "Pelo critério do salto tarifário, a mercadoria é considerada originária quando mantém a mesma classificação tarifária dos insumos importados de terceiros países.",
+    "As regras de origem evitam a triangulação comercial, impedindo que produtos de terceiros países, com transformação insuficiente, se beneficiem das preferências; entre os critérios usuais estão o produto totalmente obtido, a mudança de classificação tarifária e o valor de conteúdo regional.",
+    "Operações simples, como embalagem, fracionamento e etiquetagem, costumam ser suficientes para conferir origem à mercadoria.",
+    "Para usufruir da preferência tarifária, basta declaração verbal do importador sobre a origem, sendo dispensado o certificado de origem."
+   ],
+   "c": 2,
+   "x": "Sem regras de origem, um produto de terceiro país poderia entrar por um sócio do acordo e circular com tarifa preferencial apenas reembalado (triangulação). Por isso os acordos definem quando a mercadoria é “originária”: totalmente obtida no bloco, com mudança de classificação tarifária (salto tarifário) ou com percentual mínimo de valor agregado regional (C). A A erra: a TEC incide sobre produtos de FORA do bloco; a origem serve para conceder a preferência aos de dentro. A B inverte o salto tarifário: exige-se que o produto final tenha classificação DIFERENTE da dos insumos não originários. A D erra: embalagem, fracionamento e etiquetagem são operações de transformação insuficiente, que não conferem origem. A E erra: a origem é comprovada por certificado de origem.",
+   "f": "Acordo sobre Regras de Origem da OMC; Regime de Origem do Mercosul (critérios de totalmente obtido, salto tarifário e conteúdo regional)."
+  },
+  {
+   "id": "20261206-015",
+   "m": "adu",
+   "r": "Jurisdição aduaneira: zonas primária e secundária",
+   "e": "Sobre a jurisdição dos serviços aduaneiros, nos termos do Regulamento Aduaneiro (Decreto nº 6.759/2009), assinale a afirmativa correta.",
+   "a": [
+    "O território aduaneiro compreende apenas a zona primária, pois é nela que ocorrem o embarque, o desembarque e o despacho de mercadorias.",
+    "As águas territoriais e o espaço aéreo integram a zona primária, por estarem em contato direto com o exterior.",
+    "Os portos secos, por serem recintos alfandegados, localizam-se obrigatoriamente na zona primária.",
+    "A zona primária abrange a área dos portos alfandegados, a área terrestre dos aeroportos alfandegados e a área adjacente aos pontos de fronteira alfandegados; a zona secundária compreende a parte restante do território aduaneiro, incluídas as águas territoriais e o espaço aéreo.",
+    "A jurisdição dos serviços aduaneiros limita-se à zona primária, sendo vedada a fiscalização aduaneira na zona secundária."
+   ],
+   "c": 3,
+   "x": "O território aduaneiro é todo o território nacional, dividido em zona primária e zona secundária. A zona primária é delimitada pela autoridade aduaneira e compreende a área (contínua ou descontínua) dos portos alfandegados, a área terrestre dos aeroportos alfandegados e a área adjacente aos pontos de fronteira alfandegados. Tudo o mais é zona secundária, inclusive as águas territoriais e o espaço aéreo (D). Por isso a A e a B erram. A C erra porque os portos secos são recintos alfandegados de ZONA SECUNDÁRIA, onde se faz despacho fora de portos e aeroportos. A E erra porque a jurisdição aduaneira alcança todo o território aduaneiro, e a fiscalização pode ocorrer também na zona secundária.",
+   "f": "Decreto 6.759/2009 (Regulamento Aduaneiro), arts. 2º e 3º; Decreto-Lei 37/1966, art. 33."
+  }
+ ]
+}

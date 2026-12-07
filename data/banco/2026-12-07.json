@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-07",
+ "titulo": "Questões do dia 07/12/2026",
+ "questoes": [
+  {
+   "id": "20261207-001",
+   "m": "port",
+   "r": "Classes de palavras: derivação imprópria",
+   "e": "Assinale a frase em que o vocábulo escrito em maiúsculas pertence à classe dos substantivos.",
+   "a": [
+    "O contribuinte agiu MAL ao omitir receitas na declaração.",
+    "Ninguém na empresa entendeu o PORQUÊ da autuação.",
+    "A servidora respondeu BAIXO para não interromper a reunião.",
+    "O auditor considerou BOM o acordo de parcelamento proposto.",
+    "PORQUE havia divergências nos valores, o processo foi devolvido à origem."
+   ],
+   "c": 1,
+   "x": "Na B, “porquê” vem antecedido de artigo (“o porquê”) e significa “o motivo”: houve derivação imprópria, e a palavra passou a funcionar como substantivo (por isso leva acento). Na A, “mal” modifica o verbo “agiu” e é advérbio; só seria substantivo se determinado (“o mal”). Na C, “baixo” modifica “respondeu”, sendo adjetivo adverbializado, com valor de advérbio de modo. Na D, “bom” é adjetivo, predicativo do objeto “o acordo”. Na E, “porque” inicia oração adverbial causal: é conjunção subordinativa. Regra: o artigo é o grande indicador da substantivação.",
+   "f": "Gramática normativa: classes de palavras e derivação imprópria (substantivação por anteposição de artigo); emprego de porque/porquê."
+  },
+  {
+   "id": "20261207-002",
+   "m": "ingl",
+   "r": "Inferência",
+   "e": "Read the text: “Last year, the tax agency of a small country replaced paper forms with a prefilled online return. Officials expected complaints from older taxpayers, but call-center volume actually fell by a third. However, the agency also noticed that some taxpayers accepted the prefilled figures without checking them, even when deductions they were entitled to were missing. As a result, the agency now sends a reminder urging taxpayers to review every field before submitting.” It can be inferred from the text that",
+   "a": [
+    "older taxpayers complained heavily about the new online system.",
+    "the prefilled return eliminated all errors in the filing process.",
+    "call-center employees were dismissed after the change.",
+    "some taxpayers may have paid more tax than they actually owed.",
+    "the agency is planning to return to paper forms next year."
+   ],
+   "c": 3,
+   "x": "A D é a inferência correta: se alguns contribuintes aceitaram os valores pré-preenchidos mesmo quando faltavam deduções a que tinham direito (“deductions they were entitled to were missing”), é razoável concluir que pagaram mais imposto do que deviam. A A contradiz o texto: as reclamações eram apenas esperadas (“expected”), e as ligações caíram um terço. A B é desmentida pelo próprio problema relatado. A C extrapola: o texto fala da queda de ligações, não de demissões. A E não tem apoio; a agência reagiu com lembretes, não com volta ao papel. Inferir é concluir a partir do texto, sem acrescentar fatos.",
+   "f": "Compreensão de texto: inferência (conclusão logicamente sustentada pelo texto) versus extrapolação e contradição."
+  },
+  {
+   "id": "20261207-003",
+   "m": "rlm",
+   "r": "Distribuição normal",
+   "e": "O tempo de análise de um processo em uma unidade da Receita segue distribuição normal com média de 40 minutos e desvio padrão de 5 minutos. Considere que, para a normal padrão Z, P(0 ≤ Z ≤ 1) = 0,34 e P(0 ≤ Z ≤ 2) = 0,48. A probabilidade de um processo escolhido ao acaso ser analisado em um tempo entre 35 e 50 minutos é de:",
+   "a": [
+    "82%",
+    "68%",
+    "95%",
+    "14%",
+    "48%"
+   ],
+   "c": 0,
+   "x": "Padronize com z = (x − μ)/σ. Para 35 min: z = (35 − 40)/5 = −1. Para 50 min: z = (50 − 40)/5 = 2. Logo, P(−1 ≤ Z ≤ 2) = P(−1 ≤ Z ≤ 0) + P(0 ≤ Z ≤ 2) = 0,34 + 0,48 = 0,82, ou 82%, usando a simetria da normal em torno de zero. O 68% (B) seria o intervalo de −1 a 1 desvio. O 95% (C) lembra a regra empírica de ±2 desvios, que não é o caso. O 14% (D) surge de subtrair 0,48 − 0,34, erro de quem esquece que os limites estão em lados opostos da média.",
+   "f": "Distribuição normal: padronização z = (x − μ)/σ e simetria da curva normal padrão."
+  },
+  {
+   "id": "20261207-004",
+   "m": "const",
+   "r": "Direitos sociais (art. 7º)",
+   "e": "Assinale a opção que reproduz corretamente direito dos trabalhadores urbanos e rurais previsto no art. 7º da Constituição Federal.",
+   "a": [
+    "Ação quanto aos créditos resultantes das relações de trabalho, com prazo prescricional de cinco anos, até o limite de cinco anos após a extinção do contrato.",
+    "Gozo de férias anuais remuneradas com, no máximo, um terço a mais do que o salário normal.",
+    "Remuneração do serviço extraordinário superior, no mínimo, em trinta por cento à do normal.",
+    "Proibição de qualquer trabalho a menores de dezoito anos, salvo na condição de aprendiz, a partir de dezesseis anos.",
+    "Salário mínimo, fixado em lei, nacionalmente unificado, vedada sua vinculação para qualquer fim."
+   ],
+   "c": 4,
+   "x": "A E reproduz o art. 7º, IV: o salário mínimo é fixado em lei, nacionalmente unificado e não pode ser vinculado para qualquer fim (a vedação impede que ele sirva de indexador). A A erra o limite: a prescrição é de cinco anos, mas até o limite de DOIS anos após a extinção do contrato (inciso XXIX). A B inverte a regra: o terço de férias é “pelo menos”, um piso, não um teto (XVII). A C troca o percentual: a hora extra é superior em, no mínimo, 50% (XVI). A D confunde as idades: é proibido trabalho noturno, perigoso ou insalubre a menores de 18 e qualquer trabalho a menores de 16, salvo como aprendiz a partir de 14 (XXXIII).",
+   "f": "CF/1988, art. 7º, IV, XVI, XVII, XXIX e XXXIII."
+  },
+  {
+   "id": "20261207-005",
+   "m": "adm",
+   "r": "Controle administrativo: autotutela",
+   "e": "Ao revisar processos antigos, a chefia de uma unidade federal identificou um ato ilegal e outro que, embora válido, deixou de atender ao interesse público. Acerca do controle exercido pela própria Administração sobre seus atos, assinale a afirmativa correta.",
+   "a": [
+    "A Administração só pode anular seus atos ilegais mediante prévia autorização do Poder Judiciário.",
+    "O Poder Judiciário, no controle externo, pode revogar atos do Poder Executivo por razões de conveniência e oportunidade.",
+    "A Administração pode anular seus próprios atos, quando eivados de vícios que os tornem ilegais, ou revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+    "O controle finalístico exercido pela Administração direta sobre as autarquias decorre da relação de hierarquia entre elas.",
+    "A revogação de ato administrativo válido produz efeitos retroativos (ex tunc), desfazendo todos os efeitos já produzidos."
+   ],
+   "c": 2,
+   "x": "A C traduz o princípio da autotutela (Súmula 473 do STF e art. 53 da Lei 9.784/1999): a Administração anula o ato ilegal e revoga o ato válido inconveniente ou inoportuno, sem precisar do Judiciário, ressalvados os direitos adquiridos. A A nega a autotutela. A B está errada porque o Judiciário controla apenas a legalidade dos atos de outro Poder; só revoga atos administrativos próprios. A D erra ao falar em hierarquia: entre Administração direta e autarquias há vinculação e supervisão ministerial (tutela), não subordinação. A E inverte os efeitos: a revogação opera ex nunc; a anulação, em regra, ex tunc.",
+   "f": "Súmula 473 do STF; Súmula 346 do STF; Lei 9.784/1999, art. 53."
+  },
+  {
+   "id": "20261207-006",
+   "m": "eco",
+   "r": "Política monetária: instrumentos",
+   "e": "Diante de pressões inflacionárias persistentes, o Banco Central decide adotar uma política monetária contracionista. É medida compatível com esse objetivo:",
+   "a": [
+    "vender títulos públicos no mercado aberto, retirando moeda de circulação.",
+    "reduzir a alíquota do recolhimento compulsório sobre depósitos à vista.",
+    "reduzir a meta da taxa básica de juros da economia.",
+    "ampliar as operações de redesconto, cobrando taxas mais baixas dos bancos.",
+    "aumentar os gastos públicos com investimentos em infraestrutura."
+   ],
+   "c": 0,
+   "x": "Ao vender títulos no open market (A), o Banco Central recebe moeda dos bancos e reduz a base monetária e a liquidez, elevando os juros: é política contracionista. A B tem efeito oposto: compulsório menor libera reservas para empréstimos e eleva o multiplicador monetário. A C é expansionista, pois juros menores estimulam crédito e consumo. A D também expande a liquidez, barateando o socorro aos bancos. A E é a armadilha conceitual: gasto público é instrumento de política fiscal, não monetária, e, além disso, é expansionista.",
+   "f": "Teoria macroeconômica: instrumentos de política monetária (operações de mercado aberto, recolhimento compulsório, redesconto e taxa básica de juros)."
+  },
+  {
+   "id": "20261207-007",
+   "m": "agp",
+   "r": "Gestão de riscos: respostas ao risco",
+   "e": "Uma unidade da Receita identificou o risco de prejuízo financeiro decorrente de eventual incidente com seus equipamentos de digitalização. Sem alterar os controles já existentes, a unidade contratou apólice de seguro que indeniza integralmente esse prejuízo caso o evento ocorra. Na gestão de riscos, essa resposta é classificada como:",
+   "a": [
+    "evitar o risco.",
+    "aceitar o risco.",
+    "mitigar o risco.",
+    "transferir (compartilhar) o risco.",
+    "explorar o risco."
+   ],
+   "c": 3,
+   "x": "O seguro é o exemplo clássico de transferir ou compartilhar o risco (D): o impacto financeiro passa a ser suportado por terceiro, sem eliminar a ameaça nem reduzir sua probabilidade. Evitar (A) exigiria abandonar a atividade que gera o risco. Aceitar (B) seria conviver com ele sem ação, o que não ocorreu, pois houve contratação. Mitigar (C) significa agir para reduzir probabilidade ou impacto, por exemplo com manutenção preventiva ou novos controles, e o enunciado diz que os controles não mudaram. Explorar (E) é resposta a riscos positivos (oportunidades), não a ameaças.",
+   "f": "ABNT NBR ISO 31000 (tratamento de riscos); PMBOK: respostas a riscos negativos (evitar, transferir, mitigar, aceitar) e positivos (explorar, compartilhar, melhorar, aceitar)."
+  },
+  {
+   "id": "20261207-008",
+   "m": "dados",
+   "r": "Governança de dados: papéis",
+   "e": "Em um programa de governança de dados de um órgão público, o papel responsável por zelar, no dia a dia, pela qualidade, pelas definições de negócio e pelos metadados de um domínio de dados, atuando como ponte entre as áreas de negócio e a tecnologia da informação, é o de:",
+   "a": [
+    "custodiante de dados (data custodian).",
+    "curador de dados (data steward).",
+    "titular de dados, nos termos da LGPD.",
+    "controlador, nos termos da LGPD.",
+    "cientista de dados (data scientist)."
+   ],
+   "c": 1,
+   "x": "O data steward, ou curador de dados (B), cuida operacionalmente de um domínio: mantém glossário e definições, monitora a qualidade e trata problemas, fazendo a ligação entre negócio e TI. O custodiante (A) cuida da guarda técnica (armazenamento, backup, segurança e acesso), sem definir regras de negócio. O titular (C) é, na LGPD, a pessoa natural a quem os dados pessoais se referem, não um papel de governança interna. O controlador (D) é quem decide sobre o tratamento de dados pessoais. O cientista de dados (E) usa os dados para análises e modelos, mas não é o responsável pela sua curadoria.",
+   "f": "DAMA-DMBOK (papéis de governança de dados: proprietário, curador e custodiante); Lei 13.709/2018 (LGPD), art. 5º, V e VI."
+  },
+  {
+   "id": "20261207-009",
+   "m": "cont",
+   "r": "Receita de contrato com cliente (CPC 47)",
+   "e": "Em 1º/7/X1, a Cia. Ômega celebrou contrato para vender um equipamento e prestar um ano de manutenção, pelo preço total de R$ 900.000. Os preços de venda individuais são: equipamento, R$ 800.000; manutenção anual, R$ 200.000. O controle do equipamento foi transferido ao cliente na assinatura, e a manutenção é prestada uniformemente de 1º/7/X1 a 30/6/X2. De acordo com o CPC 47, a receita a ser reconhecida pela Cia. Ômega em X1 é de:",
+   "a": [
+    "R$ 900.000",
+    "R$ 800.000",
+    "R$ 720.000",
+    "R$ 850.000",
+    "R$ 810.000"
+   ],
+   "c": 4,
+   "x": "Há duas obrigações de desempenho, e o preço da transação (900.000) deve ser alocado pelos preços de venda individuais, que somam 1.000.000. Equipamento: 900.000 × 800/1.000 = 720.000, reconhecido de uma vez na transferência do controle. Manutenção: 900.000 × 200/1.000 = 180.000, reconhecida ao longo do tempo; em X1 passaram 6 de 12 meses: 180.000 × 6/12 = 90.000. Total em X1: 720.000 + 90.000 = 810.000. O valor de 900.000 (A) ignora a obrigação ainda não cumprida. O de 720.000 (C) esquece a manutenção já prestada. O de 850.000 (D) mantém o equipamento a 800.000 e joga o desconto todo na manutenção, contrariando a alocação proporcional.",
+   "f": "CPC 47 – Receita de Contrato com Cliente: cinco etapas; alocação do preço com base no preço de venda individual relativo; obrigações satisfeitas em momento específico e ao longo do tempo."
+  },
+  {
+   "id": "20261207-010",
+   "m": "aud",
+   "r": "Controle interno: COSO",
+   "e": "Segundo a estrutura Controle Interno – Estrutura Integrada do COSO (versão 2013), os componentes do controle interno são:",
+   "a": [
+    "ambiente interno, fixação de objetivos, identificação de eventos, avaliação de riscos e resposta a riscos.",
+    "planejamento, execução, supervisão, relatório e acompanhamento das recomendações.",
+    "ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, e atividades de monitoramento.",
+    "eficácia, eficiência, confiabilidade das informações, conformidade e salvaguarda de ativos.",
+    "ambiente de controle, avaliação de riscos, atividades de controle, auditoria externa e monitoramento."
+   ],
+   "c": 2,
+   "x": "O COSO 2013 organiza o controle interno em cinco componentes (C): ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, e atividades de monitoramento, desdobrados em 17 princípios. A A mistura elementos do COSO ERM de 2004 (fixação de objetivos, identificação de eventos, resposta a riscos), que é outra estrutura. A B descreve etapas de um trabalho de auditoria. A D lista objetivos e atributos desejados, não componentes. A E é a pegadinha mais perigosa: troca “informação e comunicação” por “auditoria externa”, que não integra o controle interno da entidade.",
+   "f": "COSO – Internal Control: Integrated Framework (2013): cinco componentes e 17 princípios; NBC TA 315 (componentes do controle interno)."
+  },
+  {
+   "id": "20261207-011",
+   "m": "trib",
+   "r": "Legislação tributária: interpretação e integração",
+   "e": "Durante a análise de um pedido de isenção, Maria, servidora da Receita Federal, precisou aplicar as regras do Código Tributário Nacional sobre interpretação e integração da legislação tributária. Assinale a afirmativa correta.",
+   "a": [
+    "Interpreta-se literalmente a legislação tributária que disponha sobre outorga de isenção e sobre dispensa do cumprimento de obrigações acessórias.",
+    "O emprego da analogia pode resultar na exigência de tributo não previsto em lei, desde que constatada lacuna na legislação.",
+    "O emprego da equidade pode resultar na dispensa do pagamento de tributo devido, quando a cobrança se mostrar excessivamente onerosa.",
+    "Havendo dúvida quanto à autoria da infração, a lei tributária que comina penalidades interpreta-se da maneira mais favorável ao Fisco.",
+    "Interpreta-se literalmente a legislação tributária que disponha sobre extinção do crédito tributário."
+   ],
+   "c": 0,
+   "x": "A A reproduz o art. 111 do CTN, que exige interpretação literal para suspensão ou exclusão do crédito, outorga de isenção e dispensa de obrigações acessórias: são exceções à regra geral de tributar, por isso não se ampliam. A B contraria o art. 108, §1º: a analogia não pode resultar em exigência de tributo não previsto em lei (legalidade estrita). A C contraria o art. 108, §2º: a equidade não pode dispensar tributo devido. A D inverte o art. 112: na dúvida sobre autoria, imputabilidade ou punibilidade, aplica-se a interpretação mais favorável ao acusado (in dubio pro reo). A E é pegadinha: extinção não está no rol do art. 111.",
+   "f": "CTN, arts. 108, §§ 1º e 2º, 111 e 112."
+  },
+  {
+   "id": "20261207-012",
+   "m": "prev",
+   "r": "Princípios da seguridade social",
+   "e": "Nos termos do art. 194, parágrafo único, da Constituição Federal, compete ao Poder Público organizar a seguridade social com base em objetivos que funcionam como seus princípios. Assinale a opção que reproduz corretamente um desses objetivos.",
+   "a": [
+    "Universalidade da cobertura e do atendimento, restrita aos segurados que contribuem para o sistema.",
+    "Seletividade e distributividade no custeio das contribuições sociais.",
+    "Equidade na forma de participação na prestação dos benefícios e serviços.",
+    "Caráter democrático e descentralizado da administração, mediante gestão tripartite, com participação dos trabalhadores, dos empregadores e do Governo.",
+    "Diversidade da base de financiamento, identificando-se, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social."
+   ],
+   "c": 4,
+   "x": "A E reproduz o inciso VI do art. 194, na redação dada pela EC 103/2019, que acrescentou a segregação contábil por área e a preservação do caráter contributivo da previdência. A A erra porque a universalidade não se restringe a contribuintes: saúde e assistência independem de contribuição. A B e a C trocam os campos: a seletividade e a distributividade referem-se à PRESTAÇÃO dos benefícios e serviços (III), enquanto a equidade refere-se à forma de participação no CUSTEIO (V). A D erra a gestão, que é QUADRIPARTITE, com participação também dos aposentados (VII).",
+   "f": "CF/1988, art. 194, parágrafo único, I a VII (inciso VI com redação da EC 103/2019)."
+  },
+  {
+   "id": "20261207-013",
+   "m": "legt",
+   "r": "IRPJ: lucro real e compensação de prejuízos",
+   "e": "A Cia. Sigma, tributada pelo lucro real anual, apurou em X2 lucro real antes da compensação de prejuízos de R$ 1.000.000. Possui saldo de prejuízos fiscais de períodos anteriores de R$ 500.000, devidamente controlado no Lalur/e-Lalur. Considerando a alíquota de 15% do IRPJ, o adicional de 10% sobre a parcela do lucro real que exceder R$ 240.000 no ano e a legislação sobre compensação de prejuízos fiscais, o IRPJ devido em X2 é de:",
+   "a": [
+    "R$ 101.000",
+    "R$ 151.000",
+    "R$ 105.000",
+    "R$ 226.000",
+    "R$ 175.000"
+   ],
+   "c": 1,
+   "x": "A compensação de prejuízos fiscais está limitada a 30% do lucro real antes da compensação (a “trava”): 30% × 1.000.000 = 300.000. Lucro real = 1.000.000 − 300.000 = 700.000. IRPJ normal: 15% × 700.000 = 105.000. Adicional: 10% × (700.000 − 240.000) = 46.000. Total: 151.000 (B). Os 200.000 restantes de prejuízo ficam para períodos seguintes, sem prazo. A A (101.000) compensa os 500.000 inteiros, ignorando a trava. A C (105.000) esquece o adicional. A D (226.000) não compensa nada. A E (175.000) aplica o adicional sobre toda a base, sem deduzir os 240.000.",
+   "f": "Lei 9.065/1995, art. 15 (limite de 30% na compensação de prejuízos); Lei 9.249/1995, art. 3º, caput e § 1º (alíquota de 15% e adicional de 10%)."
+  },
+  {
+   "id": "20261207-014",
+   "m": "ci",
+   "r": "Teoria de Heckscher-Ohlin",
+   "e": "Acerca do modelo de comércio internacional de Heckscher-Ohlin e de seus desdobramentos, assinale a afirmativa correta.",
+   "a": [
+    "O comércio decorre essencialmente de diferenças tecnológicas na produtividade do trabalho entre os países.",
+    "Um país relativamente abundante em capital tende a exportar bens intensivos em trabalho.",
+    "O paradoxo de Leontief confirmou empiricamente que os Estados Unidos exportavam bens intensivos em capital.",
+    "Cada país tende a exportar o bem que utiliza intensivamente o fator de produção relativamente abundante em seu território.",
+    "Pelo teorema de Stolper-Samuelson, a abertura comercial reduz a remuneração real do fator relativamente abundante."
+   ],
+   "c": 3,
+   "x": "A D é o teorema de Heckscher-Ohlin: as vantagens comparativas decorrem da dotação relativa de fatores, e cada país exporta o bem intensivo no fator que possui em abundância relativa. A A descreve o modelo ricardiano, que se apoia em diferenças de produtividade; o H-O supõe tecnologias iguais. A B inverte o teorema. A C inverte o paradoxo: Leontief verificou que as exportações americanas eram, surpreendentemente, mais intensivas em trabalho do que as importações. A E também inverte: pelo Stolper-Samuelson, a alta do preço do bem exportado eleva a remuneração real do fator abundante e reduz a do fator escasso.",
+   "f": "Teoria do comércio internacional: modelo de Heckscher-Ohlin, teorema de Stolper-Samuelson e paradoxo de Leontief."
+  },
+  {
+   "id": "20261207-015",
+   "m": "adu",
+   "r": "Zona Franca de Manaus",
+   "e": "Sobre o regime da Zona Franca de Manaus (ZFM), nos termos do Decreto-Lei nº 288/1967 e da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "A entrada de mercadorias estrangeiras na ZFM, destinadas a consumo interno, é isenta do Imposto de Importação e do IPI, inclusive no caso de armas, munições e automóveis de passageiros.",
+    "Os incentivos da ZFM tinham prazo constitucional encerrado em 2023 e, desde então, dependem de renovação anual por lei ordinária.",
+    "As bebidas alcoólicas e o fumo de procedência estrangeira estão excluídos da isenção do Imposto de Importação prevista para a entrada de mercadorias na ZFM.",
+    "Os produtos industrializados na ZFM, ao saírem para o restante do território nacional, ficam integralmente dispensados do Imposto de Importação relativo aos insumos estrangeiros neles empregados.",
+    "Os incentivos fiscais da ZFM não têm proteção constitucional e podem ser suprimidos por lei ordinária a qualquer tempo."
+   ],
+   "c": 2,
+   "x": "A C está correta: o art. 3º, § 1º, do DL 288/1967 exclui da isenção armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e produtos de perfumaria e cosméticos (estes com ressalvas). Por isso a A está errada ao incluir armas, munições e automóveis. A B e a E erram quanto à proteção constitucional: o art. 40 do ADCT manteve a ZFM com suas características, e a EC 83/2014 (art. 92-A do ADCT) acrescentou 50 anos ao prazo, estendendo-o até 2073. A D erra porque, na saída para o restante do País, incide o Imposto de Importação sobre os insumos estrangeiros, com redução proporcional nos termos do art. 7º do DL 288/1967, e não dispensa integral.",
+   "f": "Decreto-Lei 288/1967, arts. 3º, § 1º, e 7º; ADCT, arts. 40 e 92-A; Regulamento Aduaneiro (Decreto 6.759/2009), regimes aduaneiros em áreas especiais."
+  }
+ ]
+}

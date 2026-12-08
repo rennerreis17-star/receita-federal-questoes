@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-07",
- "total": 167,
+ "atualizado": "2026-12-08",
+ "total": 182,
  "arquivos": [
   {
    "data": "2026-12-02",
@@ -36,6 +36,12 @@
    "data": "2026-12-07",
    "arquivo": "banco/2026-12-07.json",
    "titulo": "Questões do dia 07/12/2026",
+   "n": 15
+  },
+  {
+   "data": "2026-12-08",
+   "arquivo": "banco/2026-12-08.json",
+   "titulo": "Questões do dia 08/12/2026",
    "n": 15
   }
  ]

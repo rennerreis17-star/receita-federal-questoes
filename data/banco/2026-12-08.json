@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-08",
+ "titulo": "Questões do dia 08/12/2026",
+ "questoes": [
+  {
+   "id": "20261208-001",
+   "m": "port",
+   "r": "Tipologia textual",
+   "e": "Leia o texto: “Na segunda-feira, um pequeno comerciante passou três horas tentando entender qual alíquota aplicar a um único produto. A cena, longe de ser exceção, revela um problema estrutural: sistemas tributários complexos punem sobretudo quem não pode pagar consultores. Por isso, simplificar regras não é favor ao contribuinte, mas condição para que a arrecadação seja justa e eficiente. Quanto mais claro o sistema, menor o espaço para erros e para a sonegação.” Sobre a tipologia do texto, assinale a afirmativa correta.",
+   "a": [
+    "Predomina a narração, pois o texto apresenta personagem, tempo e uma sequência de ações que constituem seu núcleo.",
+    "Predomina a dissertação argumentativa, e o relato inicial funciona como ilustração que sustenta a tese defendida.",
+    "Predomina a descrição, já que o autor caracteriza minuciosamente o comerciante e o ambiente em que ele trabalha.",
+    "Predomina a injunção, porque o texto instrui o leitor, passo a passo, sobre como aplicar alíquotas corretamente.",
+    "Predomina a exposição neutra, uma vez que o autor apenas informa dados sem assumir posicionamento sobre o tema."
+   ],
+   "c": 1,
+   "x": "A B está correta: o texto defende uma tese (simplificar regras é condição para arrecadação justa e eficiente) e a sustenta com argumentos (a complexidade pune quem não pode pagar consultores; clareza reduz erros e sonegação). O conectivo “Por isso” e expressões avaliativas (“longe de ser exceção”, “não é favor”) marcam a argumentação. A A é a pegadinha: há um breve relato no início, mas ele é apenas um exemplo a serviço da tese, e não o núcleo do texto. A C erra porque não há caracterização detalhada de pessoa ou ambiente. A D erra porque não há instruções nem verbos no imperativo. A E erra porque o autor se posiciona claramente. Regra: a tipologia é definida pela sequência predominante e pela finalidade do texto, não pelo primeiro parágrafo.",
+   "f": "Linguística textual: tipologias textuais (narração, descrição, dissertação expositiva e argumentativa, injunção) e sequências textuais com função subordinada."
+  },
+  {
+   "id": "20261208-002",
+   "m": "ingl",
+   "r": "Main idea",
+   "e": "Read the text: “Electronic invoicing is often presented as a tool to catch tax evaders. That is true, but it tells only half of the story. When every sale is recorded in real time, tax administrations can also prefill returns, refund credits faster and reduce the number of audits on honest businesses. In other words, the same data that closes doors to fraud can open doors to simpler compliance.” The main idea of the text is that electronic invoicing",
+   "a": [
+    "is mainly useful to increase the number of audits on all companies.",
+    "has failed to reduce tax evasion in most countries that adopted it.",
+    "should replace tax returns completely in the near future.",
+    "benefits compliant taxpayers as well as helping to fight fraud.",
+    "makes refunds slower because of the large volume of data collected."
+   ],
+   "c": 3,
+   "x": "A D expressa a ideia central: o texto admite que a nota eletrônica combate a evasão, mas afirma que isso é só metade da história, pois os mesmos dados permitem declarações pré-preenchidas, restituições mais rápidas e menos auditorias sobre empresas honestas. A frase final (“the same data that closes doors to fraud can open doors to simpler compliance”) resume a tese. A A inverte o texto, que fala em reduzir auditorias sobre honestos. A B contradiz a afirmação “That is true”. A C extrapola: o texto fala em pré-preencher declarações, não em eliminá-las. A E contradiz “refund credits faster”. Dica: a ideia principal costuma aparecer na conclusão introduzida por “In other words”.",
+   "f": "Compreensão de texto: identificação da ideia principal (main idea), papel de marcadores de reformulação (“in other words”) e distinção entre ideia central, detalhe e extrapolação."
+  },
+  {
+   "id": "20261208-003",
+   "m": "rlm",
+   "r": "Regressão linear simples",
+   "e": "Um analista estimou, por mínimos quadrados, a reta de regressão Y = a + bX, em que X é o número de notas fiscais emitidas por dia (em centenas) e Y é o tempo de processamento (em minutos). Na amostra, a média de X é 4, a média de Y é 10, a variância de X é 2 e a covariância entre X e Y é 6. Para X = 6, o valor previsto de Y é",
+   "a": [
+    "16.",
+    "14.",
+    "18.",
+    "12.",
+    "20."
+   ],
+   "c": 0,
+   "x": "No método dos mínimos quadrados, o coeficiente angular é b = Cov(X,Y)/Var(X) = 6/2 = 3. A reta passa pelo ponto médio (média de X, média de Y), logo a = 10 − 3 × 4 = 10 − 12 = −2. Assim, Y = −2 + 3X e, para X = 6, Y = −2 + 18 = 16 (alternativa A). Quem usa b = Var(X)/Cov(X,Y) ou esquece o intercepto chega a valores errados: por exemplo, Y = 3 × 6 = 18 (alternativa C) ignora o a = −2. Os valores 14 (B) e 12 (D) surgem de coeficientes angulares errados (b = 2 e b = 1, respectivamente). Atalho útil: Y previsto = média de Y + b × (X − média de X) = 10 + 3 × 2 = 16. Regra: b = Cov/Var(X) e a reta sempre passa pelas médias.",
+   "f": "Estatística: regressão linear simples por mínimos quadrados, b = Cov(X,Y)/Var(X) e a = média(Y) − b·média(X)."
+  },
+  {
+   "id": "20261208-004",
+   "m": "const",
+   "r": "Poder Legislativo: imunidades parlamentares",
+   "e": "Um deputado federal, já diplomado, é denunciado pela prática de crime comum cometido após a diplomação, e o Supremo Tribunal Federal recebe a denúncia. Considerando o regime das imunidades parlamentares previsto na Constituição, assinale a afirmativa correta.",
+   "a": [
+    "O STF somente poderia receber a denúncia após prévia licença da Câmara dos Deputados, concedida pelo voto de dois terços de seus membros.",
+    "A Câmara poderá sustar o andamento da ação de ofício, pela maioria dos presentes, desde que o faça antes da citação do réu.",
+    "Se o crime tivesse sido praticado antes da diplomação, a Câmara também poderia sustar o andamento da ação penal.",
+    "Sustada a ação, a prescrição continua a correr normalmente, pois a sustação não altera os prazos penais.",
+    "Por iniciativa de partido político nela representado, a Câmara poderá, pelo voto da maioria de seus membros, sustar o andamento da ação até a decisão final, apreciando o pedido no prazo improrrogável de 45 dias."
+   ],
+   "c": 4,
+   "x": "A E reproduz o art. 53, §§ 3º e 4º: recebida a denúncia contra parlamentar por crime ocorrido após a diplomação, o STF dá ciência à Casa, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros (maioria absoluta), pode sustar a ação até a decisão final; o pedido deve ser apreciado em 45 dias improrrogáveis do recebimento pela Mesa. A A descreve o regime anterior à EC 35/2001: hoje não há licença prévia. A B erra na iniciativa (partido político, não de ofício) e no quórum (maioria dos membros). A C erra porque a sustação só alcança crimes posteriores à diplomação. A D contraria o § 5º: a sustação suspende a prescrição enquanto durar o mandato.",
+   "f": "CF/1988, art. 53, §§ 1º a 5º (redação da EC 35/2001)."
+  },
+  {
+   "id": "20261208-005",
+   "m": "adm",
+   "r": "Atos administrativos: convalidação",
+   "e": "Pedro, servidor de uma unidade da Receita Federal, assinou ato de concessão de licença a um colega quando a competência para tanto, não exclusiva, era de seu chefe imediato. Verificou-se que o ato não causou lesão ao interesse público nem prejuízo a terceiros. À luz da Lei nº 9.784/1999, assinale a afirmativa correta.",
+   "a": [
+    "O ato é nulo de pleno direito e deve ser obrigatoriamente anulado, pois o vício de competência é sempre insanável.",
+    "Somente o Poder Judiciário pode convalidar o ato, já que a Administração não pode corrigir os próprios atos.",
+    "O ato pode ser convalidado pela própria Administração, pois apresenta defeito sanável e não acarretou lesão ao interesse público nem prejuízo a terceiros.",
+    "O ato poderia ser convalidado mesmo que se tratasse de competência exclusiva, desde que a autoridade competente o ratificasse.",
+    "O ato deve ser revogado, porque a revogação é a forma própria de extinguir atos com vício de legalidade."
+   ],
+   "c": 2,
+   "x": "A C está correta: segundo o art. 55 da Lei 9.784/1999, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração, quando não acarretarem lesão ao interesse público nem prejuízo a terceiros. Pela doutrina majoritária, o vício de competência é sanável quando a competência não é exclusiva (convalidação por ratificação). A A erra ao tratar todo vício de competência como insanável. A D erra porque competência exclusiva não admite convalidação. A B ignora a autotutela (art. 53). A E confunde institutos: revogação atinge atos válidos por conveniência e oportunidade; vício de legalidade leva à anulação ou à convalidação.",
+   "f": "Lei nº 9.784/1999, arts. 53 e 55; doutrina sobre convalidação de vícios de competência e forma."
+  },
+  {
+   "id": "20261208-006",
+   "m": "eco",
+   "r": "Política fiscal: multiplicador do orçamento equilibrado",
+   "e": "Em uma economia fechada, o consumo é dado por C = 100 + 0,8Yd, em que Yd = Y − T é a renda disponível e os tributos T são fixos (não dependem da renda). O investimento é exógeno. Se o governo aumentar seus gastos em 50 e, simultaneamente, aumentar os tributos em 50, a renda de equilíbrio, no modelo keynesiano simples, irá",
+   "a": [
+    "permanecer inalterada, pois o aumento dos gastos é integralmente compensado pelo aumento dos tributos.",
+    "aumentar em 50.",
+    "aumentar em 250.",
+    "diminuir em 200.",
+    "aumentar em 40."
+   ],
+   "c": 1,
+   "x": "Com propensão marginal a consumir c = 0,8, o multiplicador dos gastos é 1/(1 − c) = 1/0,2 = 5 e o multiplicador dos tributos fixos é −c/(1 − c) = −0,8/0,2 = −4. Logo, ΔY = 5 × 50 − 4 × 50 = 250 − 200 = 50 (alternativa B). É o teorema do orçamento equilibrado de Haavelmo: com tributos fixos, o multiplicador do orçamento equilibrado é igual a 1. A A é a pegadinha: o efeito não se anula, porque o gasto entra integralmente na demanda, enquanto o tributo reduz o consumo apenas em 0,8 de cada real. A C considera só o gasto (250) e a D só o tributo (−200).",
+   "f": "Modelo keynesiano simples: multiplicadores de gastos 1/(1−c) e de tributos −c/(1−c); teorema do orçamento equilibrado (Haavelmo)."
+  },
+  {
+   "id": "20261208-007",
+   "m": "agp",
+   "r": "Estruturas organizacionais: matricial",
+   "e": "Para implantar um novo sistema de cruzamento de dados, uma unidade da Receita Federal formou uma equipe com servidores da fiscalização, da tecnologia e da arrecadação. Durante o projeto, cada servidor responde ao gerente do projeto quanto às entregas e continua subordinado ao chefe de sua área de origem. Sobre essa forma de estruturação, assinale a afirmativa correta.",
+   "a": [
+    "Trata-se de estrutura linear, caracterizada pela unidade de comando e por linhas formais de autoridade únicas.",
+    "Trata-se de estrutura funcional pura, em que a especialização dispensa coordenação entre áreas.",
+    "Trata-se de estrutura divisional por produtos, em que cada divisão possui todos os recursos próprios de forma exclusiva.",
+    "Trata-se de estrutura matricial, que favorece o compartilhamento de especialistas, mas pode gerar conflitos decorrentes da dupla subordinação.",
+    "Trata-se de estrutura em rede, em que as atividades centrais são terceirizadas para parceiros externos."
+   ],
+   "c": 3,
+   "x": "A D está correta: a estrutura matricial combina a departamentalização funcional com a por projetos, de modo que o mesmo servidor responde ao gerente do projeto e ao chefe funcional. Vantagens: uso compartilhado de especialistas, flexibilidade e integração entre áreas. Desvantagem típica: a dupla subordinação rompe o princípio da unidade de comando e pode gerar conflitos de autoridade e prioridades. A A erra porque a estrutura linear tem justamente unidade de comando, o oposto do caso. A B erra porque o caso exige coordenação entre áreas. A C erra porque não há divisões autônomas com recursos exclusivos. A E erra porque nada foi terceirizado.",
+   "f": "Teoria das organizações: tipos de estrutura organizacional (linear, funcional, divisional, matricial, em rede) e princípio da unidade de comando (Fayol)."
+  },
+  {
+   "id": "20261208-008",
+   "m": "dados",
+   "r": "Aprendizado de máquina: precisão e revocação",
+   "e": "Um modelo de aprendizado de máquina classifica declarações como “suspeitas” ou “regulares”. Em um teste com 200 declarações, obteve-se: 40 verdadeiros positivos, 10 falsos positivos, 20 falsos negativos e 130 verdadeiros negativos. A precisão e a revocação (recall) do modelo, em relação à classe “suspeita”, são, respectivamente,",
+   "a": [
+    "80% e aproximadamente 66,7%.",
+    "aproximadamente 66,7% e 80%.",
+    "85% e 80%.",
+    "80% e 85%.",
+    "20% e aproximadamente 33,3%."
+   ],
+   "c": 0,
+   "x": "Precisão = VP/(VP + FP) = 40/(40 + 10) = 40/50 = 80%: das declarações apontadas como suspeitas, 80% realmente eram. Revocação = VP/(VP + FN) = 40/(40 + 20) = 40/60 ≈ 66,7%: das declarações de fato suspeitas, o modelo encontrou cerca de dois terços. Logo, a resposta é a A. A B inverte as duas métricas, erro comum. O valor 85% (C e D) é a acurácia, (VP + VN)/total = 170/200, que não se confunde com precisão nem revocação. A E apresenta os complementos (taxa de falsas descobertas e taxa de falsos negativos). Em fiscalização, revocação baixa significa suspeitos que escapam.",
+   "f": "Aprendizado de máquina: matriz de confusão e métricas de classificação (precisão, revocação, acurácia)."
+  },
+  {
+   "id": "20261208-009",
+   "m": "cont",
+   "r": "Combinação de negócios: goodwill",
+   "e": "A Cia. Alfa adquiriu 100% das ações da Cia. Beta por R$ 900.000, obtendo seu controle. Na data da aquisição, o patrimônio líquido contábil da Beta era de R$ 600.000, e o valor justo de seus ativos identificáveis adquiridos, líquidos dos passivos assumidos, era de R$ 750.000. De acordo com o CPC 15 (R1), a mais-valia de ativos líquidos e o ágio por expectativa de rentabilidade futura (goodwill) são, respectivamente,",
+   "a": [
+    "R$ 0 e R$ 300.000.",
+    "R$ 300.000 e R$ 150.000.",
+    "R$ 150.000 e R$ 150.000.",
+    "R$ 150.000 e R$ 300.000.",
+    "R$ 150.000 e ganho por compra vantajosa de R$ 150.000."
+   ],
+   "c": 2,
+   "x": "A mais-valia é a diferença entre o valor justo dos ativos líquidos identificáveis e o seu valor contábil: 750.000 − 600.000 = R$ 150.000. O goodwill é o excesso da contraprestação transferida sobre o valor justo dos ativos líquidos identificáveis: 900.000 − 750.000 = R$ 150.000. Resposta: C. A A e a D cometem o erro de calcular o goodwill sobre o PL contábil (900.000 − 600.000 = 300.000), sem antes alocar o preço aos ativos a valor justo. A E erra porque só há compra vantajosa quando a contraprestação é inferior ao valor justo dos ativos líquidos, o que não ocorre aqui. Ordem correta: PL contábil, depois mais-valia, e só o resíduo é goodwill.",
+   "f": "CPC 15 (R1) – Combinação de Negócios, mensuração do goodwill e do ganho por compra vantajosa; ICPC 09 (R2) quanto à segregação de mais-valia e ágio."
+  },
+  {
+   "id": "20261208-010",
+   "m": "aud",
+   "r": "Continuidade operacional (NBC TA 570)",
+   "e": "Ao auditar as demonstrações contábeis de uma companhia, o auditor conclui que o uso do pressuposto de continuidade operacional é apropriado, mas que existe incerteza relevante que pode levantar dúvida significativa quanto à capacidade da entidade de continuar operando. A administração divulgou adequadamente essa incerteza em nota explicativa. Segundo a NBC TA 570, o auditor deve",
+   "a": [
+    "emitir opinião com ressalva, porque a incerteza relevante, por si só, constitui distorção nas demonstrações.",
+    "abster-se de emitir opinião, pois a incerteza impede a obtenção de evidência apropriada e suficiente.",
+    "emitir opinião adversa, já que há dúvida significativa sobre a continuidade da entidade.",
+    "emitir opinião sem modificação e omitir qualquer referência à incerteza, que já consta das notas explicativas.",
+    "emitir opinião sem modificação e incluir no relatório seção específica intitulada “Incerteza relevante relacionada com a continuidade operacional”."
+   ],
+   "c": 4,
+   "x": "A E está correta: se o pressuposto de continuidade é apropriado e a incerteza relevante está adequadamente divulgada, as demonstrações não estão distorcidas; por isso a opinião é não modificada, mas a NBC TA 570 exige uma seção própria chamando a atenção para a nota que trata da incerteza. A A e a C só caberiam se a divulgação fosse inadequada (ressalva ou adversa) ou, no caso da adversa, se o pressuposto de continuidade fosse inapropriado. A B confunde incerteza sobre eventos futuros com limitação de escopo. A D erra porque a seção é obrigatória, ainda que a nota já exista. Regra: divulgação adequada gera seção específica; divulgação inadequada gera opinião modificada.",
+   "f": "NBC TA 570 – Continuidade Operacional (requisitos sobre o relatório do auditor); NBC TA 705 quanto às opiniões modificadas."
+  },
+  {
+   "id": "20261208-011",
+   "m": "trib",
+   "r": "Administração tributária: fiscalização e sigilo",
+   "e": "Durante procedimento fiscal, uma auditora da Receita Federal solicita livros, documentos e informações a uma empresa e a terceiros. À luz do Código Tributário Nacional, assinale a afirmativa correta.",
+   "a": [
+    "O advogado da empresa é obrigado a prestar à fiscalização todas as informações de que disponha sobre os negócios do cliente, inclusive aquelas cobertas por sigilo profissional.",
+    "Os livros obrigatórios de escrituração e os comprovantes dos lançamentos neles efetuados devem ser conservados até que ocorra a prescrição dos créditos tributários decorrentes das operações a que se refiram.",
+    "Lei ordinária pode limitar o direito da fiscalização de examinar mercadorias, livros e documentos de comerciantes, desde que o faça de forma expressa.",
+    "A requisição de auxílio de força pública federal pela autoridade administrativa depende sempre de prévia autorização judicial.",
+    "É vedada a divulgação de quaisquer informações relativas a representações fiscais para fins penais, por estarem protegidas pelo sigilo fiscal."
+   ],
+   "c": 1,
+   "x": "A B reproduz o parágrafo único do art. 195 do CTN: livros e comprovantes devem ser conservados até a prescrição dos créditos tributários a que se refiram. A A erra porque o parágrafo único do art. 197 exclui da obrigação de informar os fatos sobre os quais o informante esteja legalmente obrigado a guardar segredo em razão de profissão. A C contraria o caput do art. 195, que afasta quaisquer disposições legais excludentes ou limitativas do direito de examinar mercadorias, livros e documentos. A D erra: pelo art. 200, as autoridades federais podem requisitar força pública quando vítimas de embaraço ou desacato, ou quando necessário, mesmo sem crime configurado, sem exigir ordem judicial. A E contraria o art. 198, § 3º, que não veda a divulgação de informações sobre representações fiscais para fins penais.",
+   "f": "CTN, arts. 195, caput e parágrafo único; 197, parágrafo único; 198, § 3º; 200."
+  },
+  {
+   "id": "20261208-012",
+   "m": "prev",
+   "r": "Manutenção da qualidade de segurado (período de graça)",
+   "e": "João, segurado empregado, pagou mais de 120 contribuições mensais sem interrupção que acarretasse a perda da qualidade de segurado. Foi dispensado sem justa causa e, a partir de então, deixou de contribuir, permanecendo desempregado, situação comprovada pelo registro no órgão próprio do Ministério do Trabalho. Nos termos da Lei nº 8.213/1991, João mantém a qualidade de segurado, independentemente de contribuições, por até",
+   "a": [
+    "6 meses após a cessação das contribuições.",
+    "12 meses após a cessação das contribuições.",
+    "24 meses após a cessação das contribuições.",
+    "prazo indeterminado, enquanto perdurar o desemprego.",
+    "36 meses após a cessação das contribuições."
+   ],
+   "c": 4,
+   "x": "O art. 15, II, da Lei 8.213/1991 fixa o período de graça básico de 12 meses após a cessação das contribuições para quem deixa de exercer atividade remunerada. O § 1º prorroga esse prazo para até 24 meses se o segurado já tiver pago mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade, e o § 2º acrescenta mais 12 meses ao desempregado que comprove essa situação pelo registro no Ministério do Trabalho. Somando: 12 + 12 + 12 = 36 meses (alternativa E). A B considera só a regra básica; a C ignora o acréscimo do desemprego; a A é o prazo do segurado facultativo (inciso VI). A D erra: não há prazo indeterminado para desempregado; a manutenção sem limite só vale para quem está em gozo de benefício (exceto auxílio-acidente).",
+   "f": "Lei nº 8.213/1991, art. 15, II, VI e §§ 1º, 2º e 4º."
+  },
+  {
+   "id": "20261208-013",
+   "m": "legt",
+   "r": "IPI: características constitucionais",
+   "e": "Sobre o Imposto sobre Produtos Industrializados (IPI), conforme a disciplina constitucional do art. 153 da Constituição, assinale a afirmativa correta.",
+   "a": [
+    "Terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei.",
+    "Submete-se à anterioridade do exercício financeiro, não podendo ser majorado e cobrado no mesmo ano da lei que o aumentou.",
+    "Suas alíquotas só podem ser alteradas por lei em sentido estrito, sendo vedado ao Poder Executivo modificá-las.",
+    "Incide sobre produtos industrializados destinados ao exterior, garantida a compensação com créditos de operações anteriores.",
+    "Será progressivo, de modo que suas alíquotas aumentem conforme o valor do produto industrializado."
+   ],
+   "c": 0,
+   "x": "A A reproduz o art. 153, § 3º, IV, da CF (incluído pela EC 42/2003): o IPI terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei. A B erra porque o IPI é exceção à anterioridade de exercício (art. 150, § 1º), embora deva respeitar a anterioridade de 90 dias. A C erra porque o art. 153, § 1º, faculta ao Poder Executivo, atendidas as condições e os limites da lei, alterar as alíquotas do IPI. A D contraria o § 3º, III: o IPI não incide sobre produtos industrializados destinados ao exterior. A E erra porque o IPI é seletivo em função da essencialidade do produto (§ 3º, I), e não progressivo.",
+   "f": "CF/1988, art. 153, § 1º e § 3º, I a IV; art. 150, § 1º."
+  },
+  {
+   "id": "20261208-014",
+   "m": "ci",
+   "r": "Câmbio: taxa de câmbio real",
+   "e": "Considere a taxa de câmbio nominal expressa em reais por dólar. Em um ano, essa taxa subiu 4%, a inflação nos Estados Unidos foi de 2% e a inflação no Brasil foi de 10%. Usando a taxa de câmbio real definida como q = eP*/P, em que e é a taxa nominal, P* o nível de preços externo e P o nível de preços doméstico, assinale a afirmativa correta.",
+   "a": [
+    "Houve depreciação real do real de cerca de 4%, o que tende a favorecer as exportações brasileiras.",
+    "A taxa de câmbio real não se alterou, porque a desvalorização nominal compensou a diferença de inflação.",
+    "Houve apreciação real do real de cerca de 3,6%, o que tende a reduzir a competitividade das exportações brasileiras.",
+    "Houve depreciação real do real de cerca de 16%, resultado da soma das variações.",
+    "Houve apreciação real do real de cerca de 8%, igual à diferença entre as inflações."
+   ],
+   "c": 2,
+   "x": "A variação da taxa real é obtida por (1,04 × 1,02)/1,10 = 1,0608/1,10 ≈ 0,964, ou seja, q caiu cerca de 3,6%. Com q em reais por dólar, queda de q significa apreciação real do real: os produtos brasileiros ficaram relativamente mais caros, o que reduz a competitividade das exportações (alternativa C). A A é a pegadinha de olhar só o câmbio nominal, que subiu 4%: a inflação doméstica bem maior que a externa mais do que compensou essa alta. A B erra porque a alta nominal (4%) foi menor que o diferencial de inflação (cerca de 8%). A D soma as variações sem sentido econômico, e a E ignora a variação nominal.",
+   "f": "Teoria cambial: taxa de câmbio real q = eP*/P; apreciação e depreciação reais e efeitos sobre a competitividade externa."
+  },
+  {
+   "id": "20261208-015",
+   "m": "adu",
+   "r": "Infrações: pena de perdimento e conversão em multa",
+   "e": "Em fiscalização posterior ao desembaraço, a Receita Federal comprovou que uma importação foi realizada mediante ocultação do real adquirente, por interposição fraudulenta de terceiros. As mercadorias, porém, já haviam sido revendidas e não foram localizadas. Considerando a legislação aduaneira, assinale a afirmativa correta.",
+   "a": [
+    "A infração fica extinta, pois a pena de perdimento só pode ser aplicada se a mercadoria for apreendida.",
+    "A pena de perdimento recai sobre outros bens do importador, de valor equivalente, escolhidos pela fiscalização.",
+    "A pena de perdimento depende de prévia condenação criminal dos envolvidos por descaminho.",
+    "O perdimento é convertido em multa equivalente ao valor aduaneiro da mercadoria.",
+    "O perdimento é convertido em multa de 10% do valor aduaneiro, limitada ao valor dos tributos devidos."
+   ],
+   "c": 3,
+   "x": "A ocultação do sujeito passivo ou do real comprador mediante fraude ou simulação, inclusive por interposição fraudulenta de terceiros, é dano ao Erário punido com perdimento (Decreto-Lei 1.455/1976, art. 23, V). Quando a mercadoria não é localizada, foi consumida ou revendida, o perdimento converte-se em multa equivalente ao valor aduaneiro da mercadoria, na importação (art. 23, § 3º): alternativa D. A A erra porque a não localização não extingue a infração, apenas a converte em multa. A B erra porque não há perdimento de bens diversos. A C erra porque o perdimento é sanção administrativa, independente da esfera penal. A E confunde com a multa de 10% aplicada a quem cede o nome para a ocultação, que não substitui o perdimento.",
+   "f": "Decreto-Lei nº 1.455/1976, art. 23, V e § 3º; Regulamento Aduaneiro (Decreto nº 6.759/2009), disposições sobre perdimento e sua conversão em multa; Lei nº 11.488/2007, art. 33."
+  }
+ ]
+}

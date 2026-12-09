@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-09",
+ "titulo": "Questões do dia 09/12/2026",
+ "questoes": [
+  {
+   "id": "20261209-001",
+   "m": "port",
+   "r": "Coesão referencial",
+   "e": "Leia o texto: “A Receita Federal ampliou o uso do cruzamento de dados. Com essa medida, o órgão passou a identificar inconsistências antes mesmo da entrega das declarações, o que reduziu o número de autuações tardias. Os contribuintes, por sua vez, ganharam a oportunidade de corrigir erros espontaneamente.” Sobre os mecanismos de coesão do texto, assinale a afirmativa correta.",
+   "a": [
+    "A expressão “essa medida” retoma “A Receita Federal”, sujeito da primeira oração.",
+    "A expressão “o órgão” retoma “A Receita Federal” por substituição lexical, com emprego de um termo de sentido mais genérico (hiperônimo).",
+    "O pronome relativo em “o que reduziu” retoma apenas o substantivo “declarações”.",
+    "A locução “por sua vez” introduz uma conclusão do que foi dito no período anterior.",
+    "A expressão “essa medida” estabelece referência catafórica, pois antecipa informação apresentada adiante."
+   ],
+   "c": 1,
+   "x": "Correta a B: “o órgão” é termo mais amplo que retoma “A Receita Federal” sem repeti-la, caso típico de coesão por hiperonímia. A A erra porque “essa medida” encapsula a ação de ampliar o uso do cruzamento de dados, e não o sujeito. A C erra porque “o que” retoma toda a oração anterior (o fato de identificar inconsistências antecipadamente), não só “declarações”. A D erra: “por sua vez” desloca o foco para outro participante (os contribuintes), com valor de contraposição ou alternância, não de conclusão. A E erra: “essa” aponta para o que já foi dito, logo a referência é anafórica.",
+   "f": "Coesão referencial: anáfora, catáfora, substituição lexical (hiperonímia) e encapsulamento por pronome demonstrativo."
+  },
+  {
+   "id": "20261209-002",
+   "m": "ingl",
+   "r": "Conectivos (linking words)",
+   "e": "Read the text: “Tax authorities increasingly rely on automated risk scoring to select returns for audit. Nevertheless, human auditors remain essential, since algorithms may flag legitimate transactions as suspicious. Moreover, taxpayers are entitled to an explanation whenever an assessment is issued. Thus, agencies must combine technology with transparent procedures.” The connectors “Nevertheless”, “since”, “Moreover” and “Thus” express, respectively, the ideas of:",
+   "a": [
+    "addition, contrast, cause and conclusion.",
+    "contrast, condition, addition and cause.",
+    "conclusion, cause, contrast and addition.",
+    "contrast, cause, addition and conclusion.",
+    "contrast, time, addition and conclusion."
+   ],
+   "c": 3,
+   "x": "Correta a D. “Nevertheless” (no entanto) opõe a ideia de que auditores humanos continuam essenciais à dependência crescente de algoritmos: contraste. “Since”, aqui, equivale a “because” e explica por que os auditores são necessários: causa. “Moreover” (além disso) acrescenta um novo argumento: adição. “Thus” (portanto) fecha o raciocínio: conclusão. A E é a pegadinha: “since” pode indicar tempo (“since 2020”, desde 2020), mas no texto não há marco temporal, e sim justificativa. A B erra ao ler “since” como condição (seria “if” ou “provided that”) e “Thus” como causa.",
+   "f": "Linking words: contraste (nevertheless, however), causa (since, because, as), adição (moreover, furthermore), conclusão (thus, therefore)."
+  },
+  {
+   "id": "20261209-003",
+   "m": "rlm",
+   "r": "Intervalo de confiança para a média",
+   "e": "Para estimar o tempo médio de análise de pedidos de restituição, um auditor sorteou uma amostra aleatória de 100 processos e obteve média amostral de 250 minutos. Sabe-se que o desvio padrão populacional é de 40 minutos. Considerando a distribuição normal e o valor crítico z = 1,96 para 95% de confiança, o intervalo de confiança de 95% para a média populacional é:",
+   "a": [
+    "de 242,16 a 257,84 minutos.",
+    "de 239,68 a 260,32 minutos.",
+    "de 171,60 a 328,40 minutos.",
+    "de 243,42 a 256,58 minutos.",
+    "de 249,22 a 250,78 minutos."
+   ],
+   "c": 0,
+   "x": "Correta a A. Com desvio padrão populacional conhecido, IC = média ± z · σ/√n. Erro padrão: 40/√100 = 40/10 = 4. Margem de erro: 1,96 × 4 = 7,84. Intervalo: 250 − 7,84 = 242,16 e 250 + 7,84 = 257,84. A C esquece de dividir por √n (1,96 × 40 = 78,4). A E divide por n em vez de √n (40/100 = 0,4; margem 0,784). A D usa z = 1,645, que corresponde a 90% de confiança, e a B usa z = 2,58, que corresponde a 99%.",
+   "f": "Intervalo de confiança para a média com σ conhecido: x̄ ± z(α/2) · σ/√n."
+  },
+  {
+   "id": "20261209-004",
+   "m": "const",
+   "r": "Direitos fundamentais: inviolabilidade do domicílio",
+   "e": "Acerca da inviolabilidade do domicílio, tal como disciplinada no art. 5º da Constituição Federal de 1988, assinale a afirmativa correta.",
+   "a": [
+    "Havendo determinação judicial, o ingresso na casa sem consentimento do morador pode ocorrer a qualquer hora do dia ou da noite.",
+    "Em caso de flagrante delito, o ingresso sem consentimento do morador somente é admitido durante o dia.",
+    "Ordem escrita e fundamentada de autoridade administrativa autoriza o ingresso na casa, sem consentimento do morador, durante o dia.",
+    "O ingresso para prestar socorro depende de prévia determinação judicial, salvo se realizado durante o dia.",
+    "Em caso de desastre, admite-se o ingresso na casa sem consentimento do morador, inclusive durante a noite."
+   ],
+   "c": 4,
+   "x": "Correta a E: o art. 5º, XI, permite o ingresso sem consentimento em caso de flagrante delito, desastre ou para prestar socorro, sem restrição de horário, e, durante o dia, por determinação judicial. A A erra porque a ordem judicial só autoriza o ingresso durante o dia; à noite, só com consentimento ou nas hipóteses emergenciais. A B inverte a regra: o flagrante autoriza o ingresso a qualquer hora. A C erra porque há reserva de jurisdição: autoridade administrativa (inclusive fiscal) não pode, por ato próprio, autorizar o ingresso forçado. A D cria exigência inexistente para o socorro.",
+   "f": "CF/1988, art. 5º, XI."
+  },
+  {
+   "id": "20261209-005",
+   "m": "adm",
+   "r": "Lei 8.112/1990: reintegração e recondução",
+   "e": "João, servidor público federal estável, foi demitido após processo disciplinar. Anos depois, decisão judicial invalidou a demissão. Nesse meio tempo, o cargo de João havia sido provido por Pedro, também servidor estável, oriundo de outro cargo efetivo. À luz da Lei nº 8.112/1990, assinale a afirmativa correta.",
+   "a": [
+    "João retornará ao serviço por reversão, e Pedro deverá ser exonerado de ofício.",
+    "João será reconduzido ao cargo, e Pedro será reintegrado ao seu cargo de origem.",
+    "João será reintegrado, com ressarcimento de todas as vantagens, e Pedro será reconduzido ao cargo de origem, sem direito a indenização, ou aproveitado em outro cargo, ou posto em disponibilidade.",
+    "João será obrigatoriamente aproveitado em cargo de atribuições equivalentes, pois a reintegração exige que o cargo esteja vago.",
+    "João será reintegrado, mas sem direito às vantagens relativas ao período em que esteve afastado."
+   ],
+   "c": 2,
+   "x": "Correta a C, que reproduz o art. 28 da Lei 8.112: a reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado quando invalidada sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens; se o cargo estiver provido, o ocupante será reconduzido ao cargo de origem sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade. A A confunde com reversão, que é o retorno do aposentado. A B inverte os institutos. A D erra porque o cargo provido não impede a reintegração; quem sai é o ocupante. A E contraria a regra do ressarcimento integral.",
+   "f": "Lei 8.112/1990, art. 8º (formas de provimento) e art. 28, caput e § 2º."
+  },
+  {
+   "id": "20261209-006",
+   "m": "eco",
+   "r": "Externalidades: tributo de Pigou e Teorema de Coase",
+   "e": "Uma indústria lança efluentes em um rio, prejudicando a atividade pesqueira a jusante, sem que esse dano seja considerado em seus custos. Sobre essa situação e a teoria das externalidades, assinale a afirmativa correta.",
+   "a": [
+    "Em mercado competitivo, a externalidade negativa leva à produção de quantidade inferior à socialmente ótima.",
+    "O tributo pigouviano ótimo por unidade deve ser igual ao custo marginal privado da indústria.",
+    "Pelo Teorema de Coase, a solução eficiente exige intervenção estatal direta, independentemente dos custos de transação.",
+    "O custo marginal social supera o custo marginal privado, e um tributo por unidade igual ao custo marginal externo na quantidade ótima pode conduzir o mercado ao resultado eficiente.",
+    "Externalidades positivas, como a vacinação, levam a consumo acima do ótimo social, o que justifica sua tributação."
+   ],
+   "c": 3,
+   "x": "Correta a D. Na externalidade negativa, o custo marginal social (CMgS) é a soma do custo marginal privado com o custo marginal externo imposto a terceiros; como a empresa considera só o custo privado, produz demais. O tributo de Pigou igual ao custo marginal externo no ponto ótimo internaliza o dano. A A inverte o efeito: produz-se acima do ótimo. A B erra o parâmetro do tributo, que é o custo externo, não o privado. A C distorce Coase: com direitos de propriedade bem definidos e custos de transação baixos, a negociação privada pode alcançar a eficiência sem intervenção. A E também inverte: externalidade positiva gera subconsumo e justifica subsídio.",
+   "f": "Teoria das externalidades: CMgS = CMgP + CMgE; tributo de Pigou; Teorema de Coase."
+  },
+  {
+   "id": "20261209-007",
+   "m": "agp",
+   "r": "Função controle: tipos quanto ao momento",
+   "e": "Uma unidade da Receita Federal adota três práticas: (I) revisão e aprovação das especificações técnicas antes da contratação de um novo sistema; (II) painel que acompanha diariamente os prazos de análise e emite alerta quando um processo se aproxima do limite; (III) ao fim do exercício, comparação entre os resultados alcançados e as metas para ajustar o planejamento seguinte. Quanto ao momento em que ocorrem, essas práticas correspondem, respectivamente, a controle:",
+   "a": [
+    "preventivo (prévio), concomitante e posterior (feedback).",
+    "concomitante, preventivo e posterior (feedback).",
+    "posterior (feedback), concomitante e preventivo.",
+    "preventivo (prévio), posterior (feedback) e concomitante.",
+    "estratégico, tático e operacional."
+   ],
+   "c": 0,
+   "x": "Correta a A. O controle preventivo (prévio ou feedforward) atua antes da execução, evitando problemas: é o caso da aprovação das especificações antes de contratar. O concomitante acompanha a atividade enquanto ela ocorre e permite correção em tempo real, como o painel diário com alertas. O posterior (feedback) compara resultados já obtidos com padrões para corrigir ciclos futuros, como a avaliação anual frente às metas. A E é distrator: estratégico, tático e operacional classificam o controle pelo nível hierárquico, não pelo momento. B, C e D apenas embaralham a ordem correta.",
+   "f": "Processo administrativo (planejamento, organização, direção e controle): controle preventivo, concomitante e posterior."
+  },
+  {
+   "id": "20261209-008",
+   "m": "dados",
+   "r": "IA generativa: alucinação",
+   "e": "Ao pedir a um modelo de linguagem de grande porte (LLM) um resumo sobre determinado regime de tributação, um servidor recebeu texto bem redigido que citava um ato normativo com número e data inexistentes. Sobre o fenômeno, assinale a afirmativa correta.",
+   "a": [
+    "A alucinação decorre exclusivamente de erros no prompt; com instruções bem escritas, ela é eliminada.",
+    "Aumentar o parâmetro de temperatura reduz as alucinações, pois torna as respostas mais determinísticas.",
+    "O modelo gera texto com base em probabilidades de sequências de tokens e pode produzir conteúdo fluente, plausível e falso; fundamentar a resposta em documentos fornecidos e verificar as fontes reduz, mas não elimina, esse risco.",
+    "A citação de norma inexistente indica que o modelo foi invadido, devendo o caso ser tratado como incidente de segurança da informação.",
+    "Como o modelo foi treinado com grande volume de textos oficiais, citações numéricas de normas podem ser usadas sem conferência."
+   ],
+   "c": 2,
+   "x": "Correta a C. LLMs preveem o próximo token com base em padrões estatísticos aprendidos; não consultam uma base de fatos, por isso podem “alucinar”, isto é, gerar informações falsas com aparência de verdade, sobretudo números, datas e referências. Técnicas como geração aumentada por recuperação (RAG) e checagem humana nas fontes oficiais mitigam o problema, mas não o eliminam. A A erra: bons prompts ajudam, mas não garantem ausência de alucinação. A B inverte o efeito: temperatura mais alta aumenta a aleatoriedade; mais baixa torna a saída mais determinística. A D confunde limitação do modelo com ataque. A E contraria o uso responsável de IA, que exige verificação.",
+   "f": "Funcionamento de LLMs (predição probabilística de tokens), alucinação, temperatura e RAG; princípios de uso responsável de IA (supervisão humana)."
+  },
+  {
+   "id": "20261209-009",
+   "m": "cont",
+   "r": "Tributos sobre o lucro (CPC 32): passivo fiscal diferido",
+   "e": "Em 1º de janeiro de X1, a Cia. Delta adquiriu uma máquina por R$ 600.000, depreciada contabilmente à taxa de 10% ao ano, sem valor residual. Para fins fiscais, a legislação permitiu deduzir R$ 150.000 de depreciação em X1. A alíquota combinada de IR e CSLL é de 34%. Considerando apenas essa operação, em 31/12/X1 a Cia. Delta deve reconhecer, segundo o CPC 32:",
+   "a": [
+    "ativo fiscal diferido de R$ 30.600.",
+    "passivo fiscal diferido de R$ 51.000.",
+    "passivo fiscal diferido de R$ 20.400.",
+    "nenhum tributo diferido, pois a diferença é permanente.",
+    "passivo fiscal diferido de R$ 30.600."
+   ],
+   "c": 4,
+   "x": "Correta a E. Valor contábil em 31/12/X1: 600.000 − 60.000 = 540.000. Base fiscal: 600.000 − 150.000 = 450.000. Diferença: 90.000. Como o valor contábil do ativo supera a base fiscal, haverá mais lucro tributável no futuro (a dedução fiscal já foi antecipada): diferença temporária tributável, que gera passivo fiscal diferido de 90.000 × 34% = 30.600. A A troca a natureza (seria ativo se a base fiscal superasse o valor contábil). A B aplica a alíquota sobre toda a depreciação fiscal (150.000 × 34%). A C aplica sobre a depreciação contábil (60.000 × 34%). A D erra porque a diferença se reverte ao longo da vida útil, logo é temporária.",
+   "f": "CPC 32 (Tributos sobre o Lucro), itens 5 (definições de base fiscal e diferença temporária) e 15 (reconhecimento do passivo fiscal diferido)."
+  },
+  {
+   "id": "20261209-010",
+   "m": "aud",
+   "r": "Independência: ameaças (código de ética)",
+   "e": "No exercício anterior, a firma de auditoria Alfa desenhou e implantou o sistema informatizado de controle de estoques da Cia. Beta. Neste exercício, a mesma firma foi contratada para auditar as demonstrações contábeis da Cia. Beta, cujos saldos de estoque foram gerados por esse sistema. Segundo a estrutura de ameaças à independência adotada pelas normas profissionais, essa situação caracteriza, principalmente, ameaça de:",
+   "a": [
+    "interesse próprio.",
+    "autorrevisão.",
+    "defesa de interesse do cliente.",
+    "familiaridade.",
+    "intimidação."
+   ],
+   "c": 1,
+   "x": "Correta a B. Há ameaça de autorrevisão quando o auditor precisa avaliar resultados de trabalho realizado por ele próprio ou por sua firma, como um sistema que gera os saldos agora auditados: a tendência é não questionar o próprio trabalho. A A (interesse próprio) envolve interesse financeiro ou de outra natureza, como dependência excessiva de honorários. A C (defesa de interesse) ocorre quando a firma promove a posição do cliente, por exemplo atuando em seu favor em litígio. A D (familiaridade) decorre de relacionamento longo ou próximo com o cliente. A E (intimidação) ocorre sob pressão real ou percebida, como ameaça de substituição.",
+   "f": "NBC PG 100 (categorias de ameaças aos princípios fundamentais) e NBC PA 400 (independência para trabalhos de auditoria e revisão)."
+  },
+  {
+   "id": "20261209-011",
+   "m": "trib",
+   "r": "Obrigação tributária: principal e acessória",
+   "e": "Uma entidade de assistência social, imune ao imposto sobre a renda, deixou de entregar declaração exigida por instrução normativa da Receita Federal e foi autuada com multa pelo descumprimento. À luz do Código Tributário Nacional, assinale a afirmativa correta.",
+   "a": [
+    "A obrigação acessória decorre da legislação tributária, e sua inobservância a converte em obrigação principal relativamente à penalidade pecuniária; a imunidade não dispensa o cumprimento de deveres instrumentais.",
+    "A obrigação acessória, assim como a principal, só pode ser instituída por lei em sentido estrito, o que torna nula a exigência prevista em instrução normativa.",
+    "Por ser imune, a entidade está dispensada das obrigações acessórias, pois o acessório segue a sorte do principal.",
+    "A multa aplicada tem natureza de tributo, pois passa a integrar a obrigação principal.",
+    "A obrigação principal tem por objeto exclusivamente o pagamento de tributo."
+   ],
+   "c": 0,
+   "x": "Correta a A. O art. 113, § 2º, do CTN diz que a obrigação acessória decorre da “legislação tributária” (conceito amplo do art. 96, que inclui normas complementares), e o § 3º prevê que seu simples descumprimento a converte em principal quanto à penalidade pecuniária. Além disso, o art. 194, parágrafo único, estende a fiscalização a pessoas imunes ou isentas. A B erra porque o CTN não exige lei estrita para deveres instrumentais. A C erra: no Direito Tributário o acessório não segue o principal, tanto que há deveres sem tributo devido. A D contraria o art. 3º: tributo não constitui sanção de ato ilícito. A E esquece que a principal também abrange penalidade pecuniária (§ 1º).",
+   "f": "CTN, art. 3º, art. 96, art. 113, §§ 1º a 3º, e art. 194, parágrafo único."
+  },
+  {
+   "id": "20261209-012",
+   "m": "prev",
+   "r": "Custeio: contribuição da empresa (Lei 8.212)",
+   "e": "Desconsiderando regimes substitutivos (como a contribuição sobre a receita bruta) e o Simples Nacional, assinale a afirmativa correta sobre as contribuições a cargo da empresa previstas no art. 22 da Lei nº 8.212/1991.",
+   "a": [
+    "A contribuição da empresa sobre as remunerações pagas aos contribuintes individuais que lhe prestam serviços é de 11%.",
+    "A contribuição para o financiamento dos benefícios decorrentes dos riscos ambientais do trabalho (1%, 2% ou 3%) incide sobre as remunerações pagas aos contribuintes individuais.",
+    "Bancos e demais instituições financeiras pagam contribuição adicional de 5% sobre a folha.",
+    "Na contribuição relativa aos riscos ambientais do trabalho, a alíquota de 1% corresponde à atividade de risco grave, e a de 3%, à de risco leve.",
+    "A empresa contribui com 20% sobre o total das remunerações pagas, devidas ou creditadas aos segurados empregados e trabalhadores avulsos, e com 20% sobre as remunerações pagas aos contribuintes individuais que lhe prestem serviços."
+   ],
+   "c": 4,
+   "x": "Correta a E, conforme o art. 22, I e III, da Lei 8.212: 20% sobre a remuneração de empregados e avulsos e 20% sobre a remuneração de contribuintes individuais. A A é a pegadinha clássica: 11% é o percentual que a empresa retém do contribuinte individual (contribuição do próprio segurado), não a contribuição patronal. A B erra porque a contribuição de 1%, 2% ou 3% (inciso II) incide sobre a remuneração de empregados e avulsos. A C erra o adicional das instituições financeiras, que é de 2,5% (§ 1º). A D inverte a escala: 1% para risco leve, 2% para médio e 3% para grave.",
+   "f": "Lei 8.212/1991, art. 22, I, II, III e § 1º."
+  },
+  {
+   "id": "20261209-013",
+   "m": "legt",
+   "r": "Processo administrativo fiscal: impugnação",
+   "e": "A empresa Gama foi intimada de auto de infração que exigia IRPJ e CSLL. No 25º dia após a intimação, apresentou impugnação por escrito, contestando apenas a exigência de IRPJ, sem mencionar a CSLL. De acordo com o Decreto nº 70.235/1972, assinale a afirmativa correta.",
+   "a": [
+    "A impugnação é intempestiva, pois o prazo para apresentá-la é de 15 dias contados da intimação.",
+    "Apresentada a impugnação, toda a exigência, inclusive a CSLL, passa a ser discutida na fase litigiosa, pois a impugnação abrange o lançamento por inteiro.",
+    "A impugnação tempestiva instaura a fase litigiosa quanto ao IRPJ, e a matéria relativa à CSLL, não expressamente contestada, considera-se não impugnada.",
+    "A empresa poderá juntar livremente provas documentais em qualquer momento até o julgamento em segunda instância.",
+    "Se a decisão de primeira instância for desfavorável, caberá recurso voluntário ao CARF no prazo de 15 dias."
+   ],
+   "c": 2,
+   "x": "Correta a C. A impugnação deve ser apresentada em 30 dias da intimação (art. 15), logo a do 25º dia é tempestiva e instaura a fase litigiosa (art. 14). Porém, considera-se não impugnada a matéria que não tenha sido expressamente contestada (art. 17), de modo que a parcela da CSLL pode ser cobrada desde logo. A A erra o prazo. A B contraria o art. 17. A D erra porque a prova documental deve ser apresentada com a impugnação, precluindo o direito de fazê-lo depois, salvo exceções (força maior, fato ou direito superveniente, ou para contrapor fatos trazidos posteriormente aos autos), conforme o art. 16, § 4º. A E erra o prazo do recurso voluntário, que também é de 30 dias (art. 33).",
+   "f": "Decreto 70.235/1972, arts. 14, 15, 16, § 4º, 17 e 33."
+  },
+  {
+   "id": "20261209-014",
+   "m": "ci",
+   "r": "Mercosul: natureza jurídica e TEC",
+   "e": "Sobre o Mercado Comum do Sul (Mercosul), assinale a afirmativa correta.",
+   "a": [
+    "O Mercosul é uma zona de livre comércio plena, sem tarifa externa comum aplicada às importações de terceiros países.",
+    "O Protocolo de Ouro Preto conferiu ao Mercosul personalidade jurídica de direito internacional, e a adoção da Tarifa Externa Comum caracteriza o bloco como união aduaneira, ainda que imperfeita, por força das listas de exceção.",
+    "O Mercosul já constitui um mercado comum completo, com livre circulação plena de bens, serviços e fatores de produção e moeda única.",
+    "As decisões dos órgãos do Mercosul são tomadas por maioria qualificada, com votos ponderados pelo PIB de cada Estado Parte.",
+    "O Tratado de Assunção, de 1991, atribuiu personalidade jurídica de direito internacional ao Mercosul desde a sua assinatura."
+   ],
+   "c": 1,
+   "x": "Correta a B. O Tratado de Assunção (1991) criou o Mercosul com o objetivo de formar um mercado comum, mas foi o Protocolo de Ouro Preto (1994) que definiu a estrutura institucional e atribuiu ao bloco personalidade jurídica de direito internacional (art. 34). Com a TEC, o bloco passou a ser união aduaneira, considerada imperfeita porque há listas nacionais de exceção e regimes especiais. A A erra: zona de livre comércio não tem tarifa externa comum, e o Mercosul tem. A C erra: o mercado comum é objetivo ainda não alcançado e não há moeda única. A D erra: as decisões são tomadas por consenso, com a presença de todos os Estados Partes (art. 37). A E erra o instrumento que conferiu personalidade jurídica.",
+   "f": "Tratado de Assunção (1991); Protocolo de Ouro Preto (1994), arts. 34 e 37; estágios de integração econômica."
+  },
+  {
+   "id": "20261209-015",
+   "m": "adu",
+   "r": "Despacho de importação: canais de conferência",
+   "e": "No despacho de importação processado por meio de Declaração de Importação (DI), a declaração registrada é submetida a análise fiscal e selecionada para um dos canais de conferência aduaneira. Sobre esses canais, assinale a afirmativa correta.",
+   "a": [
+    "No canal verde, o desembaraço é automático e fica vedada, em qualquer hipótese, a revisão aduaneira posterior da operação.",
+    "No canal amarelo, são obrigatórios o exame documental e a verificação física da mercadoria.",
+    "No canal vermelho, aplica-se procedimento especial de controle aduaneiro destinado a apurar indícios de fraude, inclusive quanto ao preço declarado.",
+    "No canal cinza, realizam-se o exame documental, a verificação da mercadoria e a aplicação de procedimento especial de controle aduaneiro, para apurar elementos indiciários de fraude, inclusive quanto ao preço declarado.",
+    "O canal de conferência é escolhido pelo importador no registro da DI, conforme sua conveniência logística."
+   ],
+   "c": 3,
+   "x": "Correta a D. São quatro canais: verde (desembaraço automático, dispensados o exame documental e a verificação da mercadoria), amarelo (exame documental e, não havendo irregularidade, desembaraço sem verificação física), vermelho (exame documental e verificação da mercadoria) e cinza (exame documental, verificação da mercadoria e procedimento especial de controle, voltado a indícios de fraude, inclusive subfaturamento). A A erra porque o desembaraço não impede a revisão aduaneira, que apura após o desembaraço a regularidade da operação. A B descreve o vermelho, não o amarelo. A C atribui ao vermelho a característica do cinza. A E erra: a seleção é feita pelo sistema da Receita, com base em gestão de risco.",
+   "f": "IN SRF 680/2006, art. 21 (canais de conferência); Regulamento Aduaneiro (Decreto 6.759/2009), art. 638 (revisão aduaneira)."
+  }
+ ]
+}

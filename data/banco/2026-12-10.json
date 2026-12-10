@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-10",
+ "titulo": "Questões do dia 10/12/2026",
+ "questoes": [
+  {
+   "id": "20261210-001",
+   "m": "port",
+   "r": "Sintaxe: aposto e vocativo",
+   "e": "Considere as frases abaixo, todas escritas para um informativo interno da Receita Federal. Assinale a opção em que o termo entre aspas exerce a função sintática de aposto.",
+   "a": [
+    "“Contribuintes”, atenção ao prazo de entrega da declaração.",
+    "O auditor “responsável pelo caso” encerrou a fiscalização na sexta-feira.",
+    "Só uma coisa preocupava o servidor: “o prazo de decadência”.",
+    "A fiscalização no porto terminou “ontem” sem intercorrências.",
+    "O relatório foi considerado “incompleto” pela chefia."
+   ],
+   "c": 2,
+   "x": "Correta a C. Aposto é o termo que explica, especifica ou resume outro termo da oração; aqui, “o prazo de decadência” especifica o núcleo “coisa”, vindo depois de dois-pontos (aposto especificativo/explicativo). A A é a pegadinha clássica: “Contribuintes” não se liga a nenhum termo da oração, serve para chamar o interlocutor — é vocativo, isolado por vírgula. Na B, “responsável pelo caso” caracteriza o substantivo “auditor”: é adjunto adnominal (locução adjetiva). Na D, “ontem” indica circunstância de tempo: adjunto adverbial. Na E, “incompleto” atribui qualidade ao sujeito “O relatório”: é predicativo do sujeito (na voz ativa, “a chefia considerou o relatório incompleto”, seria predicativo do objeto).",
+   "f": "Gramática normativa: termos acessórios e termo independente da oração (aposto, adjunto adnominal, adjunto adverbial e vocativo); predicativo do sujeito."
+  },
+  {
+   "id": "20261210-002",
+   "m": "ingl",
+   "r": "Phrasal verbs: phase out",
+   "e": "Read the text: “The tax authority announced that it will phase out paper forms by the end of next year. Taxpayers who fall behind on their payments will be able to set up an instalment plan online.” In the text, the phrasal verb “phase out” is closest in meaning to:",
+   "a": [
+    "gradually introduce.",
+    "gradually stop using.",
+    "immediately print.",
+    "carefully check.",
+    "officially submit."
+   ],
+   "c": 1,
+   "x": "Correta a B. “To phase out” significa eliminar algo de forma gradual, por etapas: a autoridade fiscal vai deixar de usar os formulários em papel até o fim do ano seguinte. A A descreve o sentido oposto, “to phase in” (introduzir gradualmente), e é a armadilha mais comum, pois os dois verbos compartilham o mesmo radical. A D corresponde a “to check over/check out”, e a E a “to hand in”, phrasal verb usado para entregar documentos — plausível no contexto fiscal, mas sem relação com “phase out”. A C não tem apoio no texto. Note ainda “fall behind on” (atrasar-se) e “set up” (criar, montar).",
+   "f": "Vocabulário: phrasal verbs (phase out x phase in; hand in; set up; fall behind on)."
+  },
+  {
+   "id": "20261210-003",
+   "m": "rlm",
+   "r": "Tabela-verdade",
+   "e": "Considere a proposição: “Se o contribuinte declarou ou pagou, então ele não será autuado.” Sejam p: “o contribuinte declarou”, q: “o contribuinte pagou” e r: “o contribuinte será autuado”. Na tabela-verdade completa dessa proposição composta, com todas as combinações de valores lógicos de p, q e r, o número de linhas em que a proposição é verdadeira é:",
+   "a": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "c": 3,
+   "x": "Correta a D (5). A proposição é (p ∨ q) → ¬r. Com três proposições simples, a tabela tem 2³ = 8 linhas. A condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. O antecedente p ∨ q é verdadeiro em 3 das 4 combinações de p e q (só falha quando ambos são falsos); o consequente ¬r é falso quando r é verdadeiro. Logo, há 3 × 1 = 3 linhas falsas e 8 − 3 = 5 linhas verdadeiras. A B (3) é o número de linhas falsas, armadilha de quem inverte o que foi pedido. A C (4) surge de quem conta só as linhas com r falso, esquecendo que, quando p ∨ q é falso, a condicional é verdadeira mesmo com r verdadeiro (mais 1 linha).",
+   "f": "Lógica proposicional: tabela-verdade da disjunção e da condicional (V → F é a única combinação falsa); número de linhas = 2ⁿ."
+  },
+  {
+   "id": "20261210-004",
+   "m": "const",
+   "r": "Organização do Estado: intervenção federal",
+   "e": "Em razão de grave comprometimento da ordem pública em determinado Estado-membro, o Presidente da República decretou intervenção federal, nomeando interventor. Com base na Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "Enquanto vigorar a intervenção federal, a Constituição não poderá ser emendada.",
+    "O decreto de intervenção deve ser submetido à apreciação do Congresso Nacional no prazo de dez dias.",
+    "A competência para decretar a intervenção federal é do Presidente do Congresso Nacional, após autorização das duas Casas.",
+    "A intervenção para assegurar a observância dos princípios constitucionais sensíveis depende de requisição do Superior Tribunal de Justiça.",
+    "O parecer do Conselho da República sobre a intervenção federal é vinculante para o Presidente da República."
+   ],
+   "c": 0,
+   "x": "Correta a A: a intervenção federal, ao lado do estado de defesa e do estado de sítio, é limitação circunstancial ao poder de reforma (art. 60, § 1º). A B erra no prazo: o decreto é submetido ao Congresso em 24 horas (art. 36, § 1º), e, se este não estiver funcionando, faz-se convocação extraordinária no mesmo prazo (§ 2º). A C erra na competência: decretar e executar a intervenção é ato privativo do Presidente da República (art. 84, X). A D troca o tribunal: no caso dos princípios sensíveis (art. 34, VII), a intervenção depende de provimento, pelo STF, de representação do Procurador-Geral da República (art. 36, III). A E erra porque o Conselho da República apenas se pronuncia (órgão consultivo, art. 90, I); seu parecer não vincula.",
+   "f": "CF/1988, art. 34, III e VII; art. 36, III e §§ 1º e 2º; art. 60, § 1º; art. 84, X; art. 90, I."
+  },
+  {
+   "id": "20261210-005",
+   "m": "adm",
+   "r": "Lei 14.133/2021: dispensa e inexigibilidade",
+   "e": "Um órgão federal analisa cinco situações para decidir se pode contratar diretamente, sem licitação, nos termos da Lei nº 14.133/2021. Assinale a opção que descreve hipótese de inexigibilidade de licitação.",
+   "a": [
+    "Contratação para atender a situação emergencial que possa ocasionar prejuízo ou comprometer a segurança de pessoas, por prazo máximo de um ano.",
+    "Contratação que mantenha todas as condições do edital de licitação realizada há menos de um ano, na qual não surgiram licitantes interessados.",
+    "Contratação em casos de guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem.",
+    "Contratação de obra ou serviço de engenharia de valor inferior ao limite fixado na lei para contratação direta.",
+    "Aquisição de imóvel cujas características de instalações e de localização tornem necessária sua escolha."
+   ],
+   "c": 4,
+   "x": "Correta a E. Inexigibilidade ocorre quando a competição é inviável (art. 74), e a Lei 14.133/2021 deslocou a compra ou locação de imóvel com instalações e localização que tornem necessária sua escolha para esse rol (art. 74, V) — na Lei 8.666/1993 era caso de dispensa, daí a pegadinha. Nas demais, a competição é possível, mas a lei permite não licitar: são dispensas (art. 75). A A é a emergência (art. 75, VIII), com contrato de até um ano, vedadas a prorrogação e a recontratação da mesma empresa por esse fundamento. A B é a licitação deserta (art. 75, III, a). A C (art. 75, VII) e a D (contratação de pequeno valor, art. 75, I) também são dispensas. Regra: rol de dispensa é taxativo; o de inexigibilidade é exemplificativo.",
+   "f": "Lei nº 14.133/2021, art. 74, caput e inciso V, e art. 75, I, III, “a”, VII e VIII."
+  },
+  {
+   "id": "20261210-006",
+   "m": "eco",
+   "r": "Oferta e demanda: preço máximo",
+   "e": "Em um mercado competitivo, a demanda é Qd = 100 − 2P e a oferta é Qs = 20 + 2P. Para conter o preço do produto, o governo fixa um preço máximo de 15. Considerando que o tabelamento é efetivamente cumprido, assinale a afirmativa correta.",
+   "a": [
+    "Haverá excesso de oferta de 20 unidades.",
+    "Haverá escassez (excesso de demanda) de 20 unidades.",
+    "Haverá escassez (excesso de demanda) de 10 unidades.",
+    "O tabelamento não terá efeito, pois o preço máximo só altera o mercado quando fixado acima do equilíbrio.",
+    "Haverá excesso de oferta de 10 unidades."
+   ],
+   "c": 1,
+   "x": "Correta a B. Equilíbrio: 100 − 2P = 20 + 2P → 4P = 80 → P = 20 e Q = 60. O preço máximo de 15 está abaixo do equilíbrio, logo é efetivo (restritivo). A esse preço, Qd = 100 − 30 = 70 e Qs = 20 + 30 = 50: falta produto, escassez de 70 − 50 = 20 unidades, e a quantidade transacionada cai para 50 (o lado curto do mercado). A D inverte a regra: o teto só tem efeito quando abaixo do equilíbrio; acima dele seria inócuo. A A e a E descrevem o efeito de um preço mínimo acima do equilíbrio (excedente de oferta). A C resulta de erro de conta, comparando a quantidade de equilíbrio (60) com apenas uma das curvas.",
+   "f": "Microeconomia: equilíbrio de mercado e controle de preços (preço máximo abaixo do equilíbrio gera escassez = Qd − Qs)."
+  },
+  {
+   "id": "20261210-007",
+   "m": "agp",
+   "r": "Organização: tipos de departamentalização",
+   "e": "Uma fábrica de móveis reorganizou sua estrutura e passou a agrupar as atividades e as equipes de acordo com as etapas sequenciais do fluxo produtivo: corte, montagem, pintura e acabamento, cada etapa sob uma chefia própria. Esse critério de agrupamento corresponde à departamentalização:",
+   "a": [
+    "funcional.",
+    "por clientela.",
+    "geográfica (territorial).",
+    "por processo.",
+    "por produto."
+   ],
+   "c": 3,
+   "x": "Correta a D. Na departamentalização por processo, as unidades são agrupadas segundo as fases sequenciais de um fluxo de trabalho, geralmente produtivo, e cada etapa vira um departamento; favorece o uso de equipamentos e a especialização em cada fase, mas exige coordenação entre as etapas. A A (funcional) agrupa por áreas de conhecimento ou funções da empresa (produção, finanças, marketing, pessoas), não pelas etapas de um fluxo. A E (por produto) cria unidades para cada linha de produto (cadeiras, mesas, armários), cada uma com suas próprias atividades — tentadora porque também fala de fábrica. A B agrupa pelo tipo de cliente atendido, e a C, pela localização geográfica.",
+   "f": "Teoria geral da administração: função organização e critérios de departamentalização (funcional, produto, geográfica, clientela, processo, projeto, matricial)."
+  },
+  {
+   "id": "20261210-008",
+   "m": "dados",
+   "r": "LGPD: anonimização e dados sensíveis",
+   "e": "Uma equipe da Receita Federal prepara uma base de dados para treinar um modelo de aprendizado de máquina e discute como a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) trata a anonimização. Assinale a afirmativa correta.",
+   "a": [
+    "Os dados anonimizados não são considerados dados pessoais para os fins da LGPD, salvo quando o processo de anonimização puder ser revertido com esforços razoáveis.",
+    "Os dados anonimizados são sempre considerados dados pessoais sensíveis, sujeitos a hipóteses de tratamento mais restritas.",
+    "Pseudonimização e anonimização são sinônimos na LGPD, pois em ambas a informação adicional que permite a reidentificação é destruída.",
+    "O dado referente à origem racial ou étnica de uma pessoa natural é dado pessoal comum, não se enquadrando como sensível.",
+    "A LGPD não se aplica ao tratamento de dados pessoais realizado por órgãos públicos federais."
+   ],
+   "c": 0,
+   "x": "Correta a A, que reproduz a regra do art. 12 da LGPD: dado anonimizado (que não permite identificar o titular por meios técnicos razoáveis) sai do escopo da lei, a menos que a anonimização seja reversível com esforços razoáveis. A C confunde os conceitos: na pseudonimização (art. 13, § 4º) a reidentificação continua possível, pois a informação adicional é mantida separadamente pelo controlador — por isso o dado pseudonimizado continua pessoal. A B não tem base legal. A D contraria o art. 5º, II, que lista origem racial ou étnica entre os dados sensíveis. A E erra porque o Poder Público é expressamente alcançado pela lei, com regras próprias (arts. 23 e seguintes); as exclusões do art. 4º são pontuais, como segurança pública e defesa nacional.",
+   "f": "Lei nº 13.709/2018 (LGPD), art. 4º, art. 5º, II e III, art. 12, art. 13, § 4º, e art. 23."
+  },
+  {
+   "id": "20261210-009",
+   "m": "cont",
+   "r": "Arrendamento (CPC 06 R2): direito de uso",
+   "e": "Em 1º/1/X1, a Cia. Alfa, arrendatária, celebrou contrato de arrendamento de um galpão. Na data de início: o valor presente dos pagamentos do arrendamento não pagos era R$ 500.000; a Cia. incorreu em custos diretos iniciais de R$ 20.000; recebeu do arrendador incentivo de arrendamento de R$ 10.000; e estimou em R$ 30.000 os custos de desmontagem e restauração do local ao fim do contrato, reconhecidos como provisão. De acordo com o CPC 06 (R2), o ativo de direito de uso deve ser mensurado inicialmente em:",
+   "a": [
+    "R$ 500.000.",
+    "R$ 510.000.",
+    "R$ 520.000.",
+    "R$ 530.000.",
+    "R$ 540.000."
+   ],
+   "c": 4,
+   "x": "Correta a E. Pelo CPC 06 (R2), o direito de uso é mensurado ao custo, que compreende: o valor da mensuração inicial do passivo de arrendamento (R$ 500.000) + pagamentos feitos até a data de início, menos incentivos recebidos (− R$ 10.000) + custos diretos iniciais (+ R$ 20.000) + estimativa de custos de desmontagem e restauração (+ R$ 30.000). Total: 500.000 − 10.000 + 20.000 + 30.000 = R$ 540.000. A A (500.000) confunde o ativo com o passivo de arrendamento, que de fato é de R$ 500.000. A C (520.000) esquece a restauração e o incentivo; a B (510.000) esquece a restauração; a D (530.000) esquece os custos diretos e o incentivo.",
+   "f": "CPC 06 (R2) – Arrendamentos, itens 23 e 24 (custo do ativo de direito de uso); CPC 25 para a provisão de restauração."
+  },
+  {
+   "id": "20261210-010",
+   "m": "aud",
+   "r": "Procedimentos analíticos (NBC TA 520)",
+   "e": "Durante a auditoria das demonstrações contábeis de uma companhia, a equipe discute o uso de procedimentos analíticos. De acordo com a NBC TA 520, assinale a afirmativa correta.",
+   "a": [
+    "Procedimentos analíticos não podem ser utilizados como procedimentos substantivos, servindo apenas para a avaliação de riscos.",
+    "Quando procedimentos analíticos identificam flutuação incomum, a explicação verbal da administração é suficiente para encerrar o assunto.",
+    "Perto do final da auditoria, o auditor deve executar procedimentos analíticos que o auxiliem a formar uma conclusão geral sobre se as demonstrações estão consistentes com seu entendimento da entidade.",
+    "Procedimentos analíticos substantivos são obrigatórios para todas as afirmações relevantes de todos os saldos contábeis.",
+    "Procedimentos analíticos substantivos são mais adequados a pequenos volumes de transações sem relação previsível ao longo do tempo."
+   ],
+   "c": 2,
+   "x": "Correta a C: a NBC TA 520 exige que o auditor planeje e execute, perto do final do trabalho, procedimentos analíticos para formar conclusão geral sobre a consistência das demonstrações com seu entendimento da entidade. A A erra, pois a norma trata justamente do uso de procedimentos analíticos como procedimentos substantivos; o uso na avaliação de riscos é tratado em outra norma (NBC TA 315). A B erra porque, diante de flutuações inconsistentes, o auditor indaga a administração e obtém evidência corroborativa, executando outros procedimentos se necessário. A D erra: o auditor escolhe entre testes de detalhes, analíticos ou combinação deles. A E inverte a lógica: analíticos substantivos são mais aplicáveis a grandes volumes de transações previsíveis.",
+   "f": "NBC TA 520 – Procedimentos Analíticos (objetivos, uso substantivo, conclusão geral e investigação de resultados); NBC TA 315."
+  },
+  {
+   "id": "20261210-011",
+   "m": "trib",
+   "r": "Espécies tributárias: empréstimo compulsório",
+   "e": "Diante de investimento público de caráter urgente e de relevante interesse nacional, a União pretende instituir empréstimo compulsório. À luz da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "Nessa hipótese, o empréstimo compulsório deve observar a anterioridade do exercício financeiro, e a aplicação dos recursos arrecadados fica vinculada à despesa que fundamentou sua instituição.",
+    "O empréstimo compulsório pode ser instituído por medida provisória, convertida em lei no prazo constitucional.",
+    "Estados e Distrito Federal também podem instituir empréstimo compulsório para atender a investimento urgente de interesse regional.",
+    "Os recursos arrecadados podem ser livremente aplicados pela União, pois o tributo não é vinculado.",
+    "Na hipótese de calamidade pública, o empréstimo compulsório deve respeitar o prazo de noventa dias da anterioridade nonagesimal."
+   ],
+   "c": 0,
+   "x": "Correta a A. O art. 148, II, permite o empréstimo compulsório para investimento público urgente e de relevante interesse nacional, “observado o disposto no art. 150, III, b” (anterioridade do exercício); e o parágrafo único vincula a aplicação dos recursos à despesa que o fundamentou. A B erra: a instituição exige lei complementar, e medida provisória não pode tratar de matéria reservada a lei complementar (art. 62, § 1º, III). A C erra: a competência é exclusiva da União (art. 148, caput). A D contraria o parágrafo único do art. 148. A E erra porque o empréstimo do art. 148, I (calamidade, guerra externa ou sua iminência) é exceção tanto à anterioridade anual quanto à nonagesimal (art. 150, § 1º).",
+   "f": "CF/1988, art. 62, § 1º, III; art. 148, I, II e parágrafo único; art. 150, III, b e c, e § 1º."
+  },
+  {
+   "id": "20261210-012",
+   "m": "prev",
+   "r": "Assistência social: benefício de prestação continuada",
+   "e": "Joana, de 66 anos, nunca contribuiu para a previdência social, vive sozinha e não possui meios de prover a própria manutenção nem de tê-la provida por sua família. Considerando a disciplina constitucional e legal da seguridade social, assinale a afirmativa correta.",
+   "a": [
+    "Joana não tem direito a nenhum benefício, pois a seguridade social é integralmente contributiva.",
+    "Joana poderá receber o benefício assistencial desde que cumpra carência de doze contribuições mensais.",
+    "O benefício assistencial devido a Joana corresponde a meio salário mínimo mensal.",
+    "Joana somente teria direito a benefício assistencial se fosse pessoa com deficiência, pois o idoso é amparado exclusivamente pela previdência social.",
+    "A assistência social é prestada a quem dela necessitar, independentemente de contribuição, e garante um salário mínimo mensal ao idoso que comprove não possuir meios de prover a própria manutenção ou de tê-la provida por sua família."
+   ],
+   "c": 4,
+   "x": "Correta a E, que reproduz o art. 203, caput e inciso V, da CF. A assistência social, ao contrário da previdência (art. 201, contributiva e de filiação obrigatória), não exige contribuição; o benefício de prestação continuada (BPC), regulado pela Lei 8.742/1993 (LOAS), é devido ao idoso com 65 anos ou mais e à pessoa com deficiência em situação de miserabilidade. Joana, com 66 anos, atende ao requisito etário. A A erra porque só a previdência é contributiva; a saúde e a assistência não são. A B erra ao exigir carência, requisito estranho a benefício assistencial. A C erra no valor: a CF garante um salário mínimo. A D ignora que o art. 203, V, ampara tanto a pessoa com deficiência quanto o idoso.",
+   "f": "CF/1988, arts. 194, 201 e 203, V; Lei nº 8.742/1993 (LOAS), art. 20."
+  },
+  {
+   "id": "20261210-013",
+   "m": "legt",
+   "r": "PIS/Cofins: regime não cumulativo e créditos",
+   "e": "Uma empresa comercial sujeita à Cofins não cumulativa (alíquota de 7,6%) apurou, no mês: receita bruta de vendas de R$ 1.000.000; compras de mercadorias para revenda de R$ 400.000, adquiridas de pessoas jurídicas contribuintes; energia elétrica consumida no estabelecimento de R$ 50.000; e folha de salários de R$ 200.000. Com base na Lei nº 10.833/2003, a Cofins a recolher no mês é de:",
+   "a": [
+    "R$ 26.600.",
+    "R$ 30.000.",
+    "R$ 34.200.",
+    "R$ 41.800.",
+    "R$ 45.600."
+   ],
+   "c": 3,
+   "x": "Correta a D. Débito: 7,6% × 1.000.000 = R$ 76.000. Créditos: a lei permite crédito sobre bens adquiridos para revenda (art. 3º, I) e sobre energia elétrica consumida nos estabelecimentos (art. 3º, III): 7,6% × (400.000 + 50.000) = R$ 34.200. A mão de obra paga a pessoa física não gera crédito (art. 3º, § 2º, I). Cofins devida: 76.000 − 34.200 = R$ 41.800. A A (26.600) resulta de também tomar crédito sobre a folha, o que a lei veda. A E (45.600) esquece o crédito de energia. A C (34.200) é o valor do crédito, não do tributo devido. A B (30.000) aplica a alíquota de 3% do regime cumulativo sobre a receita, regime que não é o da empresa.",
+   "f": "Lei nº 10.833/2003, art. 2º (alíquota de 7,6%) e art. 3º, I, III e § 2º, I (créditos e vedação para mão de obra paga a pessoa física)."
+  },
+  {
+   "id": "20261210-014",
+   "m": "ci",
+   "r": "Defesa comercial: medidas antidumping",
+   "e": "Produtores nacionais de determinado bem alegam que importações originárias de um país estão sendo vendidas no Brasil a preços muito baixos e pedem a aplicação de direito antidumping. Considerando o Acordo Antidumping da OMC e a regulamentação brasileira, assinale a afirmativa correta.",
+   "a": [
+    "Configura-se dumping quando o governo do país exportador concede subsídio específico à produção do bem exportado.",
+    "A aplicação do direito antidumping exige a comprovação de dumping, de dano ou ameaça de dano à indústria doméstica e de nexo causal entre ambos, e o montante do direito não pode exceder a margem de dumping apurada.",
+    "Assim como as medidas antidumping, as medidas de salvaguarda pressupõem a existência de prática desleal de comércio pelo exportador.",
+    "Uma vez aplicado, o direito antidumping vigora por prazo indeterminado, até que o país exportador comprove o fim da prática.",
+    "A margem de dumping corresponde à diferença entre o preço de exportação e o preço do produto similar fabricado no país importador."
+   ],
+   "c": 1,
+   "x": "Correta a B: o Acordo Antidumping (art. VI do GATT 1994) exige três elementos — dumping, dano (ou ameaça) à indústria doméstica e nexo causal — e limita o direito à margem de dumping. A A descreve subsídio, combatido por medidas compensatórias, não antidumping. A C erra: a salvaguarda responde a surto de importações que cause ou ameace causar prejuízo grave, sem exigir prática desleal; por isso é a medida mais “neutra”. A D erra: os direitos antidumping vigoram, em regra, por até cinco anos, podendo ser prorrogados após revisão de final de período. A E erra a comparação: a margem compara o preço de exportação com o valor normal, isto é, o preço do produto no mercado do país exportador.",
+   "f": "GATT 1994, art. VI; Acordo sobre a Implementação do Artigo VI do GATT 1994 (Acordo Antidumping), arts. 2, 3, 9 e 11; Decreto nº 8.058/2013; Acordo sobre Salvaguardas."
+  },
+  {
+   "id": "20261210-015",
+   "m": "adu",
+   "r": "Bagagem: conceito e cota de isenção",
+   "e": "Um viajante residente no Brasil desembarca de voo internacional com roupas de uso pessoal, alguns livros, um aparelho eletrônico novo comprado no exterior e dez unidades idênticas de um mesmo modelo de relógio, também novas. Considerando o tratamento aduaneiro de bagagem, assinale a afirmativa correta.",
+   "a": [
+    "As roupas de uso pessoal entram no cálculo da cota de isenção, juntamente com o aparelho eletrônico.",
+    "A cota de isenção do viajante pode ser somada à de outro integrante do seu grupo familiar para cobrir o valor do aparelho eletrônico.",
+    "Bens em quantidade ou frequência que revelem destinação comercial, como os dez relógios idênticos, não se enquadram no conceito de bagagem e sujeitam-se ao regime comum de importação.",
+    "Todos os bens trazidos pelo viajante, inclusive os dez relógios, devem ser tributados pelo regime de tributação especial, independentemente de sua finalidade.",
+    "Bebidas alcoólicas e fumo podem ser trazidos sem limite de quantidade, desde que o valor total esteja dentro da cota de isenção."
+   ],
+   "c": 2,
+   "x": "Correta a C. O conceito de bagagem abrange apenas os bens destinados ao uso ou consumo do viajante ou a presentes, em quantidade, natureza e variedade que não permitam presumir destinação comercial; dez relógios idênticos indicam finalidade comercial, e esses bens seguem o regime comum de importação, com despacho e tributação normais. A A erra: bens de uso ou consumo pessoal (como roupas) e livros são isentos à parte, sem entrar na cota. A B erra porque a cota de isenção é individual e intransferível. A D erra: o regime de tributação especial é próprio da bagagem que excede a cota, não de bens com destinação comercial. A E erra porque bebidas alcoólicas e fumo têm limites quantitativos próprios, além do limite de valor.",
+   "f": "Decreto nº 6.759/2009 (Regulamento Aduaneiro), disciplina da bagagem (regime de tributação especial e isenções); IN RFB nº 1.059/2010."
+  }
+ ]
+}

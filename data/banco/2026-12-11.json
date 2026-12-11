@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-11",
+ "titulo": "Questões do dia 11/12/2026",
+ "questoes": [
+  {
+   "id": "20261211-001",
+   "m": "port",
+   "r": "Semântica: sentido denotativo e conotativo",
+   "e": "As frases abaixo foram retiradas de um boletim interno de uma unidade aduaneira. Assinale a opção em que a palavra entre aspas foi empregada em sentido conotativo (figurado).",
+   "a": [
+    "O novo sistema de gerenciamento de risco tornou-se a “espinha dorsal” da fiscalização eletrônica.",
+    "O fiscal “pesou” a carga na balança do terminal antes de liberar o caminhão.",
+    "A auditora “arquivou” o processo depois de confirmado o pagamento integral do débito.",
+    "Os servidores “chegaram” ao porto antes do amanhecer para acompanhar a descarga.",
+    "O importador “rompeu” o lacre do contêiner sem autorização da fiscalização."
+   ],
+   "c": 0,
+   "x": "Correta a A. Sentido conotativo é o figurado, em que a palavra se afasta do significado literal por uma relação de semelhança: “espinha dorsal” é, literalmente, a coluna vertebral; na frase, indica a parte central, de sustentação, da fiscalização eletrônica (metáfora). A B é a pegadinha: “pesar” poderia ser figurado em “pesou os prós e os contras”, mas aqui a carga foi efetivamente pesada numa balança — sentido literal. Na C, “arquivar” um processo é o sentido próprio, técnico, de encerrar e guardar os autos. Na D, “chegar” indica deslocamento físico real. Na E, o lacre foi de fato rompido: denotação.",
+   "f": "Semântica: denotação x conotação; metáfora como figura de linguagem baseada em relação de semelhança."
+  },
+  {
+   "id": "20261211-002",
+   "m": "ingl",
+   "r": "Vocabulário: sinônimos em contexto",
+   "e": "Read the text and answer the question.\n\n“Tax administrations in several countries have started to rely on data analytics to detect fraud. Instead of selecting taxpayers for audit at random, they now focus on cases flagged by risk models. Critics, however, warn that poorly designed models may overlook small but persistent schemes, which tend to stay below the thresholds that trigger an alert.”\n\nIn the text, the verb “overlook” is closest in meaning to:",
+   "a": [
+    "supervise.",
+    "examine closely.",
+    "overestimate.",
+    "fail to notice.",
+    "punish severely."
+   ],
+   "c": 3,
+   "x": "Correta a D. “To overlook” significa deixar de perceber, não notar algo. O próprio texto confirma: os esquemas pequenos ficam abaixo dos limites (thresholds) que disparam um alerta, ou seja, passam despercebidos pelo modelo. A A é a armadilha mais comum: “supervise” corresponde a “oversee”, verbo parecido na forma, mas de sentido diferente (supervisionar). A B diz o oposto do sentido pretendido: examinar com atenção seria “scrutinize”. A C (“overestimate”, superestimar) atrai pelo prefixo “over-”, mas não tem relação com a ideia de não perceber. A E não encontra apoio no texto.",
+   "f": "Vocabulário em contexto: overlook (deixar passar, não notar) x oversee (supervisionar); inferência a partir do contexto (“stay below the thresholds”)."
+  },
+  {
+   "id": "20261211-003",
+   "m": "rlm",
+   "r": "Argumentação: validade de argumentos",
+   "e": "Um analista da Receita Federal montou cinco argumentos para um treinamento sobre lógica. Considerando que, em todos eles, o conectivo “ou” é inclusivo, assinale a opção que apresenta um argumento válido.",
+   "a": [
+    "Se o contribuinte omitiu receitas, então foi autuado. O contribuinte foi autuado. Logo, o contribuinte omitiu receitas.",
+    "Se o contribuinte omitiu receitas, então foi autuado. O contribuinte não foi autuado. Logo, o contribuinte não omitiu receitas.",
+    "Se o contribuinte omitiu receitas, então foi autuado. O contribuinte não omitiu receitas. Logo, o contribuinte não foi autuado.",
+    "Todo auditor é servidor público. Ana é servidora pública. Logo, Ana é auditora.",
+    "O contribuinte retificou a declaração ou pagou a multa. O contribuinte retificou a declaração. Logo, o contribuinte não pagou a multa."
+   ],
+   "c": 1,
+   "x": "Correta a B. Um argumento é válido quando é impossível ter premissas verdadeiras e conclusão falsa. A B é o modus tollens: de p → q e ~q, conclui-se ~p (se p fosse verdadeiro, q também seria, contrariando a premissa). A A é a falácia da afirmação do consequente: o contribuinte pode ter sido autuado por outro motivo. A C é a falácia da negação do antecedente: não omitir receitas não impede uma autuação por outra infração. Na D, o conjunto dos auditores está contido no dos servidores, mas Ana pode ser servidora sem ser auditora. Na E, com “ou” inclusivo, as duas coisas podem ter ocorrido; a conclusão só valeria com “ou… ou…” exclusivo.",
+   "f": "Lógica proposicional: modus tollens (p → q, ~q ⊢ ~p); falácias da afirmação do consequente e da negação do antecedente; silogismo categórico; disjunção inclusiva."
+  },
+  {
+   "id": "20261211-004",
+   "m": "const",
+   "r": "Sistema tributário: repartição das receitas (art. 158)",
+   "e": "O Município Alfa pretende ampliar suas receitas próprias e transferidas. Sobre as parcelas do produto da arrecadação de impostos que pertencem aos Municípios, nos termos da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "Pertencem ao Município 25% do produto da arrecadação do IPVA relativo aos veículos automotores licenciados em seu território.",
+    "Pertencem aos Municípios 50% do produto da arrecadação do ICMS, creditados conforme critérios definidos exclusivamente em lei municipal.",
+    "Pertencem ao Município 50% do ITR relativo aos imóveis nele situados, sendo vedado que fique com parcela maior, ainda que assuma a fiscalização e a cobrança do imposto.",
+    "O imposto de renda retido na fonte sobre rendimentos pagos pelo Município a seus servidores pertence à União, que o devolve ao Município por meio do Fundo de Participação dos Municípios.",
+    "Pertence ao Município a totalidade do ITR relativo aos imóveis nele situados, caso opte, na forma da lei, por fiscalizar e cobrar o imposto, desde que isso não implique redução do imposto ou qualquer outra forma de renúncia fiscal."
+   ],
+   "c": 4,
+   "x": "Correta a E. A regra é que pertencem ao Município 50% do ITR dos imóveis nele situados, mas a totalidade lhe cabe se ele optar por fiscalizar e cobrar o imposto, na forma da lei, sem redução do tributo ou renúncia fiscal (art. 158, II, c/c art. 153, § 4º, III). Por isso a C está errada. A A erra o percentual: do IPVA, a parcela municipal é de 50%, não de 25%. A B inverte: do ICMS, pertencem aos Municípios 25%, e os critérios de crédito das parcelas são fixados na Constituição e em lei estadual, não municipal. A D é a pegadinha: o IR retido na fonte sobre rendimentos pagos pelo próprio Município, suas autarquias e fundações pertence diretamente ao Município (art. 158, I), sem passar pelo FPM.",
+   "f": "CF/1988, art. 158, I a IV; art. 153, § 4º, III."
+  },
+  {
+   "id": "20261211-005",
+   "m": "adm",
+   "r": "Princípios: moralidade e nepotismo (SV 13)",
+   "e": "Pedro, servidor efetivo investido no cargo de Superintendente de uma autarquia federal, avalia indicações para cargos em comissão e funções de confiança da entidade. À luz da Súmula Vinculante nº 13 do STF, assinale a opção que indica a nomeação NÃO alcançada pela vedação ao nepotismo nela prevista.",
+   "a": [
+    "Nomeação do sobrinho de Pedro para cargo em comissão de assessor na própria autarquia.",
+    "Designação do cunhado de Pedro para função gratificada na mesma autarquia.",
+    "Nomeação do primo de Pedro para cargo em comissão na autarquia.",
+    "Nomeação do filho de um diretor de outra entidade federal, em troca da nomeação da filha de Pedro naquela entidade, mediante ajuste entre ambos.",
+    "Nomeação da filha de outro servidor da mesma autarquia, ocupante de cargo de chefia, para cargo em comissão de assessoramento."
+   ],
+   "c": 2,
+   "x": "Correta a C. A SV 13 veda a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento. O primo é parente colateral de quarto grau, fora do alcance da súmula. A A está errada: o sobrinho é colateral de terceiro grau. A B também: o cunhado é parente por afinidade de segundo grau, e a súmula alcança funções gratificadas. A D descreve o nepotismo cruzado, expressamente vedado (“ajuste mediante designações recíprocas”). A E é vedada porque o pai ocupa cargo de chefia na mesma pessoa jurídica.",
+   "f": "Súmula Vinculante nº 13 do STF; CF/1988, art. 37, caput (moralidade e impessoalidade)."
+  },
+  {
+   "id": "20261211-006",
+   "m": "eco",
+   "r": "Regime fiscal sustentável (LC 200/2023)",
+   "e": "Uma equipe de técnicos de planejamento discute como o limite das despesas primárias do Poder Executivo federal evolui a cada ano no regime fiscal sustentável instituído pela Lei Complementar nº 200/2023. Assinale a afirmativa correta.",
+   "a": [
+    "O limite cresce, em termos reais, o mesmo percentual da variação real da receita primária, sem piso nem teto.",
+    "O limite é corrigido pela inflação e acrescido de crescimento real fixo de 2,5% ao ano, independentemente do comportamento da receita.",
+    "O crescimento real do limite equivale a 70% da variação real da receita primária, ainda que isso resulte em crescimento superior a 2,5% ao ano.",
+    "O crescimento real do limite equivale a 70% da variação real da receita primária, percentual reduzido para 50% em caso de descumprimento da meta de resultado primário, observados um piso de 0,6% e um teto de 2,5% ao ano.",
+    "O limite é apenas corrigido pela inflação, sem crescimento real, mantendo a lógica de congelamento real das despesas do regime anterior."
+   ],
+   "c": 3,
+   "x": "Correta a D. No regime da LC 200/2023, o limite de despesas é corrigido pela inflação (IPCA) e recebe um crescimento real atrelado à receita: 70% da variação real da receita primária, ou 50% se a meta de resultado primário for descumprida. Esse crescimento real fica, porém, dentro de uma banda: nunca abaixo de 0,6% nem acima de 2,5% ao ano. A A ignora tanto o redutor (70%/50%) quanto a banda. A B transforma o teto de 2,5% em percentual fixo. A C é a pegadinha: esquece o teto, que limita o efeito de anos de receita muito alta. A E descreve o antigo teto de gastos da EC 95/2016, substituído pelo novo regime.",
+   "f": "Lei Complementar nº 200/2023, que institui o regime fiscal sustentável; regra de crescimento real do limite de despesas primárias (70%/50% da receita, banda de 0,6% a 2,5%)."
+  },
+  {
+   "id": "20261211-007",
+   "m": "agp",
+   "r": "Transparência: Lei de Acesso à Informação",
+   "e": "Carlos, jornalista, protocolou em um órgão federal pedido de acesso a dados sobre contratos de manutenção predial. Considerando a Lei nº 12.527/2011 (Lei de Acesso à Informação), assinale a afirmativa correta.",
+   "a": [
+    "O órgão não pode exigir que Carlos informe os motivos determinantes do pedido de acesso a informações de interesse público.",
+    "Não sendo possível o acesso imediato, o órgão tem prazo de 30 dias para responder, prorrogável por mais 15 dias mediante justificativa.",
+    "Caso a informação seja classificada como reservada, o prazo máximo de restrição de acesso será de 15 anos.",
+    "O serviço de busca e fornecimento da informação é gratuito em qualquer hipótese, inclusive quanto ao custo de reprodução de documentos.",
+    "Negado o acesso, Carlos só poderá questionar a decisão no Poder Judiciário, pois a lei não prevê recurso administrativo."
+   ],
+   "c": 0,
+   "x": "Correta a A. A LAI veda quaisquer exigências relativas aos motivos determinantes da solicitação de informações de interesse público: o requerente precisa apenas identificar-se e especificar a informação. A B troca os prazos: não havendo acesso imediato, a resposta deve vir em até 20 dias, prorrogáveis por mais 10, com justificativa expressa. A C confunde graus de sigilo: ultrassecreta tem prazo de 25 anos, secreta de 15 e reservada de 5. A D erra porque a gratuidade comporta exceção: pode ser cobrado o custo dos serviços e materiais de reprodução. A E está errada: a lei prevê recurso administrativo contra a negativa, no prazo de 10 dias.",
+   "f": "Lei nº 12.527/2011, arts. 10, § 3º; 11, §§ 1º e 2º; 12; 15; 24, § 1º."
+  },
+  {
+   "id": "20261211-008",
+   "m": "dados",
+   "r": "Aprendizado de máquina: sobreajuste (overfitting)",
+   "e": "Uma equipe treinou um modelo de classificação para priorizar declarações com maior risco de inconsistência. O modelo alcançou 99% de acurácia nos dados usados no treinamento, mas apenas 62% em um conjunto de teste separado, com declarações que ele nunca havia visto. Sobre esse resultado, assinale a afirmativa correta.",
+   "a": [
+    "Trata-se de subajuste (underfitting): o modelo é simples demais para capturar os padrões dos dados.",
+    "O desempenho que importa é o obtido nos dados de treino, por serem mais numerosos; o conjunto de teste pode ser descartado.",
+    "A solução recomendada é aumentar a complexidade do modelo, acrescentando parâmetros, até que a acurácia de teste se iguale à de treino.",
+    "O quadro é típico de um modelo com alto viés (bias) e baixa variância.",
+    "O quadro indica sobreajuste (overfitting): o modelo memorizou particularidades e ruídos do treino e generaliza mal; validação cruzada, regularização e simplificação do modelo são formas de mitigar o problema."
+   ],
+   "c": 4,
+   "x": "Correta a E. Desempenho excelente no treino e bem pior em dados novos é o sinal clássico de sobreajuste: o modelo “decorou” o conjunto de treinamento, inclusive o ruído, em vez de aprender padrões gerais. Validação cruzada, regularização, simplificação e mais dados ajudam. A A está errada porque o subajuste produz desempenho ruim também no treino. A B inverte a lógica da avaliação: o que interessa é a capacidade de generalizar, medida em dados não vistos. A C agravaria o problema, pois mais complexidade aumenta a tendência de memorizar. A D troca os termos: o sobreajuste está associado a baixo viés e alta variância.",
+   "f": "Aprendizado de máquina: generalização, sobreajuste e subajuste; trade-off viés-variância; separação treino/teste e validação cruzada."
+  },
+  {
+   "id": "20261211-009",
+   "m": "cont",
+   "r": "Imobilizado (CPC 27): mensuração do custo inicial",
+   "e": "A Cia. Delta adquiriu uma máquina para sua linha de produção, com os seguintes dados: preço de compra de R$ 200.000, com ICMS recuperável de R$ 24.000 incluído no preço; frete até a fábrica de R$ 6.000; instalação e montagem de R$ 10.000; treinamento dos operadores de R$ 5.000; despesas administrativas gerais alocadas à aquisição de R$ 3.000; e valor presente da estimativa de custo de desmontagem e remoção da máquina ao fim da vida útil, obrigação assumida na aquisição, de R$ 8.000. Segundo o CPC 27, o custo inicial da máquina é de",
+   "a": [
+    "R$ 192.000.",
+    "R$ 200.000.",
+    "R$ 208.000.",
+    "R$ 224.000.",
+    "R$ 176.000."
+   ],
+   "c": 1,
+   "x": "Correta a B. O custo do imobilizado inclui o preço de compra líquido de tributos recuperáveis, os custos diretamente atribuíveis para colocar o ativo em condição de uso (frete, instalação e montagem) e a estimativa inicial dos custos de desmontagem e remoção. Conta: 200.000 − 24.000 + 6.000 + 10.000 + 8.000 = 200.000. Treinamento de pessoal e despesas administrativas gerais não integram o custo: vão para o resultado. A A (192.000) esquece a desmontagem; a C (208.000) inclui indevidamente treinamento e despesas administrativas; a D (224.000) não exclui o ICMS recuperável; a E (176.000) considera só o preço líquido do imposto.",
+   "f": "CPC 27 (Ativo Imobilizado), itens 16 a 19: elementos do custo e itens que não o integram."
+  },
+  {
+   "id": "20261211-010",
+   "m": "aud",
+   "r": "Principais assuntos de auditoria (NBC TA 701)",
+   "e": "Na auditoria das demonstrações contábeis de uma companhia aberta, a equipe discute a seção de Principais Assuntos de Auditoria (PAA) do relatório do auditor independente. Segundo a NBC TA 701, assinale a afirmativa correta.",
+   "a": [
+    "A seção de PAA só é incluída no relatório quando o auditor emite opinião modificada.",
+    "A comunicação de um assunto como PAA substitui a emissão de opinião com ressalva quando houver distorção relevante não corrigida.",
+    "Os PAA são determinados entre os assuntos comunicados aos responsáveis pela governança, e sua comunicação não representa opinião separada do auditor sobre esses assuntos.",
+    "O assunto que dá origem a uma opinião com ressalva deve ser descrito integralmente na seção de PAA, e não na seção de base para opinião.",
+    "A comunicação de PAA é obrigatória na auditoria de qualquer entidade, inclusive de pequenas empresas sem ações negociadas em bolsa."
+   ],
+   "c": 2,
+   "x": "Correta a C. PAA são os assuntos que, segundo o julgamento profissional do auditor, foram os mais significativos na auditoria do período, escolhidos entre aqueles comunicados aos responsáveis pela governança. São tratados no contexto da auditoria como um todo, sem opinião separada sobre cada assunto. A A está errada: a seção é usada justamente em relatórios com opinião não modificada de entidades listadas. A B contraria a norma: a comunicação de PAA não substitui a opinião modificada. A D também: o assunto que gera ressalva ou opinião adversa é descrito na base para opinião, com apenas uma remissão na seção de PAA. A E erra o alcance: a obrigação recai sobre entidades listadas (ou quando lei ou regulamento exigir, ou o auditor decidir comunicar).",
+   "f": "NBC TA 701 – Comunicação dos Principais Assuntos de Auditoria no Relatório do Auditor Independente; NBC TA 705."
+  },
+  {
+   "id": "20261211-011",
+   "m": "trib",
+   "r": "Fato gerador: momento da ocorrência (arts. 116 a 118)",
+   "e": "Em março, a empresa Gama celebrou contrato de doação de um imóvel a uma fundação, estipulando que a doação somente produzirá efeitos se a fundação obtiver, até agosto, determinada certificação. A certificação foi obtida em agosto. Considerando as disposições do CTN sobre o fato gerador, assinale a afirmativa correta.",
+   "a": [
+    "Tratando-se de situação de fato, o fato gerador considera-se ocorrido desde o momento em que ela esteja definitivamente constituída, nos termos do direito aplicável.",
+    "Se a doação estivesse sujeita a condição resolutória, o fato gerador somente ocorreria com o implemento da condição.",
+    "Por se tratar de negócio jurídico condicional, o fato gerador considera-se ocorrido em março, na data da celebração do contrato.",
+    "A definição legal do fato gerador deve ser interpretada considerando a validade jurídica dos atos praticados, de modo que atos nulos não geram obrigação tributária.",
+    "Por se tratar de condição suspensiva, o fato gerador considera-se ocorrido em agosto, com o implemento da condição."
+   ],
+   "c": 4,
+   "x": "Correta a E. Pelo CTN, nos negócios jurídicos condicionais, se a condição for suspensiva, o ato reputa-se perfeito e acabado desde o momento de seu implemento; se for resolutória, desde o momento da prática do ato. Como a doação só produz efeitos com a certificação, a condição é suspensiva e o fato gerador ocorre em agosto — o que torna a C errada. A B inverte a regra da condição resolutória. A A troca os conceitos: a situação de fato ocorre quando se verificam as circunstâncias materiais necessárias; a “definitivamente constituída” refere-se à situação jurídica. A D contraria o CTN, que manda interpretar o fato gerador abstraindo-se da validade jurídica dos atos.",
+   "f": "CTN, arts. 116, I e II; 117, I e II; 118, I."
+  },
+  {
+   "id": "20261211-012",
+   "m": "prev",
+   "r": "Benefícios: auxílio por incapacidade temporária",
+   "e": "Marta, segurada empregada com 20 contribuições mensais sem perda da qualidade de segurada, afastou-se do trabalho por doença comum, que não consta de lista de dispensa de carência, e requereu o benefício dentro de 30 dias do afastamento. Considerando a Lei nº 8.213/1991, assinale a afirmativa correta.",
+   "a": [
+    "Durante os primeiros 15 dias consecutivos de afastamento, cabe à empresa pagar a Marta o salário integral, e o benefício é devido pela Previdência a partir do 16º dia.",
+    "A carência exigida para o benefício é de 10 contribuições mensais, razão pela qual Marta a cumpriu com folga.",
+    "Se Marta fosse contribuinte individual, o benefício também só seria devido a partir do 16º dia de afastamento.",
+    "Se a incapacidade decorresse de acidente de qualquer natureza, Marta precisaria, ainda assim, de 12 contribuições mensais de carência.",
+    "O benefício é devido pela Previdência desde o primeiro dia de afastamento, cabendo à empresa apenas complementar a diferença em relação ao salário."
+   ],
+   "c": 0,
+   "x": "Correta a A. Para o segurado empregado, os primeiros 15 dias consecutivos de afastamento por doença são pagos pela empresa (salário integral), e o auxílio por incapacidade temporária é devido a partir do 16º dia; como Marta requereu em até 30 dias, recebe desde então. A E contraria essa divisão. A B erra a carência: são 12 contribuições mensais (Marta, com 20, a cumpre). A C é a pegadinha: para os demais segurados, como o contribuinte individual, que não têm empregador para cobrir os primeiros dias, o benefício é devido desde o início da incapacidade. A D está errada porque o acidente de qualquer natureza dispensa carência.",
+   "f": "Lei nº 8.213/1991, arts. 25, I; 26, II; 59 e 60, caput e § 3º."
+  },
+  {
+   "id": "20261211-013",
+   "m": "legt",
+   "r": "Processo administrativo fiscal: recursos voluntário e de ofício",
+   "e": "A empresa Ômega impugnou um auto de infração e obteve decisão de primeira instância parcialmente favorável. Considerando o Decreto nº 70.235/1972 e a jurisprudência do STF, assinale a afirmativa correta.",
+   "a": [
+    "Ômega poderá interpor recurso voluntário contra a parte desfavorável no prazo de 15 dias contados da ciência da decisão.",
+    "A admissibilidade do recurso voluntário depende de arrolamento de bens equivalentes a 30% da exigência fiscal mantida.",
+    "O recurso voluntário não tem efeito suspensivo, de modo que a parte mantida do crédito pode ser imediatamente inscrita em dívida ativa.",
+    "Se a parte exonerada superar o valor fixado em ato do Ministro da Fazenda, a própria autoridade julgadora de primeira instância deverá recorrer de ofício.",
+    "O julgamento em primeira instância cabe ao Conselho Administrativo de Recursos Fiscais, e o recurso é julgado pelas Delegacias de Julgamento."
+   ],
+   "c": 3,
+   "x": "Correta a D. A autoridade de primeira instância recorre de ofício sempre que a decisão exonerar o sujeito passivo do pagamento de tributo e multa em valor total superior ao fixado em ato do Ministro da Fazenda; abaixo desse valor, a exoneração se torna definitiva. A A erra o prazo: o recurso voluntário é interposto em 30 dias. A B é a pegadinha: o STF declarou inconstitucional exigir depósito ou arrolamento prévio de bens para admitir recurso administrativo (Súmula Vinculante 21). A C está errada porque o recurso tem efeito suspensivo e, como recurso administrativo, suspende a exigibilidade do crédito. A E inverte as instâncias: DRJ julga em primeira instância e o CARF em segunda.",
+   "f": "Decreto nº 70.235/1972, arts. 25, 33 e 34; Súmula Vinculante nº 21 do STF; CTN, art. 151, III."
+  },
+  {
+   "id": "20261211-014",
+   "m": "ci",
+   "r": "Defesa comercial: subsídios e medidas compensatórias",
+   "e": "Produtores nacionais de um insumo industrial alegam que o governo de um país exportador concede benefícios a seus fabricantes, prejudicando a indústria doméstica brasileira. Considerando o Acordo sobre Subsídios e Medidas Compensatórias (SCM) da OMC, assinale a afirmativa correta.",
+   "a": [
+    "Medidas compensatórias podem ser aplicadas contra qualquer subsídio, independentemente de sua especificidade e da existência de dano à indústria doméstica.",
+    "Subsídios vinculados ao desempenho exportador ou ao uso de produtos nacionais em detrimento de importados são proibidos, e a aplicação de direito compensatório exige subsídio específico, dano ou ameaça de dano à indústria doméstica e nexo causal.",
+    "Direitos compensatórios destinam-se a neutralizar a exportação a preço inferior ao valor normal praticado por empresa privada sem qualquer participação governamental.",
+    "O direito compensatório definitivo pode superar o montante do subsídio apurado, de modo a ter efeito punitivo sobre o país exportador.",
+    "As medidas compensatórias são aplicadas diretamente pela OMC, dispensada investigação pela autoridade do país importador."
+   ],
+   "c": 1,
+   "x": "Correta a B. O Acordo SCM classifica como proibidos os subsídios condicionados ao desempenho exportador e ao uso preferencial de produtos nacionais em vez de importados. Para aplicar direito compensatório, o país importador deve demonstrar, em investigação, subsídio específico, dano (ou ameaça) à indústria doméstica e nexo causal — por isso a A está errada. A C é a pegadinha: preço de exportação inferior ao valor normal, praticado pela própria empresa, é dumping, combatido por direito antidumping, não compensatório. A D contraria o acordo: o direito não pode exceder o montante do subsídio, pois tem caráter corretivo, não punitivo. A E erra porque quem investiga e aplica a medida é a autoridade nacional, não a OMC.",
+   "f": "Acordo sobre Subsídios e Medidas Compensatórias (SCM) da OMC; GATT 1994, art. VI."
+  },
+  {
+   "id": "20261211-015",
+   "m": "adu",
+   "r": "Regimes aduaneiros especiais: drawback",
+   "e": "Uma indústria exportadora de calçados estuda as modalidades do regime aduaneiro especial de drawback para reduzir o custo tributário dos insumos importados. Assinale a afirmativa correta.",
+   "a": [
+    "Na modalidade isenção, ficam suspensos os tributos incidentes na importação de insumos que serão empregados na industrialização de produto a ser exportado futuramente.",
+    "A modalidade restituição é a mais utilizada na prática e é concedida exclusivamente pela Secretaria de Comércio Exterior.",
+    "Na modalidade isenção, é concedida isenção dos tributos na importação de mercadoria, em quantidade e qualidade equivalentes, destinada à reposição de outra importada anteriormente, com pagamento de tributos, e utilizada em produto já exportado.",
+    "O drawback alcança apenas o Imposto de Importação; o IPI e as contribuições incidentes na importação são devidos normalmente.",
+    "O drawback suspensão é vedado para insumos adquiridos no mercado interno, alcançando somente mercadorias importadas."
+   ],
+   "c": 2,
+   "x": "Correta a C. O drawback isenção funciona como reposição de estoque: a empresa já importou com pagamento de tributos, usou o insumo em produto exportado e, depois, importa insumo equivalente com isenção. A A descreve, na verdade, a modalidade suspensão, em que os tributos ficam suspensos até a comprovação da exportação futura — confundir as duas é a pegadinha clássica. A B está errada: a restituição é modalidade de pouco uso e cabe à Receita Federal. A D erra o alcance: o regime abrange, além do II, o IPI, o PIS/Pasep-Importação, a Cofins-Importação e o AFRMM. A E também: a legislação admite o drawback integrado, que suspende tributos também sobre aquisições no mercado interno.",
+   "f": "Regulamento Aduaneiro (Decreto nº 6.759/2009), art. 383 e seguintes; Lei nº 11.945/2009, art. 12."
+  }
+ ]
+}

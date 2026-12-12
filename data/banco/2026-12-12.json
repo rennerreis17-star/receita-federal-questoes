@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-12",
+ "titulo": "Questões do dia 12/12/2026",
+ "questoes": [
+  {
+   "id": "20261212-001",
+   "m": "port",
+   "r": "Sintaxe: orações subordinadas adverbiais",
+   "e": "Em um manual interno de atendimento ao contribuinte, foram redigidas as frases abaixo. Assinale a opção em que a oração entre aspas foi corretamente classificada.",
+   "a": [
+    "“Como o prazo terminou ontem”, a declaração será entregue com multa. (oração subordinada adverbial comparativa)",
+    "“Caso a impugnação seja apresentada no prazo”, a exigência fica suspensa. (oração subordinada adverbial condicional)",
+    "O auditor revisou o processo “conforme o manual determinava”. (oração subordinada adverbial consecutiva)",
+    "“Ainda que o sistema estivesse instável”, a equipe concluiu a análise. (oração subordinada adverbial causal)",
+    "A fiscalização foi tão minuciosa “que nenhuma omissão escapou”. (oração subordinada adverbial final)"
+   ],
+   "c": 1,
+   "x": "Correta a B. “Caso” introduz hipótese, condição para que o fato da oração principal ocorra (equivale a “se a impugnação for apresentada”): oração condicional. A A está errada porque “como”, anteposto à principal e com sentido de “já que”, é causal; seria comparativo em frases como “trabalha como um relógio”. A C erra: “conforme” indica conformidade (= “de acordo com o que o manual determinava”), logo a oração é conformativa. A D erra: “ainda que” expressa concessão, um obstáculo que não impede o fato principal; é concessiva, não causal. A E erra: a correlação “tão... que” expressa consequência; é consecutiva. Seria final com “para que” ou “a fim de que”.",
+   "f": "Gramática normativa: classificação das orações subordinadas adverbiais (causais, condicionais, conformativas, concessivas, consecutivas, finais) segundo a conjunção e o sentido."
+  },
+  {
+   "id": "20261212-002",
+   "m": "ingl",
+   "r": "Gramática: orações condicionais (if clauses) e unless",
+   "e": "Read the text: “Last year, Paul's small company missed the filing deadline. If it had filed the return on time, it would not have paid a late fee. This year, the accountant has warned: unless all invoices are sent by Friday, the return will be late again.” According to the text, it is correct to state that",
+   "a": [
+    "Paul's company paid no late fee last year because the return was filed on time.",
+    "according to the accountant, the return will be late even if the invoices arrive by Friday.",
+    "the second sentence describes a likely situation in the future.",
+    "the return will be late this year if the invoices are not sent by Friday.",
+    "“unless” could be replaced by “provided that” with no change in meaning."
+   ],
+   "c": 3,
+   "x": "Correta a D. “Unless” equivale a “if... not”: “unless all invoices are sent by Friday” = “if all invoices are not sent by Friday”, então o atraso ocorrerá se as notas não forem enviadas até sexta. A A erra porque a segunda frase é um third conditional (if + past perfect, would have + particípio), que trata de algo hipotético e contrário ao que aconteceu no passado: a empresa NÃO entregou no prazo e PAGOU a multa. A C erra pelo mesmo motivo: o third conditional se refere ao passado, não a uma situação futura provável (isso seria o first conditional). A B contraria o aviso, que condiciona o atraso à falta das notas. A E inverte o sentido: “provided that” significa “desde que”, condição afirmativa, oposta a “unless”.",
+   "f": "Gramática inglesa: first conditional (if + present, will) e third conditional (if + past perfect, would have + past participle); conjunção “unless” = “if not”; “provided that” = “desde que”."
+  },
+  {
+   "id": "20261212-003",
+   "m": "rlm",
+   "r": "Combinatória: permutação com repetição (anagramas)",
+   "e": "Para criar códigos de treinamento, um analista decidiu usar anagramas da palavra RECEITA, considerando como anagrama qualquer sequência formada por todas as letras da palavra, com ou sem significado. O número de anagramas da palavra RECEITA que começam por consoante é igual a",
+   "a": [
+    "1.080.",
+    "2.160.",
+    "2.520.",
+    "720.",
+    "1.440."
+   ],
+   "c": 0,
+   "x": "Correta a A. RECEITA tem 7 letras, com a letra E repetida duas vezes (R, E, C, E, I, T, A). As consoantes são R, C e T. Fixa-se a primeira letra: 3 escolhas. As 6 letras restantes ainda contêm os dois E, então são permutadas com repetição: 6!/2! = 720/2 = 360. Total: 3 × 360 = 1.080. Conferência: o total de anagramas é 7!/2! = 5.040/2 = 2.520 (opção C, que ignora a restrição); como 3 das 7 letras são consoantes, 3/7 × 2.520 = 1.080. A B (2.160 = 3 × 6!) esquece de dividir pela repetição do E. A D (720) é apenas 6!, sem considerar as 3 escolhas da primeira posição.",
+   "f": "Análise combinatória: permutação com repetição, P = n!/(n1! · n2! ...); princípio fundamental da contagem."
+  },
+  {
+   "id": "20261212-004",
+   "m": "const",
+   "r": "Orçamento: leis orçamentárias (art. 165)",
+   "e": "Durante a elaboração do projeto de lei orçamentária anual da União, um grupo de servidores discutiu as regras constitucionais sobre os instrumentos de planejamento e orçamento. Assinale a afirmativa correta, de acordo com a Constituição Federal.",
+   "a": [
+    "A lei de diretrizes orçamentárias estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.",
+    "A lei orçamentária anual compreende apenas o orçamento fiscal da União, sendo o orçamento da seguridade social aprovado em lei própria.",
+    "A lei orçamentária anual pode conter dispositivos sobre qualquer matéria de natureza financeira, desde que aprovada por maioria absoluta.",
+    "A iniciativa das leis do plano plurianual, de diretrizes orçamentárias e do orçamento anual é concorrente entre o Presidente da República e os membros do Congresso Nacional.",
+    "A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita."
+   ],
+   "c": 4,
+   "x": "Correta a E: é o princípio da exclusividade, previsto no art. 165, § 8º, com suas duas ressalvas (créditos suplementares e operações de crédito, inclusive por antecipação de receita). A A é a pegadinha clássica: a definição regionalizada de diretrizes, objetivos e metas para despesas de capital e programas de duração continuada é do plano plurianual (art. 165, § 1º), não da LDO. A B erra porque a LOA compreende três orçamentos: o fiscal, o de investimento das empresas estatais e o da seguridade social (art. 165, § 5º). A C viola justamente a exclusividade. A D erra porque as três leis são de iniciativa do Poder Executivo (art. 165, caput, e art. 84, XXIII).",
+   "f": "CF/1988, art. 165, caput, §§ 1º, 5º e 8º; art. 84, XXIII."
+  },
+  {
+   "id": "20261212-005",
+   "m": "adm",
+   "r": "Lei 9.784/1999: recurso administrativo",
+   "e": "Carla, servidora federal, teve indeferido, em processo administrativo regido pela Lei nº 9.784/1999, seu pedido de concessão de licença. Não havendo lei específica sobre o tema, assinale a afirmativa correta quanto ao recurso que ela pretende interpor.",
+   "a": [
+    "O recurso deve ser dirigido diretamente à autoridade hierarquicamente superior, que terá cinco dias para decidir.",
+    "O recurso tem, em regra, efeito suspensivo automático, de modo que a decisão recorrida não produz efeitos até o julgamento.",
+    "O prazo para interposição é de dez dias, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
+    "O recurso tramitará por, no máximo, duas instâncias administrativas.",
+    "A interposição do recurso depende de caução, como garantia de seriedade do pedido."
+   ],
+   "c": 2,
+   "x": "Correta a C, conforme o art. 59 da Lei 9.784/1999: salvo disposição legal específica, o prazo é de dez dias, contado da ciência ou divulgação oficial da decisão. A A erra porque o recurso é dirigido à autoridade que proferiu a decisão; se ela não reconsiderar em cinco dias, encaminha à autoridade superior (art. 56, § 1º). Os cinco dias são para reconsiderar, não para a superior decidir. A B erra: salvo disposição legal em contrário, o recurso não tem efeito suspensivo, que pode ser dado pela autoridade se houver justo receio de prejuízo de difícil ou incerta reparação (art. 61). A D erra: o limite é de três instâncias (art. 57). A E erra: o recurso independe de caução, salvo exigência legal (art. 56, § 2º).",
+   "f": "Lei 9.784/1999, arts. 56, §§ 1º e 2º, 57, 59 e 61."
+  },
+  {
+   "id": "20261212-006",
+   "m": "eco",
+   "r": "Teoria da tributação: incidência econômica e elasticidades",
+   "e": "O governo instituiu um tributo específico, de valor fixo por unidade, a ser recolhido pelos vendedores de um medicamento de uso contínuo. Nesse mercado, a demanda é bastante inelástica ao preço, enquanto a oferta é relativamente elástica. Considerando o modelo de equilíbrio parcial em concorrência perfeita, assinale a afirmativa correta.",
+   "a": [
+    "A maior parte do ônus econômico do tributo recairá sobre os consumidores, pois a demanda é relativamente mais inelástica que a oferta.",
+    "Como o tributo é recolhido pelos vendedores, todo o ônus econômico recairá sobre eles.",
+    "O ônus será dividido igualmente entre consumidores e vendedores, independentemente das elasticidades.",
+    "Se a lei determinasse que o tributo fosse recolhido pelos consumidores, a maior parte do ônus passaria a recair sobre os vendedores.",
+    "Quanto mais inelástica for a demanda, maior será o peso morto gerado pelo tributo."
+   ],
+   "c": 0,
+   "x": "Correta a A. A incidência econômica depende das elasticidades, não de quem recolhe o tributo: arca com a maior parte do ônus o lado do mercado menos sensível ao preço. Pela fórmula aproximada, a parcela dos consumidores é Eo/(Eo + |Ed|); com demanda muito inelástica (|Ed| pequeno), essa fração se aproxima de 1. A B confunde incidência legal (quem recolhe) com incidência econômica (quem suporta). A D erra pelo mesmo motivo: mudar o responsável pelo recolhimento não altera a divisão final do ônus, apenas desloca outra curva. A C só valeria se as elasticidades fossem iguais. A E inverte a relação: quanto mais inelástica a demanda, menor a redução da quantidade e, portanto, menor o peso morto.",
+   "f": "Teoria da tributação (equilíbrio parcial): incidência econômica × incidência legal; parcela do consumidor ≈ Eo/(Eo + |Ed|); peso morto cresce com as elasticidades."
+  },
+  {
+   "id": "20261212-007",
+   "m": "agp",
+   "r": "Planejamento estratégico: análise SWOT",
+   "e": "No planejamento estratégico de uma unidade da Receita Federal, a equipe levantou os seguintes fatores: (1) equipe técnica altamente qualificada em análise de dados; (2) sistemas internos antigos e sem integração entre si; (3) aprovação de nova lei que amplia o compartilhamento de dados entre órgãos públicos; (4) contingenciamento orçamentário anunciado pelo governo federal para o próximo ano. Na matriz SWOT da unidade, os fatores 1, 2, 3 e 4 são classificados, respectivamente, como",
+   "a": [
+    "força, fraqueza, ameaça e oportunidade.",
+    "força, ameaça, oportunidade e fraqueza.",
+    "oportunidade, fraqueza, força e ameaça.",
+    "força, fraqueza, oportunidade e ameaça.",
+    "força, oportunidade, fraqueza e ameaça."
+   ],
+   "c": 3,
+   "x": "Correta a D. A SWOT separa o ambiente interno (forças e fraquezas, que a organização controla) do externo (oportunidades e ameaças, que ela não controla). A equipe qualificada (1) é um recurso interno favorável: força. Os sistemas sem integração (2) são limitação interna: fraqueza. A nova lei (3) vem de fora e favorece a unidade: oportunidade. O contingenciamento decidido pelo governo (4) é externo e desfavorável: ameaça. A A inverte oportunidade e ameaça. A C trata a equipe como oportunidade, erro comum: competência própria é fator interno. A B e a E confundem fatores internos com externos.",
+   "f": "Administração estratégica: matriz SWOT (Strengths, Weaknesses, Opportunities, Threats); ambiente interno × ambiente externo."
+  },
+  {
+   "id": "20261212-008",
+   "m": "dados",
+   "r": "IA generativa: geração aumentada por recuperação (RAG)",
+   "e": "Um órgão público pretende usar um modelo de linguagem para responder dúvidas de servidores sobre normas internas, adotando a técnica de geração aumentada por recuperação (RAG, retrieval-augmented generation). Assinale a afirmativa que descreve corretamente essa técnica.",
+   "a": [
+    "O modelo é retreinado com os documentos do órgão a cada consulta, o que altera seus parâmetros e garante que ele memorize as normas.",
+    "O sistema busca trechos relevantes em uma base de documentos externa ao modelo e os insere no contexto do prompt, o que permite respostas fundamentadas e com indicação das fontes, reduzindo, sem eliminar, o risco de alucinação.",
+    "A técnica elimina completamente as alucinações, pois o modelo passa a responder apenas com base em documentos oficiais.",
+    "A técnica dispensa cuidados com a qualidade e a atualização da base documental, pois o modelo identifica e corrige normas revogadas por conta própria.",
+    "Trata-se de uma técnica de compressão do modelo, que reduz seu tamanho para que possa ser executado em computadores de baixa capacidade."
+   ],
+   "c": 1,
+   "x": "Correta a B. No RAG, uma etapa de busca (muitas vezes semântica, com embeddings) recupera trechos pertinentes de uma base de conhecimento, e esses trechos são acrescentados ao prompt; o modelo gera a resposta apoiado neles, o que facilita citar a fonte e atualizar o conhecimento sem retreinar. A A descreve retreinamento (ajuste fino), que altera pesos; o RAG não muda os parâmetros do modelo. A C exagera: o modelo ainda pode interpretar mal o trecho ou recuperar o documento errado, por isso a revisão humana continua necessária. A D erra porque a qualidade da resposta depende da base: documento desatualizado gera resposta desatualizada. A E descreve técnicas como quantização ou destilação.",
+   "f": "IA generativa: arquitetura RAG (recuperação + geração); limites dos LLMs (alucinação); qualidade e governança da base de conhecimento."
+  },
+  {
+   "id": "20261212-009",
+   "m": "cont",
+   "r": "Consolidação: lucros não realizados em estoques",
+   "e": "A Cia. Alfa detém 80% do capital votante da Cia. Beta, que controla. Em 20X1, Alfa vendeu mercadorias a Beta por R$ 500.000; o custo dessas mercadorias para Alfa era de R$ 300.000. Até 31/12/20X1, Beta revendeu a terceiros 60% dessas mercadorias, mantendo o restante em estoque. Nas demonstrações consolidadas de 20X1, o lucro não realizado a ser eliminado do estoque é de",
+   "a": [
+    "R$ 200.000.",
+    "R$ 64.000.",
+    "R$ 120.000.",
+    "R$ 16.000.",
+    "R$ 80.000."
+   ],
+   "c": 4,
+   "x": "Correta a E. O lucro da venda intragrupo foi 500.000 − 300.000 = 200.000. Só é realizado, para o grupo, quando a mercadoria sai para terceiros. Como 40% permanecem no estoque de Beta, o lucro ainda não realizado é 40% × 200.000 = 80.000, eliminado integralmente na consolidação, de modo que o estoque consolidado volte ao custo original do grupo (40% × 300.000 = 120.000). A B (64.000) aplica o percentual de participação de 80%: errado, pois na consolidação as transações intragrupo são eliminadas por inteiro, independentemente da participação. A A eliminaria também o lucro já realizado com terceiros. A C corresponde ao lucro realizado (60% × 200.000), não ao não realizado.",
+   "f": "CPC 36 (R3) – Demonstrações Consolidadas: eliminação integral de saldos, transações e lucros não realizados intragrupo reconhecidos em ativos como estoques."
+  },
+  {
+   "id": "20261212-010",
+   "m": "aud",
+   "r": "Fraude em auditoria (NBC TA 240)",
+   "e": "Ao planejar a auditoria das demonstrações contábeis de uma empresa, a equipe discutiu as responsabilidades do auditor em relação a fraude. De acordo com a NBC TA 240, assinale a afirmativa correta.",
+   "a": [
+    "O auditor independente é o principal responsável pela prevenção e detecção de fraudes na entidade auditada.",
+    "O risco de não detectar uma distorção relevante decorrente de fraude é menor que o de não detectar uma decorrente de erro, porque fraudes costumam deixar mais registros.",
+    "Ao identificar e avaliar os riscos de distorção relevante decorrentes de fraude, o auditor deve, com base na presunção de que há riscos de fraude no reconhecimento de receitas, avaliar quais tipos de receita dão origem a tais riscos.",
+    "O risco de a administração burlar os controles pode ser desconsiderado quando os controles internos da entidade tiverem sido avaliados como efetivos.",
+    "O fator que distingue fraude de erro é o valor da distorção: acima da materialidade, presume-se fraude."
+   ],
+   "c": 2,
+   "x": "Correta a C: a norma estabelece a presunção (refutável, com documentação das razões) de risco de fraude no reconhecimento de receitas. A A erra: a responsabilidade principal pela prevenção e detecção de fraude é dos responsáveis pela governança e da administração; o auditor busca segurança razoável de que as demonstrações não contêm distorção relevante. A B inverte a regra: o risco de não detectar fraude é maior, porque ela envolve esquemas para ocultá-la, como falsificação e conluio. A D erra: o risco de burla dos controles pela administração existe em todas as entidades e é tratado como risco significativo, exigindo procedimentos específicos. A E erra: o que distingue fraude de erro é a intenção, não o valor.",
+   "f": "NBC TA 240 – Responsabilidade do Auditor em Relação a Fraude, no Contexto da Auditoria de Demonstrações Contábeis (presunção de risco no reconhecimento de receita; burla de controles pela administração)."
+  },
+  {
+   "id": "20261212-011",
+   "m": "trib",
+   "r": "Domicílio tributário (art. 127 do CTN)",
+   "e": "Uma empresa com estabelecimentos em vários estados elegeu como domicílio tributário um endereço em localidade de difícil acesso, onde não exerce atividades e não mantém documentos, o que tem dificultado os procedimentos de fiscalização. Considerando o Código Tributário Nacional, assinale a afirmativa correta.",
+   "a": [
+    "A autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo, considerando-se então como domicílio o lugar da situação dos bens ou da ocorrência dos atos ou fatos que deram origem à obrigação.",
+    "O domicílio eleito pelo contribuinte é insuscetível de recusa pela autoridade, em respeito à autonomia da vontade.",
+    "Na falta de eleição, o domicílio tributário das pessoas jurídicas de direito privado é sempre o lugar da sede, vedada a consideração de cada estabelecimento.",
+    "Na falta de eleição, o domicílio tributário da pessoa natural é, obrigatoriamente, o local onde exerce sua atividade profissional.",
+    "Na falta de eleição, o domicílio tributário das pessoas jurídicas de direito público é exclusivamente a capital da entidade tributante."
+   ],
+   "c": 0,
+   "x": "Correta a A, que reproduz o art. 127, § 2º, combinado com o § 1º do CTN: a eleição de domicílio é a regra, mas a autoridade pode recusá-la quando prejudicar a arrecadação ou a fiscalização. Por isso a B está errada. A C erra: para a pessoa jurídica de direito privado vale o lugar da sede ou, em relação aos atos ou fatos que derem origem à obrigação, o de cada estabelecimento (art. 127, II). A D erra: para a pessoa natural vale a residência habitual; o centro habitual de atividade só é usado se a residência for incerta ou desconhecida (art. 127, I). A E erra: para as pessoas jurídicas de direito público, vale qualquer de suas repartições no território da entidade tributante (art. 127, III).",
+   "f": "CTN, art. 127, I a III, §§ 1º e 2º."
+  },
+  {
+   "id": "20261212-012",
+   "m": "prev",
+   "r": "Benefícios: salário-maternidade (responsável pelo pagamento)",
+   "e": "Em um treinamento sobre o pagamento do salário-maternidade, foram apresentadas as afirmativas abaixo. Assinale a correta, de acordo com a Lei nº 8.213/1991.",
+   "a": [
+    "O salário-maternidade da segurada empregada doméstica é pago pelo empregador doméstico, que o compensa depois com as contribuições devidas.",
+    "O salário-maternidade da trabalhadora avulsa é pago pelo órgão gestor de mão de obra, mediante compensação.",
+    "O salário-maternidade devido à segurada empregada que adota uma criança é pago pela empresa empregadora, com posterior compensação.",
+    "O salário-maternidade da segurada empregada gestante é pago diretamente pela Previdência Social, sem nenhuma participação da empresa.",
+    "Cabe à empresa pagar o salário-maternidade devido à respectiva empregada gestante, efetivando-se a compensação quando do recolhimento das contribuições incidentes sobre a folha de salários."
+   ],
+   "c": 4,
+   "x": "Correta a E, conforme o art. 72, § 1º, da Lei 8.213/1991: no caso da empregada gestante, a empresa paga o benefício e o compensa no recolhimento das contribuições sobre a folha. Por isso a D está errada. As demais trazem casos em que o pagamento é feito diretamente pela Previdência Social: a empregada doméstica (art. 73), a trabalhadora avulsa (art. 72, § 3º) e a segurada que adota ou obtém guarda judicial para fins de adoção (art. 71-A, § 1º), ainda que seja empregada. A pegadinha da C está em estender à adoção a regra da gestante: na adoção, o pagamento é sempre direto pelo INSS.",
+   "f": "Lei 8.213/1991, arts. 71-A, § 1º, 72, §§ 1º e 3º, e 73."
+  },
+  {
+   "id": "20261212-013",
+   "m": "legt",
+   "r": "Processo administrativo fiscal: intimação",
+   "e": "Um auto de infração foi lavrado contra uma empresa, que precisa ser intimada para pagar ou impugnar a exigência. Considerando as regras de intimação do Decreto nº 70.235/1972, assinale a afirmativa correta.",
+   "a": [
+    "A intimação pessoal, a postal e a eletrônica devem ser tentadas obrigatoriamente nessa ordem, sob pena de nulidade.",
+    "Feita por via postal, a intimação considera-se realizada na data do recebimento ou, se esta for omitida, quinze dias após a data da expedição da intimação.",
+    "A intimação por edital pode ser usada como primeira opção, a critério da autoridade, mesmo que o domicílio do sujeito passivo seja conhecido.",
+    "Feita por meio eletrônico, a intimação considera-se realizada no primeiro dia útil seguinte ao envio, independentemente de consulta.",
+    "Feita por edital, a intimação considera-se realizada trinta dias após a sua publicação."
+   ],
+   "c": 1,
+   "x": "Correta a B, nos termos do art. 23, § 2º, II, do Decreto 70.235/1972. A A erra: os meios pessoal, postal e eletrônico não estão sujeitos a ordem de preferência (art. 23, § 3º). A C erra: o edital é subsidiário, usado quando resultar improfícuo um dos outros meios ou quando o sujeito passivo tiver sua inscrição declarada inapta (art. 23, § 1º). A D erra: na via eletrônica, a intimação se considera feita quinze dias após a data registrada no comprovante de entrega no domicílio tributário eletrônico, ou na data em que o sujeito passivo consultar a mensagem, se antes disso. A E erra no prazo: no edital, são quinze dias após a publicação, e não trinta.",
+   "f": "Decreto 70.235/1972, art. 23, §§ 1º a 3º."
+  },
+  {
+   "id": "20261212-014",
+   "m": "ci",
+   "r": "OMC: sistema de solução de controvérsias",
+   "e": "Um país-membro da OMC entende que medidas adotadas por outro membro violam acordos da organização e pretende acionar o sistema de solução de controvérsias. Sobre esse sistema, assinale a afirmativa correta.",
+   "a": [
+    "A adoção dos relatórios dos painéis exige consenso positivo, de modo que basta a oposição do membro vencido para impedi-la.",
+    "O Órgão de Solução de Controvérsias é composto por sete membros eleitos, que julgam pessoalmente as disputas.",
+    "O membro reclamante pode pedir a instalação imediata de um painel, sem necessidade de consultas prévias com o outro membro.",
+    "Os relatórios dos painéis e do Órgão de Apelação são adotados por consenso negativo, ou seja, só deixam de ser adotados se todos os membros decidirem, por consenso, rejeitá-los.",
+    "Se o membro vencido não cumprir as recomendações, o vencedor pode retaliar imediatamente, sem necessidade de autorização do Órgão de Solução de Controvérsias."
+   ],
+   "c": 3,
+   "x": "Correta a D. O consenso negativo (ou reverso) é a grande inovação do sistema da OMC em relação ao antigo GATT: o relatório é adotado automaticamente, salvo se houver consenso para rejeitá-lo, o que torna o sistema quase automático. A A descreve a lógica do GATT de 1947, em que a parte vencida podia bloquear a adoção. A B confunde órgãos: o Órgão de Solução de Controvérsias reúne todos os membros; o colegiado de sete pessoas é o Órgão de Apelação. A C erra porque as consultas são etapa obrigatória; o painel só pode ser pedido se elas não resolverem a disputa em 60 dias. A E erra: a suspensão de concessões exige autorização do Órgão de Solução de Controvérsias.",
+   "f": "Entendimento sobre Solução de Controvérsias da OMC (ESC/DSU), arts. 2º, 4º, 16, 17 e 22."
+  },
+  {
+   "id": "20261212-015",
+   "m": "adu",
+   "r": "Imposto de Importação: momento da ocorrência do fato gerador",
+   "e": "O fato gerador do Imposto de Importação é a entrada de mercadoria estrangeira no território aduaneiro. Para efeito de cálculo do imposto, o Regulamento Aduaneiro fixa o momento em que esse fato gerador se considera ocorrido. Assinale a afirmativa correta.",
+   "a": [
+    "Para a mercadoria submetida a despacho para consumo, considera-se ocorrido o fato gerador na data da chegada do veículo transportador ao porto.",
+    "Para os bens compreendidos no conceito de bagagem, considera-se ocorrido o fato gerador na data do embarque do viajante no exterior.",
+    "Para a mercadoria constante de manifesto cujo extravio tenha sido verificado pela autoridade aduaneira, considera-se ocorrido o fato gerador no dia do lançamento do correspondente crédito tributário.",
+    "Para a mercadoria admitida temporariamente para utilização econômica, considera-se ocorrido o fato gerador na data da extinção do regime.",
+    "Para a mercadoria em recinto alfandegado cujo despacho tenha sido iniciado antes da aplicação da pena de perdimento, considera-se ocorrido o fato gerador na data da aplicação dessa pena."
+   ],
+   "c": 2,
+   "x": "Correta a C. O art. 73 do Regulamento Aduaneiro manda considerar o fato gerador ocorrido no dia do lançamento do crédito tributário em casos sem declaração de importação regular: remessa postal fora do regime comum, bagagem, mercadoria extraviada e mercadoria não declarada que foi consumida, revendida ou não localizada. Por isso a B erra: para a bagagem, vale também o dia do lançamento. A A erra: no despacho para consumo, a data é a do registro da declaração de importação, não a da chegada do veículo. A D erra: na admissão temporária para utilização econômica, é a data do registro da declaração de admissão. A E erra: nesse caso, a data é a do vencimento do prazo de permanência em recinto alfandegado.",
+   "f": "Regulamento Aduaneiro (Decreto 6.759/2009), arts. 72 e 73; Decreto-Lei 37/1966, art. 23."
+  }
+ ]
+}

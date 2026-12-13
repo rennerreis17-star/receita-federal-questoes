@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-13",
+ "titulo": "Questões do dia 13/12/2026",
+ "questoes": [
+  {
+   "id": "20261213-001",
+   "m": "port",
+   "r": "Interpretação: pressupostos e inferências",
+   "e": "Leia o trecho: “Desde que o novo sistema de agendamento foi implantado, as filas nas unidades de atendimento deixaram de ser o principal motivo de reclamação dos contribuintes. Ainda assim, a ouvidoria continua recebendo queixas sobre a demora na análise dos pedidos de restituição.” Assinale a afirmativa que pode ser corretamente inferida do trecho.",
+   "a": [
+    "Antes da implantação do novo sistema, as filas eram o principal motivo de reclamação dos contribuintes.",
+    "O novo sistema de agendamento eliminou as filas nas unidades de atendimento.",
+    "A ouvidoria só passou a receber queixas sobre restituição depois da implantação do novo sistema.",
+    "A demora na análise das restituições tornou-se o principal motivo de reclamação dos contribuintes.",
+    "O novo sistema de agendamento provocou o aumento da demora na análise das restituições."
+   ],
+   "c": 0,
+   "x": "Correta a A. A locução “deixaram de ser” pressupõe um estado anterior: se as filas deixaram de ser o principal motivo de reclamação, é porque antes o eram. Pressuposto é a informação que decorre necessariamente das palavras do texto. A B extrapola: o texto diz que as filas deixaram de ser o principal motivo de queixa, não que acabaram. A C contraria o verbo “continua”, que pressupõe que as queixas sobre restituição já existiam antes. A D extrapola: o texto não diz qual passou a ser o principal motivo. A E cria uma relação de causa que o texto não estabelece; “ainda assim” indica apenas concessão (contraste), não causa.",
+   "f": "Teoria da interpretação textual: pressupostos (marcadores como “deixar de”, “continuar”) versus extrapolação e inferências não autorizadas."
+  },
+  {
+   "id": "20261213-002",
+   "m": "ingl",
+   "r": "Gramática: voz passiva e modais",
+   "e": "Read the notice: “Tax returns must be filed by the end of April. Late returns will be subject to a fine, which is calculated on the amount of tax due.” Which option rewrites the first sentence in the active voice without changing its meaning?",
+   "a": [
+    "Taxpayers may file their tax returns by the end of April.",
+    "Taxpayers had filed their tax returns by the end of April.",
+    "Taxpayers must file their tax returns after the end of April.",
+    "Taxpayers must file their tax returns by the end of April.",
+    "Taxpayers must have filed their tax returns by the end of April."
+   ],
+   "c": 3,
+   "x": "Correta a D. Na passiva “Tax returns must be filed”, o sujeito paciente (tax returns) vira objeto na ativa, o agente implícito (taxpayers) vira sujeito e o modal se mantém: must + verbo no infinitivo (must file). A preposição “by” indica prazo-limite (até o fim de abril). A A troca a obrigação (must) por permissão ou possibilidade (may). A B muda o tempo para o past perfect, relatando algo já ocorrido, e perde a ideia de obrigação. A C altera o prazo: “after” significa depois, o oposto de “by”. A E usa “must have + particípio”, estrutura de dedução sobre o passado (“devem ter entregado”), e não de obrigação futura.",
+   "f": "Gramática inglesa: passive voice com modais (modal + be + past participle) e valores de must (obrigação) e must have + past participle (dedução sobre o passado)."
+  },
+  {
+   "id": "20261213-003",
+   "m": "rlm",
+   "r": "Média, mediana e moda: efeito de valor extremo",
+   "e": "Durante 10 dias úteis, um servidor registrou o número de processos que analisou por dia: 2 processos em 1 dia; 3 processos em 2 dias; 4 processos em 3 dias; 5 processos em 2 dias; 6 processos em 1 dia; e 8 processos em 1 dia. Verificou-se depois que o registro de 8 processos estava errado: o correto era 18. Com a correção, é correto afirmar que",
+   "a": [
+    "a média passa a ser 5,4 e a mediana passa a ser 4,5.",
+    "a média aumenta 10 unidades, e a mediana e a moda não se alteram.",
+    "a média aumenta 1 unidade, e a mediana e a moda não se alteram.",
+    "a média não se altera, mas a mediana aumenta.",
+    "a média, a mediana e a moda aumentam."
+   ],
+   "c": 2,
+   "x": "Correta a C. Soma original: 2×1 + 3×2 + 4×3 + 5×2 + 6×1 + 8×1 = 2 + 6 + 12 + 10 + 6 + 8 = 44; média = 44/10 = 4,4. Trocar 8 por 18 soma 10 ao total (54), e a média vira 54/10 = 5,4: aumento de 10/10 = 1 unidade. Mediana: com 10 valores ordenados, é a média do 5º e do 6º termos (2, 3, 3, 4, 4, 4, ...), ou seja, (4 + 4)/2 = 4, antes e depois, porque só o maior valor mudou e continua sendo o maior. Moda: 4 (3 ocorrências), inalterada. A A acerta a média mas erra a mediana. A B confunde o acréscimo na soma (10) com o acréscimo na média. A D e a E ignoram que a média é sensível a valores extremos e que mediana e moda não são.",
+   "f": "Estatística descritiva: média aritmética ponderada pelas frequências; mediana para n par = média dos termos de ordem n/2 e n/2 + 1; moda = valor de maior frequência."
+  },
+  {
+   "id": "20261213-004",
+   "m": "const",
+   "r": "Administração Pública: acumulação de cargos (art. 37, XVI e XVII)",
+   "e": "Carla, professora da rede pública federal, recebeu proposta para assumir outro cargo público e consultou a área de pessoal sobre a possibilidade de acumulação. À luz da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "É vedada a acumulação de dois cargos de professor, ainda que haja compatibilidade de horários.",
+    "É permitida a acumulação de um cargo de professor com outro técnico ou científico, desde que haja compatibilidade de horários e observado o teto remuneratório.",
+    "A vedação de acumular alcança apenas a Administração direta, não se estendendo a empresas públicas e sociedades de economia mista.",
+    "É permitida a acumulação de dois cargos privativos de profissionais de saúde, ainda que a profissão não seja regulamentada.",
+    "Havendo compatibilidade de horários, é permitida a acumulação de quaisquer dois cargos públicos, desde que a soma das remunerações respeite o teto."
+   ],
+   "c": 1,
+   "x": "Correta a B. A regra é a proibição de acumular; o art. 37, XVI, admite exceções apenas quando houver compatibilidade de horários e observado o teto do inciso XI: a) dois cargos de professor; b) um de professor com outro técnico ou científico; c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. A A erra porque dois cargos de professor estão expressamente permitidos. A C erra: o inciso XVII estende a proibição a empregos e funções em autarquias, fundações, empresas públicas, sociedades de economia mista e suas subsidiárias. A D omite a exigência de profissão regulamentada. A E transforma a exceção em regra: fora das hipóteses constitucionais, a acumulação é vedada mesmo com horários compatíveis.",
+   "f": "CF/1988, art. 37, XVI (alíneas a, b e c) e XVII."
+  },
+  {
+   "id": "20261213-005",
+   "m": "adm",
+   "r": "Lei 8.112/1990: sindicância e PAD",
+   "e": "Instaurou-se sindicância para apurar suposta irregularidade praticada por Rodrigo, servidor público federal. Considerando a Lei nº 8.112/1990, assinale a afirmativa correta.",
+   "a": [
+    "Da sindicância poderá resultar a aplicação de penalidade de advertência ou de suspensão de até 30 dias.",
+    "O prazo para conclusão da sindicância é de 60 dias, prorrogável por igual período.",
+    "Comprovada a infração, a sindicância poderá resultar diretamente na aplicação da pena de demissão.",
+    "A sindicância é etapa obrigatória e prévia à instauração de qualquer processo administrativo disciplinar.",
+    "Se a infração ensejar suspensão por mais de 30 dias, a sindicância basta para a aplicação da pena, dispensado o processo disciplinar."
+   ],
+   "c": 0,
+   "x": "Correta a A. Segundo o art. 145, da sindicância pode resultar: arquivamento do processo; aplicação de advertência ou suspensão de até 30 dias; ou instauração de processo disciplinar. A B troca os prazos: a sindicância dura até 30 dias, prorrogáveis por igual período (art. 145, parágrafo único); 60 dias é o prazo do PAD (art. 152). A C e a E contrariam o art. 146: sempre que o ilícito ensejar suspensão por mais de 30 dias, demissão, cassação de aposentadoria ou disponibilidade, ou destituição de cargo em comissão, é obrigatória a instauração de processo disciplinar. A D erra porque a sindicância não é pressuposto do PAD; a autoridade pode instaurar o PAD diretamente.",
+   "f": "Lei nº 8.112/1990, arts. 145, 146 e 152."
+  },
+  {
+   "id": "20261213-006",
+   "m": "eco",
+   "r": "Estruturas de mercado: monopólio e maximização de lucro",
+   "e": "Um monopolista enfrenta a curva de demanda P = 100 − 2Q e tem custo total CT = 20Q (sem custo fixo). Assinale a opção que indica a quantidade, o preço e o lucro que maximizam o lucro da empresa.",
+   "a": [
+    "Q = 40; P = 20; lucro = 0.",
+    "Q = 25; P = 50; lucro = 750.",
+    "Q = 20; P = 20; lucro = 0.",
+    "Q = 30; P = 40; lucro = 600.",
+    "Q = 20; P = 60; lucro = 800."
+   ],
+   "c": 4,
+   "x": "Correta a E. O monopolista maximiza o lucro onde receita marginal = custo marginal. RT = P·Q = 100Q − 2Q², logo Rmg = 100 − 4Q; Cmg = 20. Então 100 − 4Q = 20, Q = 20, e o preço vem da demanda: P = 100 − 40 = 60. Lucro = RT − CT = 60×20 − 20×20 = 1.200 − 400 = 800. A A é o resultado de concorrência perfeita (P = Cmg: 100 − 2Q = 20, Q = 40), com lucro econômico nulo. A B maximiza a receita (Rmg = 0, Q = 25), não o lucro: 50×25 − 20×25 = 750 < 800. A C usa a quantidade certa com o preço igual ao custo marginal, esquecendo que o monopolista cobra o que a demanda aceita. A D é um ponto qualquer da demanda com lucro inferior.",
+   "f": "Microeconomia: condição de maximização de lucro Rmg = Cmg; para demanda linear P = a − bQ, Rmg = a − 2bQ."
+  },
+  {
+   "id": "20261213-007",
+   "m": "agp",
+   "r": "Controle: Balanced Scorecard",
+   "e": "Uma unidade da Receita Federal adotou o Balanced Scorecard (BSC) e incluiu em seu painel o indicador “horas de capacitação por servidor”. Sobre o BSC, assinale a afirmativa correta.",
+   "a": [
+    "O BSC privilegia apenas indicadores financeiros, por serem mais objetivos e comparáveis.",
+    "O indicador de horas de capacitação insere-se tipicamente na perspectiva de aprendizado e crescimento.",
+    "As perspectivas do BSC são independentes entre si, sem relação de causa e efeito.",
+    "No setor público, a perspectiva financeira deve obrigatoriamente ocupar o topo do mapa estratégico.",
+    "O BSC substitui o planejamento estratégico, dispensando a definição de missão e visão."
+   ],
+   "c": 1,
+   "x": "Correta a B. O BSC de Kaplan e Norton traduz a estratégia em objetivos e indicadores em quatro perspectivas: financeira, clientes, processos internos e aprendizado e crescimento. Esta última trata das pessoas, sistemas e cultura (capacitação, competências, clima), base que sustenta as demais. A A erra porque o BSC nasceu justamente para equilibrar os indicadores financeiros com indicadores não financeiros. A C erra: o mapa estratégico encadeia as perspectivas em relações de causa e efeito (pessoas capacitadas melhoram processos, que melhoram o atendimento ao cliente). A D erra: no setor público é comum colocar no topo a sociedade ou a missão, ficando a financeira como meio. A E erra: o BSC é ferramenta de execução e controle da estratégia, que pressupõe missão e visão já definidas.",
+   "f": "Kaplan e Norton, The Balanced Scorecard (1992/1996) e mapas estratégicos; adaptação do BSC à Administração Pública."
+  },
+  {
+   "id": "20261213-008",
+   "m": "dados",
+   "r": "Visualização: escolha do gráfico para duas variáveis quantitativas",
+   "e": "Uma analista quer verificar se existe relação entre o faturamento declarado e o valor total importado por 500 empresas em um ano, e identificar visualmente empresas com comportamento atípico. A visualização mais adequada é o",
+   "a": [
+    "gráfico de pizza, com uma fatia para cada empresa.",
+    "gráfico de linhas, com as empresas ordenadas alfabeticamente no eixo horizontal.",
+    "histograma do faturamento declarado.",
+    "gráfico de dispersão, com faturamento em um eixo e valor importado no outro.",
+    "gráfico de área empilhada com o faturamento e o valor importado."
+   ],
+   "c": 3,
+   "x": "Correta a D. Para relacionar duas variáveis quantitativas medidas nas mesmas unidades de observação, o gráfico de dispersão é o padrão: cada empresa é um ponto, a nuvem revela tendência (correlação) e os pontos afastados da nuvem mostram os casos atípicos (outliers), úteis para selecionar fiscalizações. A A erra porque pizza serve para mostrar partes de um todo com poucas categorias; 500 fatias são ilegíveis e não mostram relação. A B erra porque linhas sugerem continuidade e são próprias de séries temporais; ordem alfabética não tem sentido de sequência. A C mostra a distribuição de uma só variável e não a relação entre duas. A E soma grandezas e também pressupõe eixo contínuo, não servindo para correlação.",
+   "f": "Boas práticas de visualização de dados: escolha do gráfico conforme o objetivo (relação: dispersão; distribuição: histograma; composição: pizza/empilhado; evolução no tempo: linhas)."
+  },
+  {
+   "id": "20261213-009",
+   "m": "cont",
+   "r": "DRE: receita líquida e lucro bruto",
+   "e": "Uma comercial apresentou, em um exercício, os seguintes dados (em R$ mil): receita bruta de vendas, 500; devoluções de vendas, 20; descontos incondicionais concedidos, 10; descontos condicionais (financeiros) concedidos, 5; ICMS sobre as vendas (já líquido das devoluções), 60; custo das mercadorias vendidas, 230. O lucro bruto, em R$ mil, é igual a",
+   "a": [
+    "270.",
+    "240.",
+    "180.",
+    "190.",
+    "175."
+   ],
+   "c": 2,
+   "x": "Correta a C. Receita líquida = receita bruta − devoluções − descontos incondicionais − tributos sobre vendas = 500 − 20 − 10 − 60 = 410. Lucro bruto = receita líquida − CMV = 410 − 230 = 180. O desconto condicional (financeiro) não reduz a receita: é concedido por pagamento antecipado, depende de evento posterior à venda e é despesa financeira, abaixo do lucro bruto. Por isso a E (175) erra ao deduzi-lo. A D (190) esquece o desconto incondicional, que consta da nota fiscal e é dedução da receita. A B (240) não deduz o ICMS. A A (270) não faz nenhuma dedução da receita bruta.",
+   "f": "Lei nº 6.404/1976, art. 187, I e II (estrutura da DRE); tratamento dos descontos incondicionais como dedução da receita e dos condicionais como despesa financeira."
+  },
+  {
+   "id": "20261213-010",
+   "m": "aud",
+   "r": "Comunicação de deficiências de controle interno (NBC TA 265)",
+   "e": "Durante a auditoria das demonstrações contábeis de uma companhia, o auditor independente identificou uma deficiência significativa de controle interno na conciliação das contas a receber. De acordo com a NBC TA 265, assinale a afirmativa correta.",
+   "a": [
+    "O auditor deve emitir opinião sobre a eficácia do controle interno da entidade no relatório de auditoria.",
+    "Basta comunicar verbalmente a deficiência significativa à administração, sem necessidade de registro.",
+    "A deficiência só precisa ser comunicada se levar a uma opinião modificada sobre as demonstrações contábeis.",
+    "Deficiências significativas devem ser comunicadas apenas à administração, nunca aos responsáveis pela governança.",
+    "O auditor deve comunicar a deficiência significativa por escrito e tempestivamente aos responsáveis pela governança."
+   ],
+   "c": 4,
+   "x": "Correta a E. A NBC TA 265 determina que o auditor comunique por escrito, tempestivamente, as deficiências significativas de controle interno identificadas durante a auditoria aos responsáveis pela governança, e também à administração no nível apropriado. A A erra: a auditoria das demonstrações contábeis não tem por objetivo opinar sobre a eficácia do controle interno; o auditor o avalia para planejar seus procedimentos. A B erra porque, para deficiência significativa, a comunicação escrita é exigida. A C erra: a comunicação independe de modificação da opinião; deficiência de controle não implica, por si, distorção relevante. A D erra ao excluir a governança, que é justamente a destinatária obrigatória.",
+   "f": "NBC TA 265 – Comunicação de Deficiências de Controle Interno (correlata à ISA 265)."
+  },
+  {
+   "id": "20261213-011",
+   "m": "trib",
+   "r": "Garantias e privilégios: preferência na falência (arts. 186 e 187)",
+   "e": "Decretada a falência de uma sociedade empresária com débitos tributários federais, assinale a afirmativa correta à luz do Código Tributário Nacional.",
+   "a": [
+    "O crédito tributário prefere aos créditos com garantia real, independentemente do valor do bem gravado.",
+    "A multa tributária prefere apenas aos créditos subordinados.",
+    "O crédito tributário prefere às importâncias passíveis de restituição, nos termos da lei falimentar.",
+    "A cobrança judicial do crédito tributário fica sujeita à habilitação no processo de falência.",
+    "O crédito tributário prefere aos créditos extraconcursais."
+   ],
+   "c": 1,
+   "x": "Correta a B, texto do art. 186, parágrafo único, III, do CTN: na falência, a multa tributária prefere apenas aos créditos subordinados, ou seja, fica atrás de quase todos os demais. A regra geral (caput) é que o crédito tributário prefere a qualquer outro, ressalvados os trabalhistas e de acidente de trabalho; mas, na falência, o inciso I do parágrafo único estabelece que ele não prefere aos créditos extraconcursais, às importâncias passíveis de restituição nem aos créditos com garantia real, no limite do valor do bem gravado. Por isso erram a A, a C e a E. A D contraria o art. 187: a cobrança judicial do crédito tributário não se sujeita a concurso de credores nem a habilitação em falência, recuperação judicial, inventário ou arrolamento.",
+   "f": "CTN, art. 186, caput e parágrafo único, I e III; art. 187, caput."
+  },
+  {
+   "id": "20261213-012",
+   "m": "prev",
+   "r": "Benefícios: salário-família",
+   "e": "Sobre o salário-família no Regime Geral de Previdência Social, assinale a afirmativa correta.",
+   "a": [
+    "A empregada doméstica de baixa renda com filho de 10 anos faz jus ao benefício, independentemente de carência.",
+    "O contribuinte individual de baixa renda faz jus ao benefício em relação a cada filho de até 14 anos.",
+    "A concessão exige carência de 12 contribuições mensais.",
+    "O benefício é devido por filho ou equiparado de até 21 anos de idade, qualquer que seja sua condição.",
+    "Para o segurado empregado, o benefício é pago diretamente pelo INSS, sem participação do empregador."
+   ],
+   "c": 0,
+   "x": "Correta a A. O salário-família é devido ao segurado empregado, inclusive o doméstico (incluído pela LC 150/2015), e ao trabalhador avulso de baixa renda, na proporção do número de filhos ou equiparados de até 14 anos ou inválidos de qualquer idade (Lei 8.213/1991, art. 65), e não exige carência (art. 26, I). A B erra: contribuinte individual (e também o segurado especial e o facultativo) não tem direito ao benefício. A C contraria a dispensa de carência. A D erra o limite de idade: 14 anos (21 anos é referência para dependentes na pensão por morte). A E erra porque, para o empregado, o salário-família é pago mensalmente pela empresa, junto com o salário, que depois efetiva a compensação nas contribuições (art. 68).",
+   "f": "Lei nº 8.213/1991, arts. 26, I, 65 e 68; CF/1988, art. 7º, XII."
+  },
+  {
+   "id": "20261213-013",
+   "m": "legt",
+   "r": "Imposto Seletivo: regras constitucionais (art. 153, VIII e § 6º)",
+   "e": "A EC nº 132/2023 instituiu o Imposto Seletivo, de competência da União, sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente. Segundo o texto constitucional, o Imposto Seletivo",
+   "a": [
+    "incidirá sobre as operações com energia elétrica e com telecomunicações.",
+    "integrará sua própria base de cálculo.",
+    "terá suas alíquotas fixadas em lei complementar.",
+    "não poderá ter o mesmo fato gerador e a mesma base de cálculo de outros tributos.",
+    "incidirá uma única vez sobre o bem ou serviço."
+   ],
+   "c": 4,
+   "x": "Correta a E: o art. 153, § 6º, II, determina que o Imposto Seletivo incidirá uma única vez sobre o bem ou serviço (monofasia). A A erra: o inciso I diz que ele não incidirá sobre exportações nem sobre operações com energia elétrica e telecomunicações. A B inverte o inciso III: o IS não integra sua própria base (não há cálculo “por dentro” dele mesmo), embora integre a base do ICMS, do ISS, do IBS e da CBS (inciso IV). A C erra: as alíquotas são fixadas em lei ordinária (inciso VI), podendo ser específicas ou ad valorem; a lei complementar define, por exemplo, os bens e serviços alcançados. A D contraria o inciso V, que permite expressamente ao IS ter o mesmo fato gerador e a mesma base de cálculo de outros tributos.",
+   "f": "CF/1988, art. 153, VIII, e § 6º, I a VI (redação da EC nº 132/2023); LC nº 214/2025 (regulamentação do Imposto Seletivo)."
+  },
+  {
+   "id": "20261213-014",
+   "m": "ci",
+   "r": "GATT: princípio do tratamento nacional (art. III)",
+   "e": "O país X, membro da OMC, cobra imposto interno sobre consumo de 10% sobre vinhos importados de qualquer origem e de 5% sobre vinhos produzidos internamente, sendo os produtos similares. À luz do GATT, essa medida",
+   "a": [
+    "viola a cláusula da nação mais favorecida, pois discrimina entre parceiros comerciais.",
+    "é lícita, pois tributos internos são matéria de soberania não alcançada pelo GATT.",
+    "configura dumping, sujeito à aplicação de direitos antidumping pelos países exportadores.",
+    "viola o princípio do tratamento nacional, pois onera o produto importado mais que o similar nacional.",
+    "é lícita, porque a mesma alíquota se aplica aos vinhos importados de todos os países."
+   ],
+   "c": 3,
+   "x": "Correta a D. Pelo art. III do GATT (tratamento nacional), uma vez internalizado, o produto importado não pode sofrer tributos ou regulamentos internos menos favoráveis que os aplicados ao similar nacional. Cobrar 10% do importado e 5% do nacional é discriminação clássica. A A confunde os princípios: a nação mais favorecida (art. I) proíbe discriminar entre parceiros estrangeiros, e o país X trata todos os importados igualmente. Pelo mesmo motivo a E erra: tratar todos os estrangeiros de forma igual não afasta a discriminação em relação ao produto nacional. A B erra porque o art. III alcança expressamente tributos internos. A C erra: dumping é prática de preço do exportador (exportar abaixo do valor normal), não medida tributária do importador.",
+   "f": "GATT 1994, art. I (nação mais favorecida) e art. III (tratamento nacional)."
+  },
+  {
+   "id": "20261213-015",
+   "m": "adu",
+   "r": "Regimes especiais: admissão temporária para utilização econômica",
+   "e": "Uma empresa importou um equipamento sob o regime de admissão temporária para utilização econômica, com prazo de permanência de 6 meses. Os tributos federais que seriam devidos no regime comum de importação somam R$ 200.000,00. Considerando o pagamento proporcional previsto na legislação, o valor a recolher é de",
+   "a": [
+    "R$ 0,00, pois o regime suspende integralmente os tributos.",
+    "R$ 2.000,00.",
+    "R$ 12.000,00.",
+    "R$ 24.000,00.",
+    "R$ 200.000,00."
+   ],
+   "c": 2,
+   "x": "Correta a C. Na admissão temporária para utilização econômica (bens destinados à prestação de serviços ou à produção), os tributos não ficam totalmente suspensos: paga-se proporcionalmente ao tempo de permanência, à razão de 1% por mês sobre os tributos que seriam devidos. Conta: 1% × 6 meses = 6%; 6% × R$ 200.000,00 = R$ 12.000,00, e o restante fica suspenso. A A descreve a admissão temporária comum (bens para feiras, eventos, por exemplo), com suspensão total, e não a modalidade econômica. A B aplica 1% uma única vez, ignorando os meses. A D dobra a alíquota mensal. A E equivale à importação definitiva, sem benefício.",
+   "f": "Lei nº 9.430/1996, art. 79; Regulamento Aduaneiro (Decreto nº 6.759/2009), admissão temporária para utilização econômica (pagamento proporcional de 1% ao mês)."
+  }
+ ]
+}

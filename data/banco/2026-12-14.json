@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-14",
+ "titulo": "Questões do dia 14/12/2026",
+ "questoes": [
+  {
+   "id": "20261214-001",
+   "m": "port",
+   "r": "Reescrita: discurso direto para indireto",
+   "e": "Em um relatório de fiscalização, lê-se: O auditor disse ao contribuinte: “Amanhã eu voltarei aqui para examinar os livros que o senhor separou.” Assinale a opção que reescreve corretamente a fala em discurso indireto, mantendo o sentido original.",
+   "a": [
+    "O auditor disse ao contribuinte que amanhã ele voltaria aqui para examinar os livros que o senhor separou.",
+    "O auditor disse ao contribuinte que no dia seguinte voltaria ali para examinar os livros que este havia separado.",
+    "O auditor disse ao contribuinte que no dia seguinte voltará ali para examinar os livros que este separou.",
+    "O auditor disse ao contribuinte que voltaria ali no dia anterior para examinar os livros que ele separaria.",
+    "O auditor disse ao contribuinte que no dia seguinte voltasse ali para examinar os livros que este havia separado."
+   ],
+   "c": 1,
+   "x": "Correta a B. Na passagem do discurso direto para o indireto com verbo de elocução no passado (“disse”), há transposições obrigatórias: o futuro do presente (“voltarei”) vira futuro do pretérito (“voltaria”); o pretérito perfeito (“separou”) vira mais-que-perfeito (“havia separado” ou “separara”); os advérbios dêiticos mudam (“amanhã” vira “no dia seguinte”; “aqui” vira “ali”); e o tratamento “o senhor” é substituído por pronome de terceira pessoa (“este”). A A mantém “amanhã”, “aqui” e “o senhor”, marcas próprias do discurso direto. A C conserva o futuro do presente (“voltará”), incompatível com o verbo dicendi no passado. A D troca “dia seguinte” por “dia anterior” e transforma a ação já concluída (“separou”) em hipótese futura (“separaria”). A E usa o subjuntivo “voltasse”, que transforma o anúncio em uma ordem dirigida ao contribuinte.",
+   "f": "Gramática normativa: transposição do discurso direto para o indireto (correlação de tempos verbais, dêiticos de tempo e lugar e pessoas do discurso)."
+  },
+  {
+   "id": "20261214-002",
+   "m": "ingl",
+   "r": "Gramática: pronomes relativos (whose, which)",
+   "e": "Read the sentence from a tax office newsletter: “The taxpayer ______ return was selected for review received a letter ______ explained the next steps of the procedure.” Choose the option that correctly fills in the blanks, respectively.",
+   "a": [
+    "who / which",
+    "whom / who",
+    "which / whose",
+    "whose / which",
+    "that / whose"
+   ],
+   "c": 3,
+   "x": "Correta a D. A primeira lacuna exige um pronome relativo de posse: o retorno (return) pertence ao contribuinte, e em inglês a posse é expressa por “whose” seguido diretamente do substantivo possuído (“whose return” = cuja declaração). A segunda lacuna se refere a uma coisa (a letter) e funciona como sujeito de “explained”, por isso cabe “which” (ou “that”). A A erra ao usar “who” antes de substantivo: “who return” não expressa posse. A B usa “whom”, pronome de objeto para pessoas, e “who” para uma coisa (a carta). A C inverte: “which return” não indica posse e “whose explained” não tem substantivo possuído. A E usa “that”, que não expressa posse, e “whose” sem substantivo após ele.",
+   "f": "Gramática inglesa: relative pronouns (who, whom, whose, which, that) em orações adjetivas (relative clauses)."
+  },
+  {
+   "id": "20261214-003",
+   "m": "rlm",
+   "r": "Conjuntos: princípio da inclusão-exclusão",
+   "e": "Em uma malha fiscal, foram analisados 120 contribuintes. Desses, 70 apresentaram inconsistência na declaração de rendimentos, 45 apresentaram inconsistência na declaração de bens e 20 não apresentaram nenhuma das duas inconsistências. O número de contribuintes que apresentaram exatamente um dos dois tipos de inconsistência é:",
+   "a": [
+    "85",
+    "100",
+    "15",
+    "70",
+    "55"
+   ],
+   "c": 0,
+   "x": "Correta a A. Pelo princípio da inclusão-exclusão: n(R ∪ B) = n(R) + n(B) − n(R ∩ B). Os que têm pelo menos uma inconsistência são 120 − 20 = 100. Logo, 100 = 70 + 45 − n(R ∩ B), e n(R ∩ B) = 15. Apenas rendimentos: 70 − 15 = 55. Apenas bens: 45 − 15 = 30. Exatamente um tipo: 55 + 30 = 85. A B (100) é o total com pelo menos uma inconsistência, que inclui os 15 com as duas. A C (15) é a interseção, ou seja, quem tem as duas. A D (70) é o total do conjunto de rendimentos, sem retirar a interseção. A E (55) conta só quem tem inconsistência apenas de rendimentos e esquece os 30 que têm inconsistência apenas de bens.",
+   "f": "Teoria dos conjuntos: n(A ∪ B) = n(A) + n(B) − n(A ∩ B); exatamente um = n(A ∪ B) − n(A ∩ B)."
+  },
+  {
+   "id": "20261214-004",
+   "m": "const",
+   "r": "Processo legislativo: emendas constitucionais (art. 60)",
+   "e": "Um grupo de parlamentares pretende apresentar proposta de emenda à Constituição para alterar dispositivos do sistema tributário nacional. Acerca do processo de emenda à Constituição Federal de 1988, assinale a afirmativa correta.",
+   "a": [
+    "A proposta pode ser apresentada por, no mínimo, um quinto dos membros da Câmara dos Deputados.",
+    "Aprovada pelo Congresso Nacional, a emenda é enviada à sanção do Presidente da República, que a promulga.",
+    "A matéria constante de proposta de emenda rejeitada pode ser reapresentada na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros de qualquer das Casas.",
+    "Na vigência de estado de defesa, a Constituição pode ser emendada, desde que a proposta não verse sobre cláusula pétrea.",
+    "A proposta é discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros."
+   ],
+   "c": 4,
+   "x": "Correta a E, que reproduz o art. 60, § 2º: dois turnos em cada Casa e quórum de três quintos dos membros em ambos. A A erra o quórum de iniciativa: são necessários um terço, no mínimo, dos membros da Câmara ou do Senado (art. 60, I). A B está errada porque não há sanção nem veto em emenda constitucional: ela é promulgada pelas Mesas da Câmara e do Senado, com o respectivo número de ordem (art. 60, § 3º). A C confunde com a regra dos projetos de lei (art. 67): para PEC, a matéria rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa, sem exceção (art. 60, § 5º). A D ignora a limitação circunstancial do art. 60, § 1º: a Constituição não pode ser emendada na vigência de intervenção federal, estado de defesa ou estado de sítio, qualquer que seja o tema.",
+   "f": "CF/1988, art. 60, I a III e §§ 1º, 2º, 3º e 5º; art. 67 (projetos de lei)."
+  },
+  {
+   "id": "20261214-005",
+   "m": "adm",
+   "r": "Lei 9.784/1999: impedimento e suspeição",
+   "e": "Carlos, servidor da Receita Federal, foi designado para instruir processo administrativo de interesse de uma empresa. Antes da designação, ele havia atuado como perito em fase anterior do mesmo processo. Considerando a Lei nº 9.784/1999, assinale a afirmativa correta.",
+   "a": [
+    "Se Carlos tivesse amizade íntima com o sócio da empresa, estaria impedido, e a omissão em comunicar o fato configuraria falta grave.",
+    "Se Carlos estivesse litigando judicialmente com o cônjuge do sócio interessado, haveria apenas suspeição, que dependeria de arguição pela parte.",
+    "Carlos está impedido de atuar no processo e deve comunicar o fato à autoridade competente, abstendo-se de atuar; a omissão desse dever constitui falta grave, para efeitos disciplinares.",
+    "Se a empresa arguir a suspeição de Carlos e o pedido for indeferido, essa decisão será irrecorrível na esfera administrativa.",
+    "O impedimento por participação como perito alcança situações do cônjuge e de parentes do servidor apenas até o segundo grau."
+   ],
+   "c": 2,
+   "x": "Correta a C. Pelo art. 18, II, está impedido o servidor que tenha participado ou venha a participar como perito, testemunha ou representante no processo. O art. 19 impõe à autoridade impedida o dever de comunicar o fato e abster-se de atuar, e seu parágrafo único qualifica a omissão como falta grave. A A confunde as hipóteses: amizade íntima ou inimizade notória geram suspeição (art. 20), não impedimento. A B inverte: litigar judicial ou administrativamente com o interessado ou com seu cônjuge ou companheiro é impedimento (art. 18, III). A D erra porque o indeferimento da alegação de suspeição pode ser objeto de recurso, sem efeito suspensivo (art. 21). A E erra o grau: a lei alcança cônjuge, companheiro, parentes e afins até o terceiro grau.",
+   "f": "Lei 9.784/1999, arts. 18 a 21."
+  },
+  {
+   "id": "20261214-006",
+   "m": "eco",
+   "r": "Teoria da tributação: peso morto e repartição do ônus",
+   "e": "Em um mercado competitivo, a demanda é Qd = 100 − 2P e a oferta é Qs = 3P − 50. O governo institui um imposto específico de R$ 5,00 por unidade, recolhido pelos vendedores. Com base nessas informações, assinale a afirmativa correta.",
+   "a": [
+    "A perda de peso morto é igual a 15, e os consumidores arcam com 60% do imposto.",
+    "O preço pago pelos consumidores sobe para R$ 35,00, pois o imposto é integralmente repassado a eles.",
+    "A arrecadação do governo é igual a 200, calculada sobre a quantidade de equilíbrio anterior ao imposto.",
+    "Os produtores arcam com a maior parte do imposto, porque a oferta é mais elástica que a demanda no equilíbrio inicial.",
+    "A perda de peso morto é igual a 30, correspondente ao produto do imposto pela redução da quantidade."
+   ],
+   "c": 0,
+   "x": "Correta a A. Sem imposto: 100 − 2P = 3P − 50, logo P = 30 e Q = 40. Com o imposto sobre o vendedor, ele recebe P − 5: Qs = 3(P − 5) − 50 = 3P − 65. Novo equilíbrio: 100 − 2P = 3P − 65, logo P = 33 (preço ao consumidor), produtor recebe 28 e Q = 34. Consumidor arca com 33 − 30 = 3 (60% de 5); produtor com 30 − 28 = 2 (40%). Peso morto = (5 × 6) / 2 = 15. A B ignora que o repasse depende das elasticidades; o preço vai a 33. A C erra: arrecadação = 5 × 34 = 170, pois incide sobre a nova quantidade. A D inverte a regra: quem é mais elástico arca com menos. No ponto inicial, a elasticidade da oferta (3 × 30/40 = 2,25) supera a da demanda em módulo (2 × 30/40 = 1,5), por isso os consumidores arcam com mais. A E esquece de dividir a área do triângulo por 2.",
+   "f": "Teoria da incidência tributária: o ônus recai mais sobre o lado menos elástico; peso morto = (t × ΔQ) / 2; arrecadação = t × Q após o imposto."
+  },
+  {
+   "id": "20261214-007",
+   "m": "agp",
+   "r": "Cultura organizacional: níveis de Schein",
+   "e": "Ana, servidora encarregada de um diagnóstico organizacional, notou que, embora o código de conduta do órgão proclamasse a colaboração entre setores, os servidores consideravam natural e inquestionável que informações de uma equipe não deveriam ser compartilhadas com outra. Ninguém discutia essa crença; ela simplesmente orientava o comportamento de todos. Segundo o modelo de Edgar Schein, essa crença corresponde ao nível da cultura denominado:",
+   "a": [
+    "artefatos visíveis.",
+    "valores expostos (esposados).",
+    "clima organizacional.",
+    "normas formais.",
+    "pressupostos básicos."
+   ],
+   "c": 4,
+   "x": "Correta a E. Schein descreve três níveis de cultura: artefatos (o que se vê: layout, rituais, linguagem, documentos), valores expostos ou esposados (o que a organização declara valorizar, como estratégias e códigos de conduta) e pressupostos básicos (crenças tidas como certas, inconscientes e não discutidas, que são a essência da cultura e orientam de fato o comportamento). A crença inquestionável de não compartilhar informações é um pressuposto básico. A B é a pegadinha: a colaboração proclamada no código de conduta é um valor exposto, e o caso mostra justamente o descompasso entre o valor declarado e o pressuposto real. A A está errada porque artefatos são elementos observáveis, não crenças. A C trata da percepção momentânea dos membros sobre o ambiente, conceito distinto de cultura. A D não é um dos níveis do modelo.",
+   "f": "Teoria de Edgar Schein sobre cultura organizacional: artefatos, valores expostos e pressupostos básicos."
+  },
+  {
+   "id": "20261214-008",
+   "m": "dados",
+   "r": "Engenharia de prompts: zero-shot, few-shot e cadeia de raciocínio",
+   "e": "Um analista usa um modelo de linguagem para classificar requerimentos de contribuintes por tipo de assunto. No prompt, antes de apresentar o novo requerimento, ele inclui três requerimentos já classificados, cada um seguido do rótulo correto, sem alterar o modelo de nenhuma outra forma. Essa técnica é denominada:",
+   "a": [
+    "zero-shot, pois o modelo não recebeu treinamento adicional.",
+    "few-shot, em que exemplos fornecidos no próprio prompt orientam a resposta, sem alterar os parâmetros do modelo.",
+    "ajuste fino (fine-tuning), pois os exemplos rotulados passam a integrar os pesos do modelo.",
+    "geração aumentada por recuperação (RAG), pois o modelo consulta exemplos armazenados em uma base externa.",
+    "cadeia de raciocínio (chain-of-thought), pois o modelo é instruído a explicitar os passos intermediários."
+   ],
+   "c": 1,
+   "x": "Correta a B. No prompting few-shot, alguns exemplos de entrada e saída esperada são colocados no próprio prompt, e o modelo infere o padrão no contexto da conversa (aprendizado em contexto), sem nenhuma mudança nos seus parâmetros. A A está errada porque zero-shot é pedir a tarefa sem fornecer exemplos, e aqui há três. A C confunde com ajuste fino, que exige novo treinamento e altera os pesos do modelo; colocar exemplos no prompt não faz isso. A D descreve o RAG, em que um sistema busca documentos em uma base externa e os injeta no contexto; no caso, os exemplos foram escritos manualmente pelo analista. A E descreve a técnica de pedir o raciocínio passo a passo, o que não foi feito.",
+   "f": "Engenharia de prompts: zero-shot, few-shot (aprendizado em contexto), chain-of-thought; diferença em relação a fine-tuning e RAG."
+  },
+  {
+   "id": "20261214-009",
+   "m": "cont",
+   "r": "PL: ações em tesouraria",
+   "e": "A Cia. Alfa adquiriu 10.000 ações de sua própria emissão por R$ 4,00 cada, para manutenção em tesouraria. Meses depois, revendeu 6.000 dessas ações por R$ 5,00 cada. Considerando a Lei nº 6.404/1976 e o CPC 39, assinale a afirmativa correta.",
+   "a": [
+    "A aquisição deve ser registrada no ativo não circulante, como investimento, pelo valor de R$ 40.000.",
+    "A revenda gera ganho de R$ 6.000, a ser reconhecido na DRE como outras receitas operacionais.",
+    "Após a revenda, o saldo da conta de ações em tesouraria passa a ser de R$ 10.000.",
+    "A aquisição reduz o patrimônio líquido em R$ 40.000; o resultado positivo de R$ 6.000 na revenda é reconhecido diretamente no PL, sem transitar pelo resultado, e restam R$ 16.000 em ações em tesouraria.",
+    "O efeito líquido das duas operações sobre o patrimônio líquido é um aumento de R$ 6.000."
+   ],
+   "c": 3,
+   "x": "Correta a D. Ações em tesouraria são apresentadas como dedução do PL, e não como ativo. A compra (10.000 × 4 = R$ 40.000) reduz o PL. Na revenda de 6.000 ações, baixa-se o custo (6.000 × 4 = R$ 24.000) e recebe-se R$ 30.000; a diferença de R$ 6.000 é registrada no próprio PL, pois o CPC 39 proíbe reconhecer ganho ou perda no resultado em transações com instrumentos patrimoniais próprios. Restam 4.000 × 4 = R$ 16.000 na conta redutora. A A erra ao tratar ações próprias como investimento. A B erra ao levar o ganho à DRE. A C subtrai o preço de venda (40.000 − 30.000) em vez do custo das ações vendidas. A E erra: o efeito líquido é −40.000 + 30.000 = redução de R$ 10.000 no PL.",
+   "f": "Lei 6.404/1976, art. 182, § 5º (ações em tesouraria como dedução do PL); CPC 39, item 33 (nenhum ganho ou perda no resultado)."
+  },
+  {
+   "id": "20261214-010",
+   "m": "aud",
+   "r": "Representações formais (NBC TA 580)",
+   "e": "Durante a auditoria das demonstrações contábeis de uma companhia, o auditor independente solicitou à administração representações formais. Com base na NBC TA 580, assinale a afirmativa correta.",
+   "a": [
+    "As representações formais constituem, por si sós, evidência de auditoria suficiente e apropriada sobre os assuntos a que se referem.",
+    "A data das representações formais deve ser posterior à data do relatório do auditor, para abranger eventos ocorridos após a emissão.",
+    "Se a administração não fornecer as representações formais sobre o cumprimento de sua responsabilidade pela elaboração das demonstrações contábeis, o auditor deve abster-se de expressar opinião.",
+    "Se a administração se recusar a fornecer qualquer representação formal solicitada, o auditor deve obrigatoriamente emitir opinião com ressalva.",
+    "As representações formais podem ser obtidas verbalmente, desde que o auditor as registre em seus papéis de trabalho."
+   ],
+   "c": 2,
+   "x": "Correta a C. A NBC TA 580 determina que, se a administração não fornecer as representações exigidas sobre suas responsabilidades (elaboração das demonstrações e fornecimento de informações ao auditor), ou se o auditor concluir que elas não são confiáveis, ele deve abster-se de expressar opinião, pois falta base essencial para a auditoria. A A é errada: a norma afirma que representações formais são evidência necessária, mas não fornecem, sozinhas, evidência suficiente e apropriada. A B inverte a regra: a data deve ser tão próxima quanto praticável da data do relatório, mas não posterior a ela. A D erra ao impor ressalva automática; a consequência depende de qual representação foi negada, e para as essenciais é a abstenção. A E erra porque representação formal é, por definição, declaração escrita.",
+   "f": "NBC TA 580 (Representações Formais): definição, data e consequências da não obtenção das representações sobre as responsabilidades da administração."
+  },
+  {
+   "id": "20261214-011",
+   "m": "trib",
+   "r": "Exclusão do crédito: anistia (arts. 180 a 182 do CTN)",
+   "e": "Determinado estado editou lei concedendo anistia de multas tributárias. Sobre a anistia, à luz do Código Tributário Nacional, assinale a afirmativa correta.",
+   "a": [
+    "A lei pode conceder anistia limitadamente a determinada região do território da entidade tributante, em função de condições a ela peculiares.",
+    "A anistia pode abranger infrações cometidas após a vigência da lei que a concede, desde que no mesmo exercício financeiro.",
+    "A anistia dispensa o pagamento do tributo e das penalidades relativas às infrações por ela abrangidas.",
+    "Salvo disposição em contrário, a anistia aplica-se às infrações praticadas com dolo, fraude ou simulação pelo sujeito passivo.",
+    "O despacho que concede anistia em caráter individual gera direito adquirido, não podendo ser revisto."
+   ],
+   "c": 0,
+   "x": "Correta a A, nos termos do art. 181, II, c, do CTN. A B erra porque a anistia abrange exclusivamente infrações cometidas antes da vigência da lei que a concede (art. 180); perdoar infrações futuras estimularia o descumprimento. A C confunde anistia com remissão: a anistia exclui o crédito relativo às penalidades, não ao tributo. A D é a pegadinha: atos praticados com dolo, fraude ou simulação estão sempre fora da anistia (art. 180, I); a ressalva “salvo disposição em contrário” vale apenas para as infrações resultantes de conluio (art. 180, II). A E erra porque o despacho concessivo individual não gera direito adquirido, aplicando-se, quando cabível, o art. 155 (art. 182, parágrafo único).",
+   "f": "CTN, arts. 175, II, 180, 181 e 182."
+  },
+  {
+   "id": "20261214-012",
+   "m": "prev",
+   "r": "Salário de contribuição: parcelas integrantes e não integrantes",
+   "e": "Uma empresa pagou a um empregado, no mesmo mês, as seguintes parcelas: férias indenizadas com o respectivo adicional constitucional, participação nos lucros paga de acordo com a lei específica, vale-transporte nos termos da legislação própria, gratificação natalina e diárias para viagens. De acordo com a Lei nº 8.212/1991, integra o salário de contribuição:",
+   "a": [
+    "as férias indenizadas e o respectivo adicional constitucional.",
+    "a participação nos lucros paga de acordo com a lei específica.",
+    "o vale-transporte pago nos termos da legislação própria.",
+    "a gratificação natalina (décimo terceiro salário).",
+    "as diárias para viagens."
+   ],
+   "c": 3,
+   "x": "Correta a D. A gratificação natalina integra o salário de contribuição, mas não é computada no cálculo do salário de benefício (art. 28, § 7º). As demais parcelas estão expressamente excluídas pelo art. 28, § 9º: férias indenizadas e respectivo adicional constitucional (natureza indenizatória), participação nos lucros paga de acordo com lei específica (desvinculada da remuneração por mandamento constitucional), vale-transporte na forma da legislação própria e diárias para viagens. Atenção à regra das diárias: após a Lei 13.467/2017, a lei passou a excluí-las sem o antigo limite de 50% da remuneração. Já as férias gozadas, ao contrário das indenizadas, integram o salário de contribuição.",
+   "f": "Lei 8.212/1991, art. 28, §§ 7º e 9º."
+  },
+  {
+   "id": "20261214-013",
+   "m": "legt",
+   "r": "Processo administrativo fiscal: início do procedimento e espontaneidade (art. 7º)",
+   "e": "Em 10 de março, a empresa Beta foi cientificada, por escrito, do termo de início de fiscalização. Nenhum outro ato escrito foi praticado pela fiscalização nos meses seguintes. De acordo com o Decreto nº 70.235/1972, assinale a afirmativa correta.",
+   "a": [
+    "O início do procedimento fiscal exclui a espontaneidade apenas do sujeito passivo intimado, não alcançando os demais envolvidos nas infrações verificadas.",
+    "O termo de início vale pelo prazo de sessenta dias, prorrogável sucessivamente por igual período com qualquer outro ato escrito que indique o prosseguimento dos trabalhos; esgotado o prazo sem novo ato, a empresa readquire a espontaneidade.",
+    "O procedimento fiscal pode ter início por ato de ofício verbal, desde que praticado por servidor competente.",
+    "O termo de início vale pelo prazo de noventa dias, prorrogável uma única vez por igual período.",
+    "O começo do despacho aduaneiro de mercadoria importada não caracteriza início de procedimento fiscal."
+   ],
+   "c": 1,
+   "x": "Correta a B. O art. 7º, § 2º, do Decreto 70.235/1972 dá ao primeiro ato de ofício escrito e à apreensão de mercadorias, documentos ou livros validade de sessenta dias, prorrogável sucessivamente por igual período com qualquer ato escrito que indique o prosseguimento dos trabalhos. Sem novo ato no prazo, cessa o efeito de excluir a espontaneidade, e o contribuinte pode regularizar sua situação com os benefícios da denúncia espontânea. A A contraria o § 1º: o início exclui a espontaneidade do sujeito passivo e, independentemente de intimação, a dos demais envolvidos. A C erra porque o ato deve ser escrito e cientificado ao sujeito passivo (art. 7º, I). A D troca o prazo e limita as prorrogações, que são sucessivas. A E contraria o art. 7º, III: o começo do despacho aduaneiro de mercadoria importada também inicia o procedimento.",
+   "f": "Decreto 70.235/1972, art. 7º, I a III e §§ 1º e 2º; CTN, art. 138, parágrafo único."
+  },
+  {
+   "id": "20261214-014",
+   "m": "ci",
+   "r": "Câmbio: trilema da política macroeconômica (trindade impossível)",
+   "e": "Um país decide fixar sua taxa de câmbio em relação a uma moeda de reserva e, ao mesmo tempo, manter plena liberdade de entrada e saída de capitais. De acordo com o trilema da política macroeconômica (trindade impossível), assinale a afirmativa correta.",
+   "a": [
+    "O país pode manter indefinidamente juros internos bem abaixo dos internacionais, sem pressão sobre suas reservas.",
+    "Se adotasse câmbio flutuante com livre mobilidade de capitais, o país perderia a autonomia da política monetária.",
+    "A adoção de controles de capitais torna impossível manter uma taxa de câmbio fixa.",
+    "Com reservas internacionais suficientemente elevadas, o país consegue atingir permanentemente os três objetivos do trilema.",
+    "Ao combinar câmbio fixo com livre mobilidade de capitais, o país abre mão de uma política monetária autônoma, pois a taxa de juros interna tende a acompanhar a externa."
+   ],
+   "c": 4,
+   "x": "Correta a E. O trilema afirma que um país só pode ter, ao mesmo tempo, dois de três objetivos: câmbio fixo, livre mobilidade de capitais e política monetária autônoma. Com câmbio fixo e capitais livres, qualquer diferença de juros provoca fluxos de capital que pressionam o câmbio, e o banco central precisa ajustar os juros para defender a paridade. A A ignora que juros internos baixos provocariam fuga de capitais e perda de reservas. A B inverte: câmbio flutuante com capitais livres é justamente a combinação que preserva a autonomia monetária. A C erra: controles de capitais são o que permite conciliar câmbio fixo e política monetária autônoma. A D erra porque reservas apenas adiam o problema; elas são finitas diante de fluxos especulativos.",
+   "f": "Modelo Mundell-Fleming e trilema da política macroeconômica (trindade impossível)."
+  },
+  {
+   "id": "20261214-015",
+   "m": "adu",
+   "r": "Imposto de Importação: contribuintes e responsáveis",
+   "e": "Acerca da sujeição passiva do Imposto de Importação, nos termos do Decreto-Lei nº 37/1966 e do Regulamento Aduaneiro, assinale a afirmativa correta.",
+   "a": [
+    "O transportador é contribuinte do imposto quando transportar mercadoria procedente do exterior.",
+    "O depositário de mercadoria sob controle aduaneiro é responsável solidário pelo imposto, ao lado do importador.",
+    "O adquirente de mercadoria entrepostada é contribuinte do imposto.",
+    "Na importação por conta e ordem de terceiro, o adquirente é o contribuinte, e a pessoa jurídica importadora é apenas responsável solidária.",
+    "Na remessa postal internacional, o contribuinte é a empresa de correios, e o destinatário indicado pelo remetente é responsável solidário."
+   ],
+   "c": 2,
+   "x": "Correta a C. São contribuintes do Imposto de Importação: o importador (quem promove a entrada de mercadoria estrangeira no território aduaneiro), o destinatário de remessa postal internacional indicado pelo remetente e o adquirente de mercadoria entrepostada. A A confunde as categorias: o transportador é responsável (não contribuinte) quando transportar mercadoria procedente do exterior ou sob controle aduaneiro, inclusive em percurso interno. A B também erra a categoria: o depositário é responsável, e não responsável solidário. A D inverte os papéis: na importação por conta e ordem, a pessoa jurídica importadora é a contribuinte, e o adquirente é responsável solidário. A E contraria a lei, que coloca o destinatário da remessa postal como contribuinte.",
+   "f": "Decreto-Lei 37/1966, arts. 31 e 32; Regulamento Aduaneiro (Decreto 6.759/2009)."
+  }
+ ]
+}

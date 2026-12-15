@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-15",
+ "titulo": "Questões do dia 15/12/2026",
+ "questoes": [
+  {
+   "id": "20261215-001",
+   "m": "port",
+   "r": "Sintaxe: orações subordinadas substantivas",
+   "e": "No período “É provável que a fiscalização conclua o relatório nesta semana”, a oração introduzida pelo vocábulo QUE exerce função de sujeito da oração principal. Assinale a frase em que a oração introduzida por QUE exerce essa mesma função.",
+   "a": [
+    "O auditor informou que o prazo terminaria na sexta-feira.",
+    "A equipe necessita de que os documentos sejam reenviados.",
+    "Convém que o contribuinte guarde os comprovantes.",
+    "O receio do gerente era que o sistema saísse do ar.",
+    "O chefe tem certeza de que a meta será alcançada."
+   ],
+   "c": 2,
+   "x": "Teste prático: troque a oração por ISSO. Em “Convém que o contribuinte guarde os comprovantes”, temos “Isso convém”: a oração é o sujeito do verbo CONVIR (subordinada substantiva subjetiva), como em “Isso é provável”. Em A, “O auditor informou isso”: objeto direto. Em B, “necessita disso”: objeto indireto, pois o verbo NECESSITAR pede a preposição DE. Em D, “O receio era isso”: predicativo do sujeito, depois do verbo de ligação. Em E, “certeza disso”: complemento nominal, porque a preposição é pedida pelo substantivo CERTEZA, e não por um verbo.",
+   "f": "Sintaxe do período composto: classificação das orações subordinadas substantivas (subjetiva, objetiva direta, objetiva indireta, predicativa, completiva nominal)."
+  },
+  {
+   "id": "20261215-002",
+   "m": "ingl",
+   "r": "Gramática: discurso indireto (reported speech)",
+   "e": "Yesterday, a customs inspector said to an importer: “You must submit the original invoice by tomorrow.” Choose the alternative that correctly reports the inspector's statement.",
+   "a": [
+    "The inspector told the importer that he had to submit the original invoice by the following day.",
+    "The inspector said the importer that he had to submit the original invoice by the following day.",
+    "The inspector told to the importer that he must to submit the original invoice by the following day.",
+    "The inspector asked the importer whether he had to submit the original invoice by the following day.",
+    "The inspector told the importer that he has had submit the original invoice by the previous day."
+   ],
+   "c": 0,
+   "x": "No discurso indireto com verbo introdutor no passado, MUST (obrigação) passa normalmente a HAD TO, e TOMORROW passa a THE FOLLOWING DAY (ou THE NEXT DAY). Além disso, TELL pede a pessoa logo em seguida, sem TO (“told the importer”). B erra porque SAY não aceita a pessoa sem preposição: seria “said to the importer”. C tem dois erros: “told to” e “must to submit” (modal não é seguido de TO). D transforma a ordem em pergunta (“perguntou se ele tinha de...”), mudando o sentido. E traz forma verbal inexistente (“has had submit”) e troca “dia seguinte” por “dia anterior”.",
+   "f": "Gramática inglesa: reported speech (mudança de tempos verbais e de expressões de tempo) e regência de SAY e TELL."
+  },
+  {
+   "id": "20261215-003",
+   "m": "rlm",
+   "r": "Probabilidade: distribuição binomial",
+   "e": "Em certo conjunto de declarações, a probabilidade de uma declaração escolhida ao acaso conter erro de preenchimento é 1/3. Quatro declarações são escolhidas de modo independente, com a mesma probabilidade de erro. A probabilidade de que pelo menos duas delas contenham erro é igual a",
+   "a": [
+    "1/9.",
+    "8/27.",
+    "16/27.",
+    "65/81.",
+    "11/27."
+   ],
+   "c": 4,
+   "x": "O caminho mais curto é o complementar: P(pelo menos 2) = 1 − P(0) − P(1). P(0) = (2/3)^4 = 16/81. P(1) = 4 × (1/3) × (2/3)^3 = 32/81. Logo, 1 − 16/81 − 32/81 = 33/81 = 11/27. A alternativa B (8/27) é a probabilidade de EXATAMENTE duas: 6 × (1/9) × (4/9) = 24/81. A alternativa C (16/27 = 48/81) é a de NO MÁXIMO uma, ou seja, o próprio complementar. A alternativa D (65/81) é a de pelo menos UMA, e a A (1/9 = 9/81) é a de pelo menos TRÊS.",
+   "f": "Distribuição binomial: P(X = k) = C(n, k) · p^k · (1 − p)^(n − k), com n = 4 e p = 1/3; evento complementar."
+  },
+  {
+   "id": "20261215-004",
+   "m": "const",
+   "r": "Organização do Estado: competência legislativa concorrente (art. 24)",
+   "e": "Na falta de lei federal de normas gerais sobre determinada matéria de competência legislativa concorrente, o Estado Alfa editou lei disciplinando plenamente o tema para atender às suas peculiaridades. Anos depois, a União editou lei de normas gerais incompatível com apenas dois artigos da lei estadual. De acordo com a Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "A lei estadual foi integralmente revogada pela lei federal, que é hierarquicamente superior.",
+    "A lei estadual teve suspensa a eficácia dos dois artigos contrários à lei federal, permanecendo eficaz no restante.",
+    "A lei estadual era inválida desde a origem, pois o Estado dependia de lei complementar que o autorizasse a legislar.",
+    "A lei estadual continua integralmente eficaz, pois a norma especial do Estado prevalece sobre a norma geral da União.",
+    "A lei estadual teve suspensa a eficácia de todos os seus artigos, ainda que compatíveis com a lei federal."
+   ],
+   "c": 1,
+   "x": "Na competência concorrente, a União faz normas gerais e os Estados suplementam. Se não há lei federal, o Estado exerce competência legislativa plena (art. 24, § 3º). Vindo depois a lei federal de normas gerais, ela SUSPENDE A EFICÁCIA da lei estadual, e só no que lhe for contrário (§ 4º). Por isso a A erra: não há revogação, nem hierarquia entre lei federal e estadual; se a lei federal for revogada, os artigos suspensos voltam a produzir efeitos. A C confunde com a competência privativa da União, em que lei complementar pode autorizar os Estados (art. 22, parágrafo único). A E erra ao estender a suspensão à parte compatível, e a D ignora o § 4º.",
+   "f": "CF/1988, art. 24, §§ 1º a 4º (e art. 22, parágrafo único, para a distinção)."
+  },
+  {
+   "id": "20261215-005",
+   "m": "adm",
+   "r": "Lei 14.133/2021: sanções administrativas",
+   "e": "Durante a execução de um contrato com um órgão federal, a empresa Delta apresentou documentação falsa para receber pagamentos indevidos. No processo de responsabilização, a comissão discutiu as sanções cabíveis. De acordo com a Lei nº 14.133/2021, assinale a afirmativa correta.",
+   "a": [
+    "O impedimento de licitar e contratar alcança todos os entes federativos e tem prazo máximo de três anos.",
+    "A multa não pode ser aplicada em conjunto com o impedimento ou com a declaração de inidoneidade.",
+    "A advertência é cabível para qualquer infração, inclusive fraude, desde que o contratado seja primário.",
+    "A declaração de inidoneidade alcança a Administração direta e indireta de todos os entes federativos, por prazo de três a seis anos.",
+    "A aplicação de sanção administrativa afasta a obrigação de reparar integralmente o dano causado à Administração."
+   ],
+   "c": 3,
+   "x": "A declaração de inidoneidade é a sanção mais grave: vale para TODOS os entes federativos, pelo mínimo de 3 e máximo de 6 anos. O impedimento de licitar (A) também tem teto de 3 anos, mas só vale no âmbito do ente federativo que o aplicou; essa é a troca clássica de prova. A B erra porque a multa pode ser cumulada com advertência, impedimento ou inidoneidade. A C erra porque a advertência cabe apenas para a inexecução parcial do contrato, quando não se justificar pena mais grave. A E erra porque a sanção não exclui, em hipótese alguma, a reparação integral do dano.",
+   "f": "Lei nº 14.133/2021, art. 155 e art. 156, §§ 2º, 4º, 5º, 7º e 9º."
+  },
+  {
+   "id": "20261215-006",
+   "m": "eco",
+   "r": "Falhas de mercado: seleção adversa e risco moral",
+   "e": "Uma seguradora observou duas situações:\n\nI. Como não consegue distinguir bons e maus motoristas antes da venda, cobra de todos o mesmo preço médio, e os motoristas prudentes deixam de contratar o seguro.\n\nII. Depois de contratar a cobertura total, alguns clientes passam a estacionar em locais perigosos, pois a seguradora não observa seu comportamento.\n\nAs situações I e II ilustram, respectivamente,",
+   "a": [
+    "seleção adversa e risco moral.",
+    "risco moral e seleção adversa.",
+    "seleção adversa e externalidade positiva.",
+    "risco moral e efeito carona.",
+    "sinalização e seleção adversa."
+   ],
+   "c": 0,
+   "x": "As duas situações vêm da informação assimétrica; o que as separa é o MOMENTO. Na seleção adversa, há característica oculta ANTES do contrato: o preço médio é caro para o bom motorista, que sai do mercado, e sobram os de maior risco (situação I). No risco moral, há ação oculta DEPOIS do contrato: protegido, o segurado se descuida (situação II). A B inverte os conceitos. A C erra em II, pois não se trata de benefício gerado a terceiros. A D erra porque efeito carona é próprio de bens públicos, quando alguém usufrui sem pagar. A E erra porque sinalização seria o bom motorista provar sua qualidade, por exemplo mostrando histórico sem acidentes.",
+   "f": "Microeconomia: informação assimétrica (característica oculta antes do contrato e ação oculta depois do contrato)."
+  },
+  {
+   "id": "20261215-007",
+   "m": "agp",
+   "r": "Governo digital: Lei 14.129/2021",
+   "e": "Um órgão federal pretende oferecer por aplicativo todos os seus serviços ao público. Ao avaliar o projeto, Helena, gestora da área de atendimento, consultou a Lei nº 14.129/2021 (Lei do Governo Digital). Assinale a afirmativa correta de acordo com essa lei.",
+   "a": [
+    "Implantado o serviço digital, o órgão pode extinguir o atendimento presencial, que deixa de ser direito do cidadão.",
+    "A interoperabilidade entre órgãos autoriza o compartilhamento de dados pessoais sem observância da Lei Geral de Proteção de Dados.",
+    "A prestação digital deve usar tecnologias de amplo acesso, inclusive pela população de baixa renda, sem prejuízo do direito ao atendimento presencial.",
+    "O cidadão deve comprovar novamente, a cada serviço solicitado, os fatos que já tenham sido comprovados perante a Administração.",
+    "O autosserviço deve ser evitado, dando-se preferência ao atendimento digital intermediado por servidor."
+   ],
+   "c": 2,
+   "x": "A lei quer o digital como porta ampla de entrada, não como barreira: a prestação digital deve usar tecnologias de amplo acesso, inclusive para pessoas de baixa renda ou de áreas rurais e isoladas, e não elimina o direito ao atendimento presencial. Por isso a A está errada. A B erra porque a integração e a interoperabilidade devem respeitar a LGPD. A D contraria a diretriz que veda exigir prova de fato já comprovado pela apresentação de documento ou informação válida. A E inverte a regra: o acesso à prestação digital deve ocorrer, preferencialmente, por autosserviço.",
+   "f": "Lei nº 14.129/2021, art. 3º (princípios e diretrizes) e art. 14."
+  },
+  {
+   "id": "20261215-008",
+   "m": "dados",
+   "r": "IA generativa: parâmetro temperatura",
+   "e": "Uma equipe usa um modelo de linguagem (LLM) para classificar mensagens de contribuintes em categorias fixas. A mesma mensagem, enviada várias vezes com o mesmo prompt, tem recebido categorias diferentes. Para reduzir essa variação, a equipe decide ajustar a temperatura do modelo. Assinale a afirmativa correta.",
+   "a": [
+    "Deve-se aumentar a temperatura, pois valores altos fazem o modelo escolher sempre o token mais provável.",
+    "Deve-se aumentar a temperatura, pois isso amplia a quantidade de texto que o modelo consegue ler de uma vez.",
+    "Deve-se reduzir a temperatura, pois isso treina novamente o modelo com as mensagens da equipe.",
+    "Deve-se reduzir a temperatura, pois valores baixos garantem que a categoria indicada seja a correta.",
+    "Deve-se reduzir a temperatura, pois a escolha se concentra nos tokens mais prováveis, o que aumenta a consistência, mas não garante acerto."
+   ],
+   "c": 4,
+   "x": "A temperatura controla o grau de aleatoriedade na escolha do próximo token. Baixa: a escolha se concentra nos tokens mais prováveis e as respostas ficam mais estáveis, o que serve para classificar e extrair dados. Alta: tokens menos prováveis ganham chance e o texto fica mais variado, útil para gerar ideias. A A inverte esse efeito. A B confunde temperatura com janela de contexto. A C confunde com ajuste fino (fine-tuning): mudar a temperatura não altera os pesos do modelo. A D é a pegadinha: ser consistente não é ser correto; o modelo pode repetir o mesmo erro sempre, e por isso a revisão humana continua necessária.",
+   "f": "Fundamentos de modelos de linguagem: amostragem de tokens e temperatura; distinção de janela de contexto e ajuste fino."
+  },
+  {
+   "id": "20261215-009",
+   "m": "cont",
+   "r": "Instrumentos financeiros (CPC 48): valor justo por ORA",
+   "e": "Em 01/01/X1, a Cia. Ômega adquiriu um título de dívida por R$ 100.000, sem custos de transação. Os fluxos de caixa do título são apenas pagamentos de principal e juros, e o modelo de negócios da companhia é tanto receber os fluxos contratuais quanto vender os títulos. A taxa efetiva é de 10% ao ano, não houve recebimentos em X1 e, em 31/12/X1, o valor justo do título era de R$ 113.000. Desconsidere tributos, perdas de crédito esperadas e a opção de designação ao valor justo por meio do resultado. Em X1, a companhia reconheceu",
+   "a": [
+    "R$ 13.000 no resultado e nada em outros resultados abrangentes.",
+    "R$ 10.000 no resultado e R$ 3.000 em outros resultados abrangentes.",
+    "R$ 10.000 no resultado e nada em outros resultados abrangentes.",
+    "R$ 3.000 no resultado e R$ 10.000 em outros resultados abrangentes.",
+    "Nada no resultado e R$ 13.000 em outros resultados abrangentes."
+   ],
+   "c": 1,
+   "x": "Primeiro, classifique: fluxos só de principal e juros + modelo de negócios de receber E vender = valor justo por meio de outros resultados abrangentes (VJORA). Nessa categoria, os juros pela taxa efetiva vão para o resultado: 100.000 × 10% = 10.000. O custo amortizado passa a 110.000, e a diferença até o valor justo (113.000 − 110.000 = 3.000) vai para ORA. A A seria o tratamento do valor justo por meio do resultado. A C seria o do custo amortizado, próprio do modelo de apenas receber os fluxos. A D troca os destinos, e a E esquece que os juros de título de dívida são receita do período.",
+   "f": "CPC 48 (Instrumentos Financeiros): classificação de ativos financeiros e mensuração ao valor justo por meio de outros resultados abrangentes."
+  },
+  {
+   "id": "20261215-010",
+   "m": "aud",
+   "r": "Documentação de auditoria (NBC TA 230)",
+   "e": "Concluída a auditoria das demonstrações contábeis de uma companhia e emitido o relatório, a equipe passou a organizar os papéis de trabalho no arquivo final. De acordo com a NBC TA 230, assinale a afirmativa correta.",
+   "a": [
+    "A documentação de auditoria pertence à entidade auditada, que pode exigir sua entrega após a emissão do relatório.",
+    "A montagem do arquivo final é o momento adequado para executar novos procedimentos e chegar a novas conclusões.",
+    "O auditor deve incluir no arquivo final todas as versões superadas de papéis de trabalho e de demonstrações contábeis.",
+    "Concluída a montagem do arquivo final, o auditor não deve apagar nem descartar documentação antes do fim do período de retenção.",
+    "Explicações verbais do auditor são suficientes, por si sós, para suportar o trabalho executado e as conclusões obtidas."
+   ],
+   "c": 3,
+   "x": "Depois de montado o arquivo final, nada pode ser apagado ou descartado até terminar o período de retenção, que a norma indica ser, em geral, de pelo menos cinco anos a partir da data do relatório. A A erra porque a documentação é de propriedade do auditor. A B erra porque a montagem, normalmente feita em até 60 dias após a data do relatório, é um processo administrativo, sem novos procedimentos nem novas conclusões. A C erra porque rascunhos e versões superadas não precisam ser incluídos. A E erra porque explicações verbais servem apenas para esclarecer o que já está documentado; sozinhas não são suporte adequado.",
+   "f": "NBC TA 230 (Documentação de Auditoria), requisitos sobre a montagem do arquivo final e material de aplicação; NBC PA 01, quanto à retenção e à propriedade."
+  },
+  {
+   "id": "20261215-011",
+   "m": "trib",
+   "r": "Obrigação tributária: solidariedade (arts. 124 e 125 do CTN)",
+   "e": "Ana, Bruno e Carla são coproprietários de um imóvel e devedores solidários de R$ 90.000 de imposto, cabendo a cada um, internamente, um terço da dívida. Uma lei concedeu remissão em caráter pessoal, e somente Ana preencheu os requisitos. Não havendo outra disposição em lei, assinale a afirmativa correta de acordo com o CTN.",
+   "a": [
+    "A remissão concedida a Ana extingue a dívida também para Bruno e Carla.",
+    "Bruno e Carla continuam solidariamente obrigados pelo saldo de R$ 60.000.",
+    "Bruno e Carla continuam solidariamente obrigados pelos R$ 90.000 originais.",
+    "Bruno e Carla passam a dever, cada um, apenas R$ 30.000, e o Fisco não pode cobrar o saldo de um só.",
+    "A interrupção da prescrição contra Bruno, quanto ao saldo, não prejudica Carla."
+   ],
+   "c": 1,
+   "x": "A isenção ou remissão, em regra, exonera todos os obrigados. A exceção é a concedida PESSOALMENTE a um deles: nesse caso, a solidariedade continua para os demais, pelo saldo. Saldo: 90.000 − 30.000 (parte de Ana) = 60.000, que o Fisco pode cobrar inteiro de Bruno ou de Carla. A A aplica a regra geral e esquece a exceção. A C ignora o abatimento da parte remitida. A D erra porque a solidariedade tributária não comporta benefício de ordem, nem divide a cobrança. A E erra porque a interrupção da prescrição contra um dos obrigados favorece ou prejudica os demais.",
+   "f": "CTN, art. 124, I e parágrafo único, e art. 125, I a III."
+  },
+  {
+   "id": "20261215-012",
+   "m": "prev",
+   "r": "Benefícios: pensão por morte (duração da cota do cônjuge)",
+   "e": "Laura, empregada e segurada do Regime Geral de Previdência Social, morreu em um acidente de trânsito fora do trabalho. Ela tinha 10 contribuições mensais e era casada havia 14 meses com Paulo, de 50 anos, que não é inválido nem tem deficiência. Não há indício de fraude no casamento. De acordo com a Lei nº 8.213/1991, Paulo",
+   "a": [
+    "não tem direito à pensão por morte, pois Laura não cumpriu a carência de 18 contribuições.",
+    "tem direito à pensão por morte apenas por quatro meses, pois o casamento durou menos de dois anos.",
+    "tem direito à pensão por morte apenas por quatro meses, pois o acidente não foi de trabalho.",
+    "tem direito à pensão por morte por vinte anos, prazo aplicável ao cônjuge de 50 anos.",
+    "tem direito à pensão por morte vitalícia, em razão da causa do óbito e da idade dele."
+   ],
+   "c": 4,
+   "x": "Em regra, se o segurado morre com menos de 18 contribuições ou com menos de 2 anos de casamento, o cônjuge recebe só 4 meses de pensão. Há exceção: se a morte decorre de acidente de QUALQUER NATUREZA ou de doença profissional ou do trabalho, aplicam-se os prazos por idade sem essas duas exigências. Com 50 anos, Paulo está na última faixa de idade, a da pensão vitalícia. A A erra porque a pensão por morte independe de carência; as 18 contribuições só influenciam a duração. A B esquece a exceção do acidente. A C erra porque a lei não exige acidente de trabalho. A D erra porque o prazo de 20 anos é de faixa etária anterior.",
+   "f": "Lei nº 8.213/1991, art. 26, I; art. 74; art. 77, § 2º, V, “b” e “c”, e § 2º-A."
+  },
+  {
+   "id": "20261215-013",
+   "m": "legt",
+   "r": "Reforma Tributária: devolução personalizada (cashback)",
+   "e": "Considere que, com os novos tributos já em cobrança, uma família inscrita no CadÚnico que cumpre todos os requisitos da devolução personalizada (cashback) tenha suportado, em um mês:\n\n• na conta de energia elétrica: R$ 20,00 de CBS e R$ 30,00 de IBS;\n• na compra de roupas: R$ 10,00 de CBS e R$ 20,00 de IBS.\n\nConsidere apenas os percentuais de devolução fixados na Lei Complementar nº 214/2025, sem aumento por lei específica dos entes. O valor total a ser devolvido à família é de",
+   "a": [
+    "R$ 32,00.",
+    "R$ 16,00.",
+    "R$ 26,00.",
+    "R$ 40,00.",
+    "R$ 56,00."
+   ],
+   "c": 0,
+   "x": "A LC 214/2025 fixa dois grupos. Em energia elétrica, água, esgoto, gás canalizado, telecomunicações e botijão de gás de até 13 kg, devolvem-se 100% da CBS e 20% do IBS. Nos demais casos, 20% da CBS e 20% do IBS. Energia: 20,00 + 20% de 30,00 = 26,00. Roupas: 20% de 10,00 + 20% de 20,00 = 6,00. Total: R$ 32,00. A B (16,00) aplica 20% a tudo. A C (26,00) considera só a energia e esquece as roupas. A D (40,00) devolve 100% da CBS também nas roupas. A E (56,00) devolve 100% também do IBS da energia. A devolução se destina a famílias do CadÚnico com renda mensal por pessoa de até meio salário mínimo.",
+   "f": "Lei Complementar nº 214/2025, arts. 112, 113 e 118; CF/1988, art. 156-A, § 5º, VIII, e art. 195, § 18."
+  },
+  {
+   "id": "20261215-014",
+   "m": "ci",
+   "r": "GATT: acordos regionais e a exceção do art. XXIV",
+   "e": "Quatro membros da OMC firmaram acordo para eliminar, entre si, os direitos aduaneiros e as demais restrições sobre substancialmente todo o comércio de produtos originários de seus territórios, formando uma zona de livre-comércio. À luz do art. XXIV do GATT, assinale a afirmativa correta.",
+   "a": [
+    "O acordo viola o GATT, pois a cláusula da nação mais favorecida não admite nenhuma exceção para blocos regionais.",
+    "O acordo é admitido, mas as reduções tarifárias devem ser estendidas imediatamente a todos os membros da OMC.",
+    "O acordo só é admitido se os quatro países adotarem uma tarifa externa comum em relação a terceiros.",
+    "O acordo é admitido, e cada país conserva sua própria tarifa perante terceiros, que não deve ser mais elevada do que antes da formação da zona.",
+    "O acordo só é admitido se todos os participantes forem países em desenvolvimento."
+   ],
+   "c": 3,
+   "x": "O art. XXIV do GATT é uma exceção à cláusula da nação mais favorecida: permite zonas de livre-comércio e uniões aduaneiras, desde que se liberalize substancialmente todo o comércio interno e não se elevem barreiras contra terceiros. Na zona de livre-comércio, cada país mantém sua própria tarifa externa, e por isso as regras de origem são tão importantes. A A nega a exceção. A B anularia o sentido do bloco, já que a preferência fica entre os participantes. A C descreve a união aduaneira, que tem tarifa externa comum. A E confunde com a Cláusula de Habilitação, específica para países em desenvolvimento; o art. XXIV vale para qualquer membro.",
+   "f": "GATT 1994, art. I e art. XXIV, §§ 5º e 8º; Cláusula de Habilitação (decisão de 1979), para a distinção."
+  },
+  {
+   "id": "20261215-015",
+   "m": "adu",
+   "r": "Despacho de importação: abandono de mercadoria",
+   "e": "Uma mercadoria importada por uma empresa foi descarregada em recinto alfandegado de zona primária. Passados 100 dias da descarga, o despacho de importação ainda não havia sido iniciado, sem interrupção nem suspensão do prazo. A pena de perdimento não foi aplicada. De acordo com a legislação aduaneira, assinale a afirmativa correta.",
+   "a": [
+    "A mercadoria ainda não é considerada abandonada, pois o prazo em zona primária é de 120 dias da descarga.",
+    "A mercadoria é considerada abandonada e passa automaticamente à propriedade da União, sem necessidade de processo.",
+    "A mercadoria é considerada abandonada, mas o importador ainda pode iniciar o despacho, pagando os tributos com acréscimos e as despesas de permanência.",
+    "A mercadoria é considerada abandonada, e o importador só pode reavê-la adquirindo-a em leilão.",
+    "A mercadoria é considerada abandonada, mas o importador pode iniciar o despacho sem acréscimos, pois não houve dano ao erário."
+   ],
+   "c": 2,
+   "x": "Em zona primária, considera-se abandonada a mercadoria que fica 90 dias da descarga sem início do despacho. O abandono é infração de dano ao erário, sujeita a perdimento, mas há uma saída: ANTES de aplicada a pena, o importador pode iniciar o despacho, cumprindo as formalidades e pagando os tributos com juros e multa de mora, além das despesas de permanência no recinto. A A erra o prazo. A B erra porque o perdimento não é automático: depende de processo administrativo, com direito de defesa. A D ignora essa possibilidade de regularização. A E erra duas vezes: há acréscimos legais e a lei trata o abandono como dano ao erário.",
+   "f": "Decreto-Lei nº 1.455/1976, art. 23, II; Lei nº 9.779/1999, art. 18; Decreto nº 6.759/2009 (Regulamento Aduaneiro), arts. 642 e 643."
+  }
+ ]
+}

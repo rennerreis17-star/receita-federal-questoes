@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-17",
+ "titulo": "Questões do dia 17/12/2026",
+ "questoes": [
+  {
+   "id": "20261217-001",
+   "m": "port",
+   "r": "Sintaxe: complemento nominal e adjunto adnominal",
+   "e": "Em todas as frases abaixo, o termo entre aspas é introduzido pela preposição “de” e se liga a um substantivo. Assinale a opção em que esse termo exerce a função de complemento nominal.",
+   "a": [
+    "A decisão “do auditor” surpreendeu toda a equipe.",
+    "As gavetas “de metal” foram trocadas na semana passada.",
+    "A cobrança “do imposto” começou no mês de março.",
+    "O atraso “dos contribuintes” gerou a aplicação de multas.",
+    "A chegada “dos novos servidores” animou a repartição."
+   ],
+   "c": 2,
+   "x": "O teste decisivo, quando o substantivo indica ação, é perguntar se o termo com “de” pratica ou sofre essa ação. Se sofre (paciente), é complemento nominal; se pratica (agente), é adjunto adnominal. Na C, o imposto não cobra: ele É cobrado, portanto é paciente e complemento nominal. Na A, o auditor decide; na D, os contribuintes atrasam; na E, os servidores chegam: todos são agentes, logo adjuntos adnominais. Na B, “de metal” indica a matéria de um substantivo concreto (gavetas), e termo ligado a substantivo concreto é adjunto adnominal.",
+   "f": "Sintaxe dos termos da oração: complemento nominal (valor passivo, ligado a nome de sentido transitivo) e adjunto adnominal (valor ativo, de posse, de matéria etc.)."
+  },
+  {
+   "id": "20261217-002",
+   "m": "ingl",
+   "r": "Gramática: inversão após advérbios negativos",
+   "e": "Read the text: “Last year, the tax agency replaced long letters with a short phone message explaining the new deadline. The results were impressive. Rarely __________ so quickly to a change in the rules.” Choose the option that correctly completes the last sentence.",
+   "a": [
+    "taxpayers had responded",
+    "taxpayers did respond",
+    "responded taxpayers",
+    "had taxpayers respond",
+    "had taxpayers responded"
+   ],
+   "c": 4,
+   "x": "Quando um advérbio de sentido negativo ou restritivo (rarely, seldom, never, hardly, not only) abre a frase, o inglês exige INVERSÃO: auxiliar + sujeito + verbo principal, como em uma pergunta. Por isso: “Rarely had taxpayers responded so quickly” (raramente os contribuintes tinham respondido tão rápido). A A e a B mantêm a ordem sujeito + auxiliar, que só caberia com “rarely” no meio da frase. A C inverte o verbo principal sem auxiliar, construção que o inglês moderno não aceita nesse caso. A D inverte certo, mas usa a forma base: depois de “had”, no past perfect, vem o particípio “responded”.",
+   "f": "Gramática inglesa: negative inversion (advérbio negativo ou restritivo inicial + auxiliar + sujeito + verbo principal); past perfect (had + particípio)."
+  },
+  {
+   "id": "20261217-003",
+   "m": "rlm",
+   "r": "Estatística: média e variância em transformações lineares",
+   "e": "A pontuação X dos candidatos em um treinamento interno tem média 40 e variância 25. Para compor a nota final, a comissão criou a variável Y = 3X − 10. A média e a variância de Y são, respectivamente,",
+   "a": [
+    "110 e 75.",
+    "110 e 225.",
+    "120 e 225.",
+    "110 e 215.",
+    "110 e 65."
+   ],
+   "c": 1,
+   "x": "Regra: se Y = aX + b, a média segue a mesma fórmula, e a variância só sente o multiplicador, elevado ao QUADRADO. Média: 3 × 40 − 10 = 110. Variância: 3² × 25 = 225. Somar ou subtrair constante desloca todos os dados juntos e não altera a dispersão. A A multiplica a variância por 3 e esquece o quadrado. A C esquece de subtrair 10 da média. A D eleva ao quadrado, mas desconta 10 da variância. A E comete os dois erros: 3 × 25 − 10 = 65. Conferindo pelo desvio padrão: 3 × 5 = 15, e 15² = 225.",
+   "f": "Propriedades da média e da variância: E(aX + b) = a·E(X) + b; Var(aX + b) = a²·Var(X)."
+  },
+  {
+   "id": "20261217-004",
+   "m": "const",
+   "r": "Poder Legislativo: poderes das CPIs (art. 58, § 3º)",
+   "e": "O Senado Federal instalou comissão parlamentar de inquérito (CPI) para apurar, por prazo certo, fraudes em determinado programa de incentivos fiscais. À luz da Constituição Federal e da jurisprudência do Supremo Tribunal Federal, a CPI pode, por autoridade própria,",
+   "a": [
+    "determinar a interceptação das conversas telefônicas dos investigados, desde que fundamente a medida.",
+    "decretar a prisão temporária de investigado que ameace destruir documentos.",
+    "decretar a indisponibilidade dos bens dos investigados, para garantir o ressarcimento ao erário.",
+    "determinar, em decisão fundamentada, a quebra dos sigilos bancário e fiscal dos investigados.",
+    "ajuizar ação penal contra os responsáveis, com base no relatório final aprovado."
+   ],
+   "c": 3,
+   "x": "A CPI tem poderes de INVESTIGAÇÃO próprios das autoridades judiciais, mas não invade o que a Constituição reservou ao juiz. Ela pode quebrar sigilo bancário, fiscal e de registros telefônicos (quem ligou, quando, por quanto tempo), por decisão fundamentada e colegiada: D correta. A A é a pegadinha clássica: ouvir o CONTEÚDO das conversas é interceptação e exige ordem judicial (art. 5º, XII). A B erra porque prisão depende de juiz, salvo flagrante (art. 5º, LXI). A C erra porque a CPI não tem poder geral de cautela sobre bens. A E erra porque a CPI não acusa: envia as conclusões ao Ministério Público, se for o caso.",
+   "f": "CF/1988, arts. 5º, XII e LXI, e 58, § 3º; LC nº 105/2001, art. 4º, § 1º; jurisprudência do STF (MS 23.452)."
+  },
+  {
+   "id": "20261217-005",
+   "m": "adm",
+   "r": "Atos administrativos: formas de extinção",
+   "e": "Carla obteve, de forma regular, licença para manter um estabelecimento comercial, sujeita à manutenção de determinadas condições de segurança. Dois anos depois, sem qualquer mudança na legislação, a fiscalização verificou que ela havia deixado de cumprir essas condições. Assegurados o contraditório e a ampla defesa, a Administração extinguiu a licença. Essa forma de extinção do ato administrativo denomina-se",
+   "a": [
+    "cassação.",
+    "caducidade.",
+    "anulação.",
+    "revogação.",
+    "contraposição."
+   ],
+   "c": 0,
+   "x": "Pergunte sempre: QUEM ou O QUE causou o fim do ato? Se foi o próprio beneficiário, que descumpriu as condições para manter o direito, é CASSAÇÃO (letra A). A caducidade (B) ocorre quando uma lei nova torna inadmissível a situação antes permitida, e o enunciado diz que a lei não mudou. A anulação (C) exige ilegalidade na origem, mas a licença nasceu regular. A revogação (D) retira ato válido por conveniência e oportunidade, e a licença, por ser vinculada, em regra nem a admite. A contraposição (E) surge quando um novo ato, de efeitos opostos, derruba o anterior, como a exoneração em relação à nomeação.",
+   "f": "Doutrina sobre extinção dos atos administrativos (cassação, caducidade, anulação, revogação e contraposição); Súmula 473 do STF; CF/1988, art. 5º, LV."
+  },
+  {
+   "id": "20261217-006",
+   "m": "eco",
+   "r": "Contas nacionais: PIB nominal, PIB real e deflator",
+   "e": "Uma economia produz apenas dois bens finais, A e B. No ano 1 (ano-base), foram produzidas 100 unidades de A, ao preço de R$ 10, e 50 unidades de B, ao preço de R$ 20. No ano 2, foram produzidas 110 unidades de A, ao preço de R$ 12, e 60 unidades de B, ao preço de R$ 24. Do ano 1 para o ano 2, o crescimento do PIB real e a variação do deflator do PIB foram, respectivamente, de",
+   "a": [
+    "38% e 20%.",
+    "20% e 15%.",
+    "15% e 23%.",
+    "10% e 20%.",
+    "15% e 20%."
+   ],
+   "c": 4,
+   "x": "PIB real usa quantidades do ano 2 com preços do ano-BASE. Ano 1: 100 × 10 + 50 × 20 = 2.000. PIB real do ano 2: 110 × 10 + 60 × 20 = 2.300, alta de 15%. PIB nominal do ano 2: 110 × 12 + 60 × 24 = 1.320 + 1.440 = 2.760. Deflator: 2.760 ÷ 2.300 = 1,20, alta de 20%. Letra E. A A informa 38%, que é o crescimento NOMINAL. A B inverte as duas respostas. A C subtrai 38 − 15 = 23, mas a relação é de produto: 1,15 × 1,20 = 1,38. A D considera só o crescimento da quantidade do bem A.",
+   "f": "Contas nacionais: deflator do PIB = (PIB nominal ÷ PIB real) × 100; (1 + variação nominal) = (1 + variação real) × (1 + variação do deflator)."
+  },
+  {
+   "id": "20261217-007",
+   "m": "agp",
+   "r": "Motivação: teoria da expectativa de Vroom",
+   "e": "Renato, servidor de um órgão público, valoriza muito a vaga em um curso no exterior oferecida como prêmio por desempenho. Ele também está seguro de que, se se esforçar, cumprirá as metas. Apesar disso, está desmotivado, pois observou que, nos últimos anos, as vagas foram dadas a colegas que não bateram as metas. Segundo a teoria da expectativa de Victor Vroom, o elemento comprometido nesse caso é a",
+   "a": [
+    "valência, pois o prêmio não tem valor para Renato.",
+    "expectância, pois Renato não acredita que seu esforço produza o desempenho exigido.",
+    "instrumentalidade, pois Renato não acredita que o desempenho leve à recompensa.",
+    "necessidade de autorrealização, pois as necessidades básicas de Renato não foram atendidas.",
+    "equidade interna, que Vroom define como o produto entre esforço e recompensa."
+   ],
+   "c": 2,
+   "x": "Para Vroom, a motivação é o PRODUTO de três crenças; se uma é zero, tudo zera. Expectância: meu esforço gera desempenho? Instrumentalidade: meu desempenho gera a recompensa? Valência: eu quero essa recompensa? Renato quer o curso (valência alta) e confia que bate a meta (expectância alta), mas não crê que bater a meta garanta a vaga: falta instrumentalidade, letra C. A A e a B contrariam dados expressos do enunciado. A D usa a hierarquia de Maslow, outra teoria. A E mistura a teoria da equidade, de Adams, que trata da comparação com os outros, e atribui a Vroom um conceito que não é dele.",
+   "f": "Teoria da expectativa (Victor Vroom): força motivacional = expectância × instrumentalidade × valência."
+  },
+  {
+   "id": "20261217-008",
+   "m": "dados",
+   "r": "Análise de dados: correlação, causalidade e variável de confusão",
+   "e": "Um painel gerencial mostra forte correlação positiva entre o número de servidores de cada unidade de atendimento e o número de reclamações recebidas. Com base nisso, um gestor propõe reduzir as equipes para diminuir as reclamações. Assinale a opção que apresenta a análise mais adequada da proposta.",
+   "a": [
+    "A proposta é correta, pois uma correlação forte basta para provar que o número de servidores causa as reclamações.",
+    "A proposta não se sustenta, pois o volume de atendimentos pode explicar o crescimento das duas variáveis; convém comparar reclamações por atendimento realizado.",
+    "A proposta é incorreta, pois a correlação positiva indica que, quando uma variável aumenta, a outra diminui.",
+    "A proposta seria correta se a correlação fosse calculada com mais unidades, pois amostras grandes transformam correlação em causalidade.",
+    "A proposta é incorreta, pois a existência de correlação prova que não há relação causal entre as variáveis."
+   ],
+   "c": 1,
+   "x": "Correlação diz que duas variáveis andam juntas, não que uma causa a outra. Aqui há uma provável variável de CONFUSÃO: unidades com mais público têm mais servidores e, também, mais reclamações. O remédio é comparar taxas (reclamações por atendimento), como diz a B. Cortar equipes poderia até piorar o serviço. A A cai no erro clássico de tratar correlação como prova de causa. A C descreve a correlação NEGATIVA. A D erra porque amostra maior reduz a incerteza da estimativa, mas não elimina a confusão. A E vai ao extremo oposto: a correlação não prova a causa, mas também não a exclui.",
+   "f": "Estatística aplicada à análise de dados: distinção entre correlação e causalidade; variável de confusão; normalização de indicadores por taxa."
+  },
+  {
+   "id": "20261217-009",
+   "m": "cont",
+   "r": "Mudança de estimativa contábil (CPC 23)",
+   "e": "Uma companhia adquiriu um equipamento por R$ 500 mil, com valor residual de R$ 100 mil e vida útil de 10 anos, depreciado pelo método linear. Ao fim do quarto ano, o valor contábil era de R$ 340 mil. No início do quinto ano, com base em novas informações, a companhia revisou a vida útil remanescente para 4 anos e o valor residual para R$ 60 mil. Não houve erro nas estimativas anteriores nem perda por redução ao valor recuperável. A depreciação do quinto ano e o tratamento dos anos anteriores são, respectivamente,",
+   "a": [
+    "R$ 70 mil, sem ajuste da depreciação dos anos anteriores.",
+    "R$ 85 mil, sem ajuste da depreciação dos anos anteriores.",
+    "R$ 60 mil, sem ajuste da depreciação dos anos anteriores.",
+    "R$ 40 mil, com a nova estimativa aplicada somente ao fim da vida útil.",
+    "R$ 55 mil, com ajuste retrospectivo em lucros acumulados."
+   ],
+   "c": 0,
+   "x": "Rever vida útil e valor residual é mudança de ESTIMATIVA: aplica-se dali para a frente (prospectiva), sem mexer no passado. Parte-se do valor contábil: depreciação até então = (500 − 100) ÷ 10 = 40 por ano, ou 160 em 4 anos; saldo de 340. Nova quota: (340 − 60) ÷ 4 = 70 mil, letra A. A B esquece o residual (340 ÷ 4 = 85). A C mantém o residual antigo: (340 − 100) ÷ 4 = 60. A D conserva a quota velha e ignora a revisão. A E refaz tudo desde o início, (500 − 60) ÷ 8 = 55, com ajuste retrospectivo, que serve para correção de ERRO ou, em regra, mudança de política contábil.",
+   "f": "CPC 23, Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (aplicação prospectiva da mudança de estimativa); CPC 27, revisão do valor residual e da vida útil."
+  },
+  {
+   "id": "20261217-010",
+   "m": "aud",
+   "r": "Utilização do trabalho da auditoria interna (NBC TA 610)",
+   "e": "Durante a auditoria das demonstrações contábeis de uma companhia que mantém função de auditoria interna, o auditor independente avalia se pode utilizar o trabalho dessa função como evidência. De acordo com a NBC TA 610, assinale a afirmativa correta.",
+   "a": [
+    "Como a auditoria interna pode alcançar o mesmo grau de independência do auditor externo, a responsabilidade pela opinião é compartilhada.",
+    "A existência de auditoria interna na entidade obriga o auditor independente a utilizar seu trabalho, para evitar duplicidade de testes.",
+    "Quanto maior o risco de distorção relevante avaliado em uma área, maior deve ser o uso do trabalho da auditoria interna nessa área.",
+    "O auditor independente não deve utilizar o trabalho da auditoria interna se ela não aplicar abordagem sistemática e disciplinada, incluindo controle de qualidade.",
+    "Se os auditores internos forem tecnicamente competentes, o auditor independente fica dispensado de avaliar a objetividade deles."
+   ],
+   "c": 3,
+   "x": "Antes de usar o trabalho da auditoria interna, o auditor avalia três pontos CUMULATIVOS: objetividade (apoiada na posição hierárquica), competência e abordagem sistemática e disciplinada, com controle de qualidade. Se faltar um deles, não usa: D correta e E errada. A A erra porque o auditor interno integra a entidade e não tem a independência exigida do externo, que responde sozinho pela opinião. A B erra porque a norma não obriga a usar esse trabalho. A C inverte a lógica: quanto maior o risco ou o julgamento envolvido, MENOS se usa o trabalho interno e mais o auditor faz diretamente.",
+   "f": "NBC TA 610: responsabilidade do auditor independente (item 11) e avaliação da função de auditoria interna (itens 15, 16 e 18)."
+  },
+  {
+   "id": "20261217-011",
+   "m": "trib",
+   "r": "Espécies tributárias: taxas",
+   "e": "Para reforçar o caixa, um Município estuda instituir taxas. Considerando a Constituição Federal e as súmulas vinculantes do Supremo Tribunal Federal, é constitucional a taxa municipal",
+   "a": [
+    "cobrada pelo serviço de iluminação das ruas e praças do bairro onde fica o imóvel.",
+    "cobrada pela coleta domiciliar de lixo, com a área do imóvel como um dos elementos do cálculo.",
+    "cobrada pela limpeza e conservação de logradouros públicos.",
+    "cobrada pela coleta domiciliar de lixo, calculada sobre o valor venal do imóvel, em base idêntica à do IPTU.",
+    "cobrada pelo patrulhamento preventivo das ruas, realizado pela guarda municipal."
+   ],
+   "c": 1,
+   "x": "Taxa de serviço exige serviço ESPECÍFICO e DIVISÍVEL: dá para saber quem usa e quanto. A coleta domiciliar de lixo atende a isso (SV 19), e a taxa pode usar um ou mais elementos da base de um imposto, como a área do imóvel, se não houver identidade integral entre as bases (SV 29): B correta. A A cai na SV 41: iluminação pública não pode ser remunerada por taxa, e sim pela contribuição do art. 149-A da CF. A C e a E tratam de serviços prestados a toda a coletividade, indivisíveis. A D acerta o serviço, mas copia por inteiro a base do IPTU, o que o art. 145, § 2º, da CF proíbe.",
+   "f": "CF/1988, arts. 145, II e § 2º, e 149-A; CTN, arts. 77 e 79; Súmulas Vinculantes 19, 29 e 41 do STF."
+  },
+  {
+   "id": "20261217-012",
+   "m": "prev",
+   "r": "Benefícios: auxílio-reclusão",
+   "e": "Jonas, segurado empregado do Regime Geral de Previdência Social, foi recolhido à prisão. Ele não recebe remuneração da empresa nem outro benefício previdenciário, e sua esposa, Lúcia, pretende requerer o auxílio-reclusão. De acordo com a Lei nº 8.213/1991, o benefício",
+   "a": [
+    "é devido ao próprio Jonas, que pode autorizar Lúcia a recebê-lo em seu nome.",
+    "é devido também se Jonas cumprir pena em regime semiaberto, desde que mantida a condição de segurado.",
+    "independe de carência, tal como ocorre com a pensão por morte.",
+    "é devido qualquer que seja a renda de Jonas, pois o requisito de baixa renda se aplica à renda de Lúcia.",
+    "depende de recolhimento em regime fechado, de carência de vinte e quatro contribuições mensais e da condição de segurado de baixa renda."
+   ],
+   "c": 4,
+   "x": "Desde a Lei 13.846/2019, o auxílio-reclusão ficou mais restrito. Três requisitos caem muito em prova: regime FECHADO, carência de 24 contribuições mensais e baixa renda do SEGURADO preso. A E reúne os três. A A erra o titular: o benefício é dos dependentes, não do preso. A B repete a regra antiga, que admitia o semiaberto. A C engana pela semelhança: o benefício segue as condições da pensão por morte, mas a pensão dispensa carência e o auxílio-reclusão não. A D inverte a renda: conta a do segurado, apurada pela média dos salários de contribuição dos 12 meses anteriores à prisão, e não a da dependente.",
+   "f": "CF/1988, art. 201, IV; Lei nº 8.213/1991, arts. 25, IV, 26, I, e 80, caput e §§ 3º e 4º, com as alterações da Lei nº 13.846/2019."
+  },
+  {
+   "id": "20261217-013",
+   "m": "legt",
+   "r": "IRPF: isenção por doença grave",
+   "e": "Helena, aposentada, recebeu diagnóstico médico de neoplasia maligna depois de se aposentar. O tratamento teve êxito e hoje ela não apresenta sintomas. Além dos proventos de aposentadoria, recebe honorários como consultora autônoma. Com base na Lei nº 7.713/1988 e na jurisprudência do STF e do STJ sobre a isenção do imposto de renda por doença grave, assinale a afirmativa correta.",
+   "a": [
+    "A isenção alcança os proventos de aposentadoria, e não se exige de Helena prova de que os sintomas sejam atuais.",
+    "A isenção alcança os proventos e também os honorários, pois é concedida em razão da pessoa doente.",
+    "A isenção cessa com o controle da doença, e Helena deve voltar a tributar os proventos.",
+    "A isenção não se aplica, pois a lei exige que a doença tenha sido contraída antes da aposentadoria.",
+    "A isenção só pode ser reconhecida em juízo se houver laudo emitido por serviço médico oficial."
+   ],
+   "c": 0,
+   "x": "Duas chaves resolvem a questão: a isenção recai sobre PROVENTOS de aposentadoria (não sobre renda do trabalho) e não depende de sintomas atuais. A Súmula 627 do STJ dispensa prova da contemporaneidade dos sintomas ou da recidiva: A correta e C errada. A B erra porque honorários são renda de quem está em atividade, e o STF, na ADI 6.025, manteve a isenção restrita aos inativos. A D contraria a lei, que concede a isenção mesmo se a doença surgir depois da aposentadoria. A E esbarra na Súmula 598 do STJ: em juízo, o laudo oficial é dispensável se outras provas demonstrarem a doença.",
+   "f": "Lei nº 7.713/1988, art. 6º, XIV; Súmulas 598 e 627 do STJ; STF, ADI 6.025."
+  },
+  {
+   "id": "20261217-014",
+   "m": "ci",
+   "r": "Teorias do comércio: economias de escala e comércio intraindústria",
+   "e": "Dois países vizinhos têm dotações de fatores, tecnologias e níveis de renda muito parecidos. Ainda assim, mantêm intenso comércio bilateral de automóveis: cada um exporta alguns modelos ao outro e dele importa modelos diferentes. A explicação mais adequada para esse padrão de comércio é dada",
+   "a": [
+    "pela teoria das vantagens absolutas, pois cada país produz automóveis com menos trabalho que o outro.",
+    "pelo modelo de Heckscher-Ohlin, pois a semelhança das dotações de fatores estimula a troca entre os países.",
+    "pela nova teoria do comércio, com base em economias de escala e diferenciação de produtos.",
+    "pela teoria do ciclo de vida do produto, pois a produção já migrou para países de baixa renda.",
+    "pelo teorema de Stolper-Samuelson, que explica quais variedades de um mesmo produto cada país exporta."
+   ],
+   "c": 2,
+   "x": "Trocar carro por carro é comércio INTRAINDÚSTRIA. A nova teoria do comércio o explica assim: com economias de escala, vale a pena cada país produzir poucas variedades em grande volume, e o consumidor, que gosta de variedade, compra as de fora. Letra C. A A não serve: os dois não podem ter, ao mesmo tempo, vantagem absoluta no mesmo bem, e as tecnologias são parecidas. A B inverte Heckscher-Ohlin, em que o comércio nasce da DIFERENÇA de dotações. A D supõe migração para países de renda menor, e aqui as rendas são similares. A E troca o tema: Stolper-Samuelson trata do efeito dos preços dos bens sobre a remuneração dos fatores.",
+   "f": "Nova teoria do comércio internacional: economias de escala, concorrência monopolística e diferenciação de produtos; comércio intraindústria."
+  },
+  {
+   "id": "20261217-015",
+   "m": "adu",
+   "r": "Regimes especiais: exportação temporária para aperfeiçoamento passivo",
+   "e": "Uma empresa enviou a outro país, no regime de exportação temporária para aperfeiçoamento passivo, mercadoria nacional para ser submetida a transformação. No retorno, dentro do prazo, o produto resultante tem valor aduaneiro de R$ 500 mil e alíquota do Imposto de Importação (II) de 10%. A mercadoria enviada, se fosse importada do mesmo país na mesma data, teria valor aduaneiro de R$ 300 mil e alíquota do II de 14%. Desconsidere os demais tributos e qualquer preferência tarifária. Segundo o Regulamento Aduaneiro, o II devido na importação do produto resultante é de",
+   "a": [
+    "R$ 50 mil.",
+    "R$ 42 mil.",
+    "R$ 20 mil.",
+    "R$ 8 mil.",
+    "R$ 28 mil."
+   ],
+   "c": 3,
+   "x": "Nesse regime, paga-se sobre o que foi agregado no exterior, mas a conta é de IMPOSTO menos IMPOSTO, e não de valor menos valor. II do produto resultante: 10% × 500 = 50 mil. II que incidiria sobre a mercadoria enviada, se importada do mesmo país na mesma data: 14% × 300 = 42 mil. Devido: 50 − 42 = 8 mil, letra D. A A esquece a dedução. A B informa só a parcela a deduzir. A C é a armadilha principal: aplica 10% sobre a diferença de valores (500 − 300 = 200), o que só daria certo se as duas alíquotas fossem iguais. A E faz o mesmo com a alíquota de 14%.",
+   "f": "Decreto nº 6.759/2009 (Regulamento Aduaneiro), arts. 449 e 455."
+  }
+ ]
+}

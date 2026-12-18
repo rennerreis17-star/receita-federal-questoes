@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-18",
+ "titulo": "Questões do dia 18/12/2026",
+ "questoes": [
+  {
+   "id": "20261218-001",
+   "m": "port",
+   "r": "Sintaxe: orações adjetivas restritivas e explicativas",
+   "e": "Compare as duas versões de um mesmo aviso interno:\n\nI. Os auditores que participaram do curso receberam o certificado.\nII. Os auditores, que participaram do curso, receberam o certificado.\n\nSobre as diferenças de estrutura e de sentido entre as versões, assinale a afirmativa correta.",
+   "a": [
+    "Em I, entende-se que todos os auditores mencionados participaram do curso.",
+    "Em II, entende-se que todos os auditores mencionados participaram do curso.",
+    "Em II, as vírgulas apenas marcam uma pausa, sem alterar o sentido da versão I.",
+    "Em I, a oração iniciada por “que” é explicativa e pode ser retirada sem prejuízo do sentido.",
+    "Em II, a oração iniciada por “que” é restritiva e separa parte dos auditores do restante do grupo."
+   ],
+   "c": 1,
+   "x": "As duas orações iniciadas por “que” são adjetivas, mas a vírgula muda o sentido. SEM vírgulas (I), a oração é RESTRITIVA: só receberam o certificado aqueles auditores que fizeram o curso, uma parte do grupo. COM vírgulas (II), é EXPLICATIVA: acrescenta uma informação sobre o grupo inteiro, logo todos os auditores mencionados participaram. A A atribui à versão I o sentido da II. A C erra porque aqui a vírgula não é mera pausa: ela altera o significado. A D e a E trocam as classificações; além disso, retirar a oração restritiva de I mudaria o sentido, pois a frase passaria a falar de todos os auditores. Dica: restritiva, sem vírgula, parte; explicativa, com vírgula, todo.",
+   "f": "Sintaxe do período composto: orações subordinadas adjetivas restritivas (sem vírgulas) e explicativas (entre vírgulas)."
+  },
+  {
+   "id": "20261218-002",
+   "m": "ingl",
+   "r": "Gramática: used to e be/get used to",
+   "e": "Read the text: “For ten years, Marta worked in a small customs office, where she used to handle only one case at a time. Last month, she moved to a busy seaport. It was hard at first, but she is slowly getting used to __________ twenty cases a day.” Choose the option that correctly completes the text.",
+   "a": [
+    "deal with",
+    "dealt with",
+    "be dealt with",
+    "dealing with",
+    "have dealt with"
+   ],
+   "c": 3,
+   "x": "O texto contrasta duas estruturas parecidas. “Used to + forma base” indica hábito passado que acabou: “she used to handle” (ela costumava cuidar). Já “be/get used to” significa estar acostumado / acostumar-se, e nele o “to” é PREPOSIÇÃO, que pede substantivo ou verbo com -ing: “she is getting used to dealing with twenty cases” (está se acostumando a lidar com vinte casos). A A é a pegadinha: usa a forma base, como se fosse “used to” de hábito passado. A B traz o passado, que não pode vir depois de preposição. A C, além de não ter -ing, é passiva e deixaria “twenty cases” sem função. A E usa “have” na forma base, com o mesmo erro da A.",
+   "f": "Gramática inglesa: used to + infinitive (hábito passado); be/get used to + -ing ou substantivo (costume, adaptação)."
+  },
+  {
+   "id": "20261218-003",
+   "m": "rlm",
+   "r": "Conectivos: condição necessária e condição suficiente",
+   "e": "Uma norma interna de certo órgão estabelece: “Só recebe o selo de prioridade o processo que tem laudo técnico”. Considerando verdadeira apenas essa regra, é correto concluir que, para um processo qualquer desse órgão,",
+   "a": [
+    "receber o selo de prioridade é condição suficiente para concluir que ele tem laudo técnico.",
+    "ter laudo técnico é condição suficiente para que ele receba o selo de prioridade.",
+    "receber o selo de prioridade é condição necessária para que ele tenha laudo técnico.",
+    "ter laudo técnico é condição necessária e suficiente para que ele receba o selo de prioridade.",
+    "não receber o selo de prioridade é condição suficiente para concluir que ele não tem laudo técnico."
+   ],
+   "c": 0,
+   "x": "“Só recebe o selo quem tem laudo” equivale a: “Se recebe o selo, então tem laudo” (S → L). Na condicional, o ANTECEDENTE é condição suficiente e o CONSEQUENTE é condição necessária. Logo, receber o selo basta para concluir que há laudo (suficiente), e ter laudo é exigência para o selo (necessário). A B inverte: pode haver processo com laudo e sem selo, pois a regra não promete o selo a todos que têm laudo. A C também troca os papéis. A D transforma a condicional em bicondicional, o que o texto não autoriza. A E é ~S → ~L, a falácia da negação do antecedente; a contrapositiva correta é “sem laudo, não há selo” (~L → ~S).",
+   "f": "Lógica proposicional: em P → Q, P é condição suficiente para Q e Q é condição necessária para P; “só P se Q” equivale a P → Q."
+  },
+  {
+   "id": "20261218-004",
+   "m": "const",
+   "r": "Poder Judiciário: súmula vinculante (art. 103-A)",
+   "e": "Uma autarquia federal indeferiu o pedido de Carla com fundamento contrário ao enunciado de uma súmula vinculante aplicável ao caso. Carla recorreu em todas as instâncias administrativas, sem êxito. À luz da Constituição Federal e da Lei nº 11.417/2006, assinale a afirmativa correta.",
+   "a": [
+    "A súmula vinculante é aprovada pelo Supremo Tribunal Federal por decisão da maioria absoluta dos seus membros, após reiteradas decisões sobre matéria constitucional.",
+    "A autarquia não está sujeita ao enunciado, pois o efeito vinculante alcança apenas os demais órgãos do Poder Judiciário e a Administração direta.",
+    "O enunciado só produz efeito vinculante depois que o Senado Federal edita resolução confirmando o seu teor.",
+    "O cancelamento do enunciado depende de provocação dos legitimados, sendo vedado ao Supremo Tribunal Federal agir de ofício.",
+    "Carla pode apresentar reclamação ao Supremo Tribunal Federal, que, se a julgar procedente, anulará o ato administrativo."
+   ],
+   "c": 4,
+   "x": "Contra ato administrativo que contraria súmula vinculante cabe RECLAMAÇÃO ao STF, que, se procedente, anula o ato (se fosse decisão judicial, ela seria cassada). A Lei nº 11.417/2006 exige, para atos da Administração, o esgotamento das vias administrativas, o que Carla já cumpriu. A A erra o quórum: são dois terços dos membros (8 ministros), e não maioria absoluta. A B erra porque o efeito vinculante atinge também a Administração INDIRETA, em todas as esferas. A C inventa uma etapa: o efeito nasce com a publicação na imprensa oficial, sem participação do Senado. A D erra porque o STF pode aprovar, rever ou cancelar a súmula de ofício ou por provocação.",
+   "f": "CF/88, art. 103-A, caput e §§ 2º e 3º; Lei nº 11.417/2006, arts. 2º, 3º e 7º, § 1º."
+  },
+  {
+   "id": "20261218-005",
+   "m": "adm",
+   "r": "Lei 14.133/2021: diálogo competitivo",
+   "e": "Um órgão federal precisa contratar uma solução inovadora para monitorar cargas, mas não consegue definir com precisão suficiente as especificações técnicas, e as soluções existentes no mercado exigiriam adaptação. A equipe propõe o uso do diálogo competitivo. Com base na Lei nº 14.133/2021, assinale a afirmativa correta sobre essa modalidade.",
+   "a": [
+    "É a modalidade obrigatória para a aquisição de bens e serviços comuns, sempre que houver mais de um fornecedor interessado.",
+    "Deve ser conduzida por comissão formada exclusivamente por especialistas contratados, sem vínculo com a Administração.",
+    "A Administração não pode revelar a outros licitantes as soluções propostas ou as informações sigilosas comunicadas por um licitante sem o seu consentimento.",
+    "A fase de diálogo deve ser realizada em uma única reunião com todos os licitantes pré-selecionados, vedada a sua prorrogação.",
+    "Identificada a solução que atende ao órgão, o autor da ideia é contratado diretamente, sem necessidade de fase competitiva."
+   ],
+   "c": 2,
+   "x": "No diálogo competitivo, a Administração conversa com licitantes pré-selecionados para descobrir a solução adequada e só depois abre a disputa. Para que as empresas exponham ideias sem medo, a lei PROÍBE revelar soluções e informações sigilosas de um licitante aos outros sem consentimento. A A descreve o campo do pregão, obrigatório para bens e serviços comuns. A B erra porque a comissão deve ter pelo menos 3 servidores efetivos ou empregados públicos do quadro permanente, admitida assessoria técnica contratada. A D erra porque o diálogo pode ser mantido até que se identifique a solução, inclusive em fases sucessivas. A E erra porque, encerrado o diálogo, começa a fase competitiva, com prazo mínimo de 60 dias úteis para as propostas.",
+   "f": "Lei nº 14.133/2021, art. 6º, XLII, e art. 32, caput e § 1º."
+  },
+  {
+   "id": "20261218-006",
+   "m": "eco",
+   "r": "Orçamento: créditos adicionais e sua vigência",
+   "e": "Em outubro de X1, foi promulgada lei autorizando a União a abrir crédito adicional para custear uma despesa para a qual não havia dotação orçamentária específica. O crédito foi aberto no mesmo mês, mas, em 31 de dezembro, restava saldo não utilizado. Com base na Constituição Federal e na Lei nº 4.320/1964, é correto afirmar que se trata de crédito",
+   "a": [
+    "suplementar, pois amplia o total da despesa autorizada, e o seu saldo se extingue em 31 de dezembro de X1.",
+    "especial, e o seu saldo se extingue necessariamente em 31 de dezembro de X1.",
+    "especial, e o seu saldo pode ser reaberto e incorporado ao orçamento de X2.",
+    "extraordinário, e deveria ter sido aberto por medida provisória.",
+    "especial, e a sua abertura independe da indicação dos recursos correspondentes."
+   ],
+   "c": 2,
+   "x": "Despesa SEM dotação específica exige crédito ESPECIAL. Em regra, ele vale só no exercício em que foi autorizado, mas há exceção: se a autorização for promulgada nos ÚLTIMOS QUATRO MESES do ano (setembro a dezembro), o crédito pode ser reaberto, no limite do saldo, e incorporado ao orçamento seguinte. Outubro está nesse período. A A erra porque o suplementar reforça dotação que já existe. A B ignora a exceção dos quatro meses. A D erra porque o extraordinário é para despesa imprevisível e urgente, como guerra, comoção interna ou calamidade pública, o que o caso não relata. A E erra porque os créditos suplementares e especiais dependem de autorização legislativa E de indicação dos recursos; só o extraordinário dispensa essa indicação.",
+   "f": "CF/88, art. 167, V e §§ 2º e 3º; Lei nº 4.320/1964, arts. 41, 43 e 45."
+  },
+  {
+   "id": "20261218-007",
+   "m": "agp",
+   "r": "Processo decisório: racionalidade limitada (Simon)",
+   "e": "João, chefe de uma unidade da Receita, precisava escolher um novo arranjo de atendimento. Com pouco tempo e informações incompletas, fixou requisitos mínimos, examinou três das dezenas de alternativas possíveis e adotou a primeira que atendia a esses requisitos, sem procurar saber se era a melhor de todas. A forma como João decidiu é mais bem explicada",
+   "a": [
+    "pela racionalidade limitada, em que o decisor busca uma alternativa satisfatória.",
+    "pelo modelo racional clássico, em que o decisor busca a alternativa ótima.",
+    "pelo modelo incremental, em que o decisor faz pequenos ajustes na política já existente.",
+    "pelo modelo da lata de lixo, em que problemas e soluções se encontram de forma quase casual.",
+    "pela decisão programada, em que o decisor aplica regra preestabelecida a uma situação rotineira."
+   ],
+   "c": 0,
+   "x": "Herbert Simon mostrou que o decisor real tem limites de tempo, de informação e de capacidade de análise. Por isso, em vez de otimizar, ele se contenta com uma opção “boa o bastante”, que atenda a critérios mínimos: é a RACIONALIDADE LIMITADA, com a busca do satisfatório (satisficing). É o que fez João ao parar na primeira alternativa aceitável. A B exigiria conhecer e comparar todas as alternativas e escolher a ótima. A C, ligada a Lindblom, parte da situação atual e avança por pequenos ajustes, mas João escolheu um arranjo novo. A D descreve organizações de objetivos confusos e participação instável, e João tinha requisitos claros. A E vale para rotinas repetitivas com regra pronta, o que não era o caso.",
+   "f": "Teoria das decisões: racionalidade limitada e homem administrativo (Herbert Simon)."
+  },
+  {
+   "id": "20261218-008",
+   "m": "dados",
+   "r": "LGPD: decisões automatizadas (art. 20)",
+   "e": "Uma financeira nega crédito a clientes por meio de um algoritmo que calcula o perfil de cada pessoa, sem qualquer participação humana na decisão. Rafael teve o pedido negado e quer saber quais são os seus direitos. De acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD), assinale a afirmativa correta.",
+   "a": [
+    "Rafael só poderia questionar a decisão se o algoritmo tivesse utilizado dados pessoais sensíveis.",
+    "A LGPD proíbe qualquer decisão sobre crédito tomada exclusivamente por meios automatizados.",
+    "Se a financeira alegar segredo comercial, a Autoridade Nacional de Proteção de Dados fica impedida de realizar auditoria.",
+    "Rafael pode solicitar a revisão da decisão, bem como informações claras sobre os critérios utilizados, observados os segredos comercial e industrial.",
+    "A revisão só pode ser obtida por ordem judicial, pois a definição de perfil de crédito não está entre as decisões alcançadas pela lei."
+   ],
+   "c": 3,
+   "x": "O art. 20 da LGPD dá ao titular o direito de pedir a REVISÃO de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses, incluídas as que definem perfil pessoal, profissional, de consumo e de CRÉDITO. O controlador deve fornecer, quando solicitado, informações claras sobre critérios e procedimentos, observados os segredos comercial e industrial. A A erra porque o direito não se limita a dados sensíveis. A B exagera: a lei não proíbe a decisão automatizada, ela garante a revisão. A C inverte a regra: se a informação for negada por causa do segredo, a ANPD PODE realizar auditoria para verificar aspectos discriminatórios. A E erra porque o perfil de crédito está citado na lei e o pedido é feito diretamente ao controlador.",
+   "f": "Lei nº 13.709/2018 (LGPD), art. 20, caput e §§ 1º e 2º."
+  },
+  {
+   "id": "20261218-009",
+   "m": "cont",
+   "r": "Análise de balanços: ciclo operacional e ciclo financeiro",
+   "e": "A Cia. Ômega apresentou os seguintes dados do ano (em R$):\n\nEstoque médio: 60.000\nCusto das mercadorias vendidas: 360.000\nSaldo médio de clientes: 50.000\nVendas a prazo: 600.000\nSaldo médio de fornecedores: 36.000\nCompras a prazo: 324.000\n\nConsiderando o ano comercial de 360 dias, o ciclo financeiro (ciclo de caixa) da companhia é de",
+   "a": [
+    "20 dias.",
+    "50 dias.",
+    "70 dias.",
+    "90 dias.",
+    "130 dias."
+   ],
+   "c": 1,
+   "x": "Calcule os três prazos médios. Estocagem (PME) = 60.000 ÷ 360.000 × 360 = 60 dias. Recebimento (PMR) = 50.000 ÷ 600.000 × 360 = 30 dias. Pagamento (PMP) = 36.000 ÷ 324.000 × 360 = 40 dias. Ciclo OPERACIONAL = PME + PMR = 60 + 30 = 90 dias: da compra da mercadoria até o recebimento da venda. Ciclo FINANCEIRO = ciclo operacional − PMP = 90 − 40 = 50 dias: período em que a empresa banca a operação com recursos que não vêm dos fornecedores. A D (90) para no ciclo operacional e esquece de descontar o prazo dado pelos fornecedores. A E (130) soma o PMP em vez de subtrair. A A (20) esquece o prazo de recebimento: 60 − 40. A C (70) soma PMR e PMP e ignora os estoques.",
+   "f": "Análise de balanços: PME = estoque médio/CMV × 360; PMR = clientes/vendas a prazo × 360; PMP = fornecedores/compras a prazo × 360; ciclo financeiro = PME + PMR − PMP."
+  },
+  {
+   "id": "20261218-010",
+   "m": "aud",
+   "r": "Parágrafo de ênfase e de outros assuntos (NBC TA 706)",
+   "e": "Após o encerramento do exercício, um incêndio atingiu parte das instalações de uma companhia. O fato foi adequadamente divulgado em nota explicativa, e a auditora Helena obteve evidência apropriada e suficiente de que não há distorção relevante. Ela considera o assunto fundamental para que os usuários entendam as demonstrações contábeis e quer chamar a atenção para ele. O assunto não foi determinado como principal assunto de auditoria. Nessa situação, Helena deve",
+   "a": [
+    "emitir opinião com ressalva, descrevendo os efeitos do incêndio na seção de base para opinião.",
+    "abster-se de expressar opinião, em razão da relevância do evento para a companhia.",
+    "incluir parágrafo de outros assuntos, próprio para temas já divulgados nas demonstrações contábeis.",
+    "incluir parágrafo de ênfase com informações adicionais às da nota explicativa, para completar a divulgação da companhia.",
+    "incluir parágrafo de ênfase com referência clara à nota explicativa, informando que a opinião não se modifica em relação ao assunto."
+   ],
+   "c": 4,
+   "x": "O parágrafo de ÊNFASE serve para chamar a atenção para assunto JÁ divulgado adequadamente nas demonstrações e fundamental para entendê-las. Ele aponta onde está a divulgação e informa que a opinião não foi modificada. A A erra porque ressalva exige distorção relevante ou falta de evidência, e nada disso ocorreu. A B erra porque a abstenção pressupõe impossibilidade de obter evidência, e Helena a obteve. A C troca os conceitos: o parágrafo de OUTROS ASSUNTOS trata de tema que NÃO está nas demonstrações, mas é relevante para entender a auditoria, a responsabilidade do auditor ou o relatório. A D erra porque a ênfase só se refere a informações apresentadas ou divulgadas; ela não substitui a divulgação que cabe à administração.",
+   "f": "NBC TA 706 (R1) – Parágrafos de Ênfase e Parágrafos de Outros Assuntos no Relatório do Auditor Independente."
+  },
+  {
+   "id": "20261218-011",
+   "m": "trib",
+   "r": "Extinção do crédito: compensação (arts. 170 e 170-A do CTN)",
+   "e": "A empresa Beta discute em juízo a validade de um tributo que já pagou. Obteve sentença favorável, reconhecendo o seu direito de crédito, mas a Fazenda recorreu e o recurso ainda não foi julgado. Com base no Código Tributário Nacional, assinale a afirmativa correta sobre a compensação.",
+   "a": [
+    "O direito à compensação decorre diretamente do CTN, razão pela qual dispensa lei autorizativa do ente tributante.",
+    "O CTN só admite que a lei autorize a compensação com créditos vencidos do sujeito passivo, vedado o uso de créditos vincendos.",
+    "Como já existe sentença de mérito favorável, a Beta pode compensar imediatamente o valor discutido.",
+    "A Beta deve aguardar o trânsito em julgado da decisão judicial para compensar o tributo objeto da contestação.",
+    "A compensação é hipótese de exclusão do crédito tributário, ao lado da isenção e da anistia."
+   ],
+   "c": 3,
+   "x": "O art. 170-A do CTN VEDA a compensação com tributo objeto de contestação judicial pelo sujeito passivo ANTES do trânsito em julgado. Como há recurso pendente, a Beta precisa esperar. A C é a pegadinha: sentença favorável ainda não é decisão definitiva. A A erra porque a compensação tributária não é automática: depende de LEI do ente, que fixa condições e garantias ou atribui essa tarefa à autoridade administrativa. A B erra porque o art. 170 admite créditos líquidos e certos do sujeito passivo, vencidos OU vincendos. A E confunde as listas: a compensação EXTINGUE o crédito (art. 156, II); excluem o crédito apenas a isenção e a anistia (art. 175).",
+   "f": "CTN, arts. 156, II, 170, 170-A e 175."
+  },
+  {
+   "id": "20261218-012",
+   "m": "prev",
+   "r": "Custeio: retenção de 11% na cessão de mão de obra",
+   "e": "A empresa Limpa Bem prestou serviços de limpeza, mediante cessão de mão de obra, nas dependências da empresa Contratante S.A. e emitiu nota fiscal no valor bruto de R$ 50.000,00. No mesmo mês, as contribuições à Seguridade Social devidas pela Limpa Bem sobre a folha de pagamento dos seus segurados somaram R$ 4.000,00. Desconsiderando regimes especiais de tributação e deduções da base da retenção, assinale a afirmativa correta, de acordo com a Lei nº 8.212/1991.",
+   "a": [
+    "A contratante deve reter R$ 5.500,00, e o saldo de R$ 1.500,00 que a prestadora não conseguir compensar será objeto de restituição.",
+    "A contratante deve reter R$ 5.500,00, e o saldo de R$ 1.500,00 pertence à Seguridade Social, pois a retenção é definitiva.",
+    "A contratante deve reter R$ 440,00, pois a retenção incide sobre o valor das contribuições devidas pela prestadora.",
+    "A contratante nada deve reter, pois serviços de limpeza não se enquadram como cessão de mão de obra.",
+    "A contratante deve reter R$ 10.000,00, pois se aplica a alíquota de 20% da contribuição patronal sobre o valor da nota."
+   ],
+   "c": 0,
+   "x": "Quem contrata serviços mediante cessão de mão de obra retém 11% do valor BRUTO da nota fiscal e recolhe em nome da prestadora: 50.000 × 11% = R$ 5.500. A prestadora compensa esse valor com as contribuições devidas sobre a folha: 5.500 − 4.000 = R$ 1.500 de sobra. Se não for possível compensar tudo, o saldo é RESTITUÍDO. A B erra porque a retenção é antecipação, e não cobrança definitiva. A C aplica os 11% sobre a base errada (4.000). A D erra porque limpeza, conservação e zeladoria estão no primeiro item da lista legal de serviços enquadrados. A E usa a alíquota patronal de 20%, que incide sobre remunerações, e não sobre a nota fiscal.",
+   "f": "Lei nº 8.212/1991, art. 31, caput e §§ 1º a 4º."
+  },
+  {
+   "id": "20261218-013",
+   "m": "legt",
+   "r": "Reforma Tributária: IBS e CBS no Simples Nacional",
+   "e": "A Parafusos Delta, empresa de pequeno porte optante pelo Simples Nacional, vende principalmente para indústrias que apuram IBS e CBS pelo regime regular. Seus sócios avaliam os efeitos da Reforma Tributária sobre os créditos dos clientes. Considerando as regras da Constituição Federal, com a redação da EC nº 132/2023, assinale a afirmativa correta.",
+   "a": [
+    "Para apurar IBS e CBS pelo regime regular, a Delta precisa se desligar do Simples Nacional em relação a todos os tributos.",
+    "A Delta pode optar por apurar e recolher IBS e CBS pelo regime regular, hipótese em que as parcelas desses tributos não serão cobradas pelo regime único.",
+    "Se recolher IBS e CBS pelo regime único, a Delta poderá apropriar créditos desses tributos em suas compras.",
+    "Se a Delta recolher IBS e CBS pelo regime único, as indústrias clientes não poderão apropriar nenhum crédito nas compras que fizerem dela.",
+    "Se a Delta recolher IBS e CBS pelo regime único, as indústrias clientes terão direito a crédito igual ao que teriam se comprassem de fornecedor do regime regular."
+   ],
+   "c": 1,
+   "x": "A EC 132/2023 criou uma opção: a empresa do Simples pode recolher IBS e CBS “por fora”, pelo regime regular, e continuar no regime único quanto aos demais tributos. Nesse caso, as parcelas de IBS e CBS saem do valor cobrado no Simples. Por isso a A está errada: não é preciso deixar o Simples. Se ela mantiver IBS e CBS DENTRO do regime único, valem duas regras: (1) a optante NÃO apropria créditos, o que derruba a C; (2) o adquirente não optante PODE apropriar crédito, mas limitado ao montante cobrado por meio do regime único. Essa segunda regra derruba a D, que nega todo crédito, e a E, que o iguala ao do regime regular. É um ponto importante para quem vende a outras empresas.",
+   "f": "CF/88, art. 146, §§ 2º e 3º, incluídos pela EC nº 132/2023."
+  },
+  {
+   "id": "20261218-014",
+   "m": "ci",
+   "r": "Câmbio: condição de Marshall-Lerner e curva J",
+   "e": "Um país tem balança comercial inicialmente equilibrada e sofre uma depreciação real da sua moeda. No curto prazo, as elasticidades-preço da demanda por exportações e por importações, em valores absolutos, são 0,4 e 0,3. No longo prazo, passam a 0,9 e 0,8. Supondo satisfeitas as demais hipóteses da condição de Marshall-Lerner, é correto afirmar que a balança comercial, medida em moeda nacional, tende a",
+   "a": [
+    "melhorar no curto prazo e piorar no longo prazo, pois as elasticidades aumentam com o tempo.",
+    "melhorar nos dois períodos, pois toda depreciação real estimula as exportações.",
+    "piorar nos dois períodos, pois nenhuma das elasticidades, isoladamente, supera 1.",
+    "permanecer equilibrada no curto prazo, pois as quantidades ainda não se ajustaram, e melhorar no longo prazo.",
+    "piorar no curto prazo e melhorar no longo prazo, em trajetória conhecida como curva J."
+   ],
+   "c": 4,
+   "x": "Pela condição de Marshall-Lerner, a depreciação real melhora a balança comercial quando a SOMA das elasticidades, em valor absoluto, é maior que 1. Curto prazo: 0,4 + 0,3 = 0,7 < 1, e o saldo piora. Longo prazo: 0,9 + 0,8 = 1,7 > 1, e o saldo melhora. Cair primeiro e subir depois desenha a CURVA J. Motivo: de início, as quantidades quase não mudam (há contratos e hábitos), mas cada unidade importada já custa mais em moeda nacional. A B ignora esse efeito-valor. A C erra ao testar cada elasticidade isoladamente; o que conta é a soma. A D erra porque quantidades paradas não significam saldo parado: com importações mais caras, o saldo piora. A A inverte a trajetória.",
+   "f": "Economia internacional: condição de Marshall-Lerner (soma das elasticidades-preço, em valor absoluto, maior que 1, partindo de equilíbrio comercial) e curva J."
+  },
+  {
+   "id": "20261218-015",
+   "m": "adu",
+   "r": "Infrações: denúncia espontânea na legislação aduaneira",
+   "e": "Meses após o desembaraço de uma importação, e antes de qualquer procedimento fiscal, a empresa Gama percebeu que cometera um erro na declaração, o que resultou em recolhimento menor de tributos. A mercadoria não está sujeita à pena de perdimento. A empresa pretende comunicar a infração à Receita Federal. Com base no Decreto-Lei nº 37/1966, assinale a afirmativa correta sobre a denúncia espontânea.",
+   "a": [
+    "Também seria espontânea a denúncia apresentada no curso do despacho aduaneiro, desde que antes do desembaraço.",
+    "A denúncia da Gama pode afastar penalidades de natureza tributária, mas nunca as de natureza administrativa.",
+    "Acompanhada do pagamento dos tributos e dos acréscimos legais, a denúncia da Gama exclui a penalidade correspondente à infração.",
+    "A denúncia da Gama exclui a penalidade ainda que a empresa não recolha a diferença de tributos.",
+    "A denúncia teria o mesmo efeito se a infração fosse punível com a pena de perdimento da mercadoria."
+   ],
+   "c": 2,
+   "x": "A Gama agiu a tempo: o despacho já terminou e não há procedimento fiscal iniciado. Nessa situação, a denúncia acompanhada do pagamento dos tributos e acréscimos, quando devidos, EXCLUI a penalidade. A A traz a pegadinha clássica: no curso do despacho, ATÉ o desembaraço, a denúncia NÃO é considerada espontânea, porque a mercadoria já está sob exame. A B reproduz a regra antiga: desde a Lei nº 12.350/2010, o benefício alcança penalidades tributárias E administrativas. A D erra porque, havendo tributo a pagar, o recolhimento com os acréscimos é condição do benefício. A E erra porque a lei ressalva expressamente as penalidades aplicáveis na hipótese de mercadoria sujeita a perdimento.",
+   "f": "Decreto-Lei nº 37/1966, art. 102, caput e §§ 1º e 2º (redação da Lei nº 12.350/2010); Decreto nº 6.759/2009 (Regulamento Aduaneiro), art. 683."
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-19",
+ "titulo": "Questões do dia 19/12/2026",
+ "questoes": [
+  {
+   "id": "20261219-001",
+   "m": "port",
+   "r": "Sintaxe: tipos de sujeito e oração sem sujeito",
+   "e": "As frases a seguir foram retiradas de mensagens trocadas em uma repartição. Assinale a opção em que a oração NÃO tem sujeito.",
+   "a": [
+    "Chegaram ontem os processos da outra unidade.",
+    "Precisa-se de novos analistas nesta equipe.",
+    "Havia muitas dúvidas sobre o prazo do recurso.",
+    "Existem muitas dúvidas sobre o prazo do recurso.",
+    "Deixaram um pacote na recepção do prédio."
+   ],
+   "c": 2,
+   "x": "O verbo “haver”, com o sentido de existir, é IMPESSOAL: fica na 3ª pessoa do singular e forma oração SEM SUJEITO. Em “Havia muitas dúvidas”, o termo “muitas dúvidas” é objeto direto. A D é a pegadinha: “existir” é verbo pessoal, e “muitas dúvidas” passa a ser o sujeito, com o verbo no plural. Na A, o sujeito é “os processos da outra unidade”, apenas posposto ao verbo. Atenção à B e à E: nelas o sujeito existe, mas é INDETERMINADO, ou seja, alguém pratica a ação e a frase não diz quem. Na B, a indeterminação vem do “se” com verbo transitivo indireto (“precisar de”); na E, do verbo na 3ª pessoa do plural sem referente. Sujeito indeterminado não é o mesmo que sujeito inexistente.",
+   "f": "Sintaxe da oração: sujeito simples posposto, sujeito indeterminado e oração sem sujeito (verbo “haver” impessoal no sentido de existir)."
+  },
+  {
+   "id": "20261219-002",
+   "m": "ingl",
+   "r": "Gramática: causative have (have something done)",
+   "e": "Read the text: “Norte Foods does not have a customs team. For its first import operation last year, the company did not prepare the documents itself. Instead, it __________ by a licensed broker.” Choose the option that correctly completes the text.",
+   "a": [
+    "had them prepare",
+    "had prepared them",
+    "had them preparing",
+    "had them to prepare",
+    "had them prepared"
+   ],
+   "c": 4,
+   "x": "Quando alguém encarrega outra pessoa de fazer um serviço, o inglês usa a estrutura causativa HAVE + OBJETO + PARTICÍPIO PASSADO: “it had them prepared by a licensed broker” (ela mandou prepará-los, ou seja, um despachante os preparou). “Them” retoma “the documents”, que sofrem a ação; por isso o particípio, reforçado pelo agente com “by”. A B é a mais tentadora, mas “had prepared them” é past perfect ativo: diria que a própria empresa preparou os documentos, o que contraria o texto. A A usa a forma base, que só cabe quando o objeto é quem pratica a ação (“had the broker prepare them”). A C e a D também tratariam os documentos como autores da ação, e “have + objeto + to + verbo” nem existe com esse sentido.",
+   "f": "Gramática inglesa: causative have: have + object + past participle (sentido passivo) e have + person + base form (sentido ativo)."
+  },
+  {
+   "id": "20261219-003",
+   "m": "rlm",
+   "r": "Juros: taxa nominal, efetiva e real",
+   "e": "Uma aplicação financeira paga juros à taxa nominal de 20% ao ano, com capitalização semestral. No mesmo ano, a inflação foi de 5%. Desconsiderando tributos e tarifas, a taxa real de rendimento dessa aplicação, no ano, foi de aproximadamente",
+   "a": [
+    "14,3%.",
+    "15,2%.",
+    "16,0%.",
+    "21,0%.",
+    "27,1%."
+   ],
+   "c": 1,
+   "x": "São dois passos. 1º) Da taxa NOMINAL para a EFETIVA: 20% ao ano com capitalização semestral equivalem a 10% por semestre; em dois semestres, 1,10 × 1,10 = 1,21, ou 21% ao ano. 2º) Da efetiva para a REAL: divide-se pelo fator da inflação: 1,21 ÷ 1,05 ≈ 1,1524, ou cerca de 15,2%. A A esquece a capitalização semestral e faz 1,20 ÷ 1,05. A C subtrai as taxas (21% − 5%), erro muito comum: a inflação se desconta por divisão dos fatores, e não por subtração. A D para na taxa efetiva, sem descontar a inflação. A E multiplica os fatores (1,21 × 1,05) em vez de dividir.",
+   "f": "Matemática financeira: taxa efetiva = (1 + i/k)^k − 1; relação de Fisher: (1 + taxa efetiva) = (1 + taxa real) × (1 + inflação)."
+  },
+  {
+   "id": "20261219-004",
+   "m": "const",
+   "r": "Direitos fundamentais: liberdade de associação (art. 5º, XVII a XX)",
+   "e": "O Ministério Público ajuizou ação contra uma associação de moradores, sustentando que ela vinha sendo usada para fins ilícitos. Pediu, de imediato, a suspensão das atividades da entidade e, ao final, a sua dissolução. À luz da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "A associação só poderia ter sido criada mediante autorização prévia do poder público, que pode interferir no seu funcionamento.",
+    "Tanto a suspensão das atividades quanto a dissolução compulsória exigem decisão judicial transitada em julgado.",
+    "A dissolução compulsória pode ser determinada por ato administrativo, desde que assegurados o contraditório e a ampla defesa.",
+    "A suspensão das atividades pode ser determinada por decisão judicial ainda não transitada em julgado, mas a dissolução compulsória exige o trânsito em julgado.",
+    "Enquanto durar o processo, os associados ficam obrigados a permanecer vinculados à entidade, para responder pelos atos dela."
+   ],
+   "c": 3,
+   "x": "O art. 5º, XIX, trata de duas medidas contra associações, e AMBAS dependem de decisão judicial. A diferença está no grau de definitividade: para DISSOLVER compulsoriamente, a medida mais grave, exige-se o trânsito em julgado; para SUSPENDER as atividades, basta a decisão judicial, que pode ser, por exemplo, uma liminar. A B é a pegadinha clássica, pois estende o trânsito em julgado à suspensão. A C erra porque ato administrativo não dissolve nem suspende associação, mesmo com ampla defesa. A A contraria o inciso XVIII: a criação de associações independe de autorização, e é vedada a interferência estatal no seu funcionamento. A E viola o inciso XX: ninguém pode ser compelido a associar-se ou a permanecer associado.",
+   "f": "CF/88, art. 5º, XVII, XVIII, XIX e XX."
+  },
+  {
+   "id": "20261219-005",
+   "m": "adm",
+   "r": "Lei 8.112/1990: remoção",
+   "e": "Marina é servidora federal efetiva e trabalha em Santarém. Seu marido, servidor público estadual que vivia com ela, foi deslocado para Belém no interesse da Administração estadual. O órgão de Marina tem unidade em Belém, e ela pediu para ser removida para lá. A chefia quer negar o pedido por falta de conveniência. Com base na Lei nº 8.112/1990, assinale a afirmativa correta.",
+   "a": [
+    "Marina tem direito à remoção a pedido, independentemente do interesse da Administração.",
+    "A remoção só seria obrigatória para a Administração se o marido também fosse servidor federal.",
+    "O pedido deve ser negado, pois a remoção somente pode ocorrer de ofício, no interesse da Administração.",
+    "Deferida a remoção, Marina terá direito a ajuda de custo, devida em toda remoção com mudança de sede.",
+    "O deslocamento pretendido caracteriza redistribuição, pois o cargo de Marina passará a outra cidade."
+   ],
+   "c": 0,
+   "x": "A remoção pode ser: de ofício; a pedido, a critério da Administração; ou a pedido, INDEPENDENTEMENTE do interesse da Administração. Esta última cabe em três casos: acompanhar cônjuge ou companheiro servidor deslocado no interesse da Administração, motivo de saúde comprovado por junta médica oficial e processo seletivo. Marina está no primeiro, e por isso a chefia não pode negar por conveniência. A B erra porque a lei aceita cônjuge servidor civil ou militar de qualquer dos Poderes da União, dos Estados, do DF e dos Municípios. A C ignora as remoções a pedido. A D erra porque a lei nega ajuda de custo nas remoções a pedido. A E confunde os institutos: redistribuição desloca o CARGO para outro órgão ou entidade do mesmo Poder; remoção desloca o SERVIDOR no âmbito do mesmo quadro.",
+   "f": "Lei nº 8.112/1990, art. 36, parágrafo único, III, “a”, art. 37 e art. 53, § 3º."
+  },
+  {
+   "id": "20261219-006",
+   "m": "eco",
+   "r": "Estruturas de mercado: oligopólio e dilema dos prisioneiros",
+   "e": "As empresas Alfa e Beta são as únicas de um mercado e decidem, ao mesmo tempo e uma única vez, se cobram preço alto ou preço baixo, sem poder firmar acordo que as obrigue. Se ambas cobrarem preço alto, cada uma lucra 10. Se ambas cobrarem preço baixo, cada uma lucra 5. Se uma cobrar preço baixo e a outra, preço alto, a primeira lucra 14 e a segunda, 3. Assinale a afirmativa correta sobre esse jogo.",
+   "a": [
+    "O equilíbrio de Nash ocorre quando ambas cobram preço alto, pois essa situação gera o maior lucro conjunto.",
+    "O jogo não tem equilíbrio de Nash, pois cada empresa desconhece a escolha da outra.",
+    "Cobrar preço baixo é a estratégia dominante de ambas, e o equilíbrio resultante dá a cada uma lucro menor do que o da cooperação.",
+    "Cobrar preço alto é a estratégia dominante de ambas, o que torna o cartel estável mesmo sem acordo obrigatório.",
+    "O equilíbrio de Nash ocorre quando uma cobra preço baixo e a outra, preço alto, com lucros de 14 e 3."
+   ],
+   "c": 2,
+   "x": "Analise a melhor resposta de Alfa. Se Beta cobra ALTO, Alfa ganha 10 com preço alto e 14 com preço baixo: prefere baixo. Se Beta cobra BAIXO, Alfa ganha 3 com preço alto e 5 com preço baixo: de novo prefere baixo. Logo, preço baixo é estratégia DOMINANTE, e o mesmo vale para Beta. O equilíbrio é (baixo, baixo), com lucro 5 para cada uma, pior que os 10 da cooperação: é o dilema dos prisioneiros, que explica por que cartéis tendem a ser instáveis. A A confunde maior lucro conjunto com equilíbrio: em (alto, alto), cada empresa ganha ao trair (14 em vez de 10). A B erra porque jogo simultâneo pode ter equilíbrio, e este tem. A D inverte a estratégia dominante. A E não é equilíbrio: quem lucra 3 mudaria para preço baixo e passaria a 5.",
+   "f": "Teoria dos jogos aplicada ao oligopólio: estratégia dominante, equilíbrio de Nash e dilema dos prisioneiros."
+  },
+  {
+   "id": "20261219-007",
+   "m": "agp",
+   "r": "Gestão da qualidade: diagramas de Pareto e de Ishikawa",
+   "e": "Uma unidade de atendimento recebeu centenas de reclamações em um trimestre. A gerente quer, primeiro, ordenar os tipos de reclamação por frequência, para descobrir os poucos que concentram a maior parte das ocorrências. Depois, quer reunir a equipe para levantar e organizar, em categorias, as possíveis causas do problema mais frequente. As ferramentas mais adequadas para a primeira e a segunda etapas são, respectivamente,",
+   "a": [
+    "diagrama de Ishikawa e diagrama de Pareto.",
+    "fluxograma e histograma.",
+    "carta de controle e diagrama de Pareto.",
+    "diagrama de dispersão e fluxograma.",
+    "diagrama de Pareto e diagrama de Ishikawa."
+   ],
+   "c": 4,
+   "x": "O diagrama de PARETO é um gráfico de barras em ordem decrescente, geralmente com a linha do percentual acumulado. Serve para PRIORIZAR: mostra os poucos itens que respondem pela maior parte do problema (a conhecida ideia do 80/20). O diagrama de ISHIKAWA, também chamado de espinha de peixe ou de causa e efeito, organiza em categorias, como método, mão de obra e máquina, as possíveis CAUSAS de um problema. A A traz as ferramentas certas na ordem trocada. A B erra porque o fluxograma mostra a sequência de um processo, e o histograma, a distribuição de frequências de uma variável quantitativa. A C erra porque a carta de controle acompanha a variação do processo ao longo do tempo. A D erra porque a dispersão examina a relação entre duas variáveis.",
+   "f": "Gestão da qualidade: ferramentas básicas da qualidade (Pareto, Ishikawa, histograma, carta de controle, dispersão e fluxograma)."
+  },
+  {
+   "id": "20261219-008",
+   "m": "dados",
+   "r": "Aprendizado de máquina: agrupamento (clustering)",
+   "e": "Uma equipe tem dados de faturamento, número de empregados e volume de importações de milhares de empresas. Não existe, na base, nenhuma coluna que indique a que categoria cada empresa pertence. A equipe quer que o algoritmo encontre, a partir das semelhanças entre as empresas, grupos com perfis parecidos. A técnica e o tipo de aprendizado adequados são",
+   "a": [
+    "agrupamento (clustering), em aprendizado não supervisionado.",
+    "classificação, em aprendizado supervisionado.",
+    "regressão, em aprendizado supervisionado.",
+    "classificação, em aprendizado por reforço.",
+    "agrupamento (clustering), em aprendizado supervisionado."
+   ],
+   "c": 0,
+   "x": "A pista está na ausência de RÓTULO: ninguém informou ao algoritmo a categoria de cada empresa. Quando o modelo busca padrões em dados sem resposta conhecida, o aprendizado é NÃO SUPERVISIONADO, e a técnica que forma grupos por semelhança é o AGRUPAMENTO (clustering), como no algoritmo k-médias. A B é a mais tentadora, pois também fala em grupos, mas a classificação aprende com exemplos já rotulados e prevê categorias conhecidas de antemão. A C serve para prever um valor numérico, como o faturamento do próximo mês. A D mistura conceitos: o aprendizado por reforço baseia-se em recompensas e penalidades recebidas por um agente que interage com um ambiente. A E acerta a técnica, mas erra o tipo: sem rótulos, não há supervisão.",
+   "f": "Aprendizado de máquina: aprendizado supervisionado (classificação e regressão), não supervisionado (agrupamento) e por reforço."
+  },
+  {
+   "id": "20261219-009",
+   "m": "cont",
+   "r": "PL: dividendo obrigatório com estatuto omisso (Lei 6.404/1976)",
+   "e": "O estatuto da Cia. Tapajós, sociedade anônima, é omisso quanto ao dividendo obrigatório. No exercício, a companhia apurou lucro líquido de R$ 400.000,00, constituiu reserva legal de 5% desse lucro, destinou R$ 60.000,00 à formação de reserva para contingências e reverteu R$ 20.000,00 da reserva para contingências formada em exercício anterior. Não há prejuízos acumulados nem lucros a realizar. O dividendo mínimo obrigatório do exercício é de",
+   "a": [
+    "R$ 85.000,00.",
+    "R$ 100.000,00.",
+    "R$ 160.000,00.",
+    "R$ 170.000,00.",
+    "R$ 190.000,00."
+   ],
+   "c": 3,
+   "x": "Com estatuto OMISSO, a Lei das S.A. manda distribuir METADE do lucro líquido ajustado. Ajuste: lucro líquido 400.000 − reserva legal 20.000 (5%) − reserva para contingências formada 60.000 + reversão de contingências 20.000 = 340.000. Metade: 170.000. A A aplica 25% sobre o lucro ajustado (340.000 × 25%). Esse percentual é a grande pegadinha: ele é o piso para quando a assembleia altera o estatuto omisso para introduzir norma sobre a matéria, e não a regra da omissão. A B aplica 25% direto sobre o lucro de 400.000, sem ajuste. A C esquece de somar a reversão (320.000 ÷ 2). A E deduz só a reserva legal (380.000 ÷ 2), ignorando as contingências.",
+   "f": "Lei nº 6.404/1976, art. 202, I, “a” e “b”, e § 2º; art. 193 (reserva legal) e art. 195 (reserva para contingências)."
+  },
+  {
+   "id": "20261219-010",
+   "m": "aud",
+   "r": "Trabalhos iniciais: saldos iniciais (NBC TA 510)",
+   "e": "Uma firma foi contratada para auditar, pela primeira vez, as demonstrações contábeis de uma companhia relativas a X2. O auditor não conseguiu, nem por procedimentos alternativos, obter evidência apropriada e suficiente sobre o saldo inicial dos estoques. Ele concluiu que os possíveis efeitos sobre as demonstrações são relevantes, mas não generalizados. Nessa situação, o auditor deve expressar",
+   "a": [
+    "opinião adversa, pois a falta de evidência sobre o saldo inicial comprova a existência de distorção.",
+    "opinião com ressalva, em razão da impossibilidade de obter evidência apropriada e suficiente.",
+    "opinião sem modificação, pois os saldos iniciais são de responsabilidade exclusiva do auditor antecessor.",
+    "opinião sem modificação, com parágrafo de ênfase sobre a limitação encontrada nos estoques.",
+    "abstenção de opinião, única resposta admitida quando falta evidência sobre saldos iniciais."
+   ],
+   "c": 1,
+   "x": "Em trabalho inicial, o auditor deve obter evidência sobre se os saldos iniciais contêm distorção que afete de forma relevante o período corrente. Se não consegue, há LIMITAÇÃO: o resultado é RESSALVA quando os possíveis efeitos são relevantes, mas não generalizados, ou ABSTENÇÃO quando são relevantes e generalizados. O caso diz “não generalizados”, logo ressalva. A E erra ao tratar a abstenção como única saída. A A confunde falta de evidência com distorção comprovada: opinião adversa exige evidência de distorção relevante E generalizada. A C erra porque o estoque inicial afeta o custo e o resultado de X2, período sobre o qual o novo auditor opina. A D erra porque a ênfase não substitui uma modificação de opinião necessária.",
+   "f": "NBC TA 510 (Trabalhos Iniciais: Saldos Iniciais) e NBC TA 705 (Modificações na Opinião do Auditor Independente)."
+  },
+  {
+   "id": "20261219-011",
+   "m": "trib",
+   "r": "Espécies tributárias: contribuição de melhoria (arts. 81 e 82 do CTN)",
+   "e": "Um Município concluiu a pavimentação e a drenagem de uma avenida, obra que custou R$ 900 mil e valorizou os imóveis vizinhos. O imóvel de João teve valorização de R$ 10 mil. O Município pretende cobrar contribuição de melhoria. Com base na Constituição Federal e no Código Tributário Nacional, assinale a afirmativa correta.",
+   "a": [
+    "A contribuição pode ser exigida dos donos de todos os imóveis próximos, tenham ou não se valorizado, pois basta a realização da obra.",
+    "A contribuição só poderia ser exigida antes do início da obra, para financiar a sua execução.",
+    "O custo da obra deve ser dividido em partes iguais entre os imóveis da zona beneficiada, sem limite individual.",
+    "A contribuição de melhoria é tributo privativo dos Municípios, vedada a sua instituição pela União e pelos Estados.",
+    "O total arrecadado não pode superar R$ 900 mil, e a cobrança de João não pode superar R$ 10 mil."
+   ],
+   "c": 4,
+   "x": "A contribuição de melhoria tem por base a VALORIZAÇÃO imobiliária decorrente de obra pública e obedece a dois limites ao mesmo tempo: o limite TOTAL, que é a despesa realizada (R$ 900 mil), e o limite INDIVIDUAL, que é o acréscimo de valor de cada imóvel (R$ 10 mil para João). A A erra porque sem valorização não há fato gerador: a obra sozinha não basta. A B erra porque o tributo recupera o custo depois de surgida a valorização; não é um adiantamento para financiar a obra. A C ignora o limite individual e o rateio conforme fatores individuais de valorização, previsto no CTN. A D erra porque a competência é comum: União, Estados, Distrito Federal e Municípios podem instituí-la, cada um por suas obras.",
+   "f": "CF/88, art. 145, III; CTN, arts. 81 e 82."
+  },
+  {
+   "id": "20261219-012",
+   "m": "prev",
+   "r": "Benefícios: regras de acumulação (art. 124 da Lei 8.213/1991)",
+   "e": "Considere pedidos de recebimento conjunto de benefícios feitos por segurados e dependentes do Regime Geral de Previdência Social, sem direito adquirido a regras anteriores. À luz da Lei nº 8.213/1991 e da Emenda Constitucional nº 103/2019, é admitido o recebimento conjunto de",
+   "a": [
+    "aposentadoria programada e auxílio por incapacidade temporária.",
+    "dois auxílios-acidente, desde que resultantes de acidentes diferentes.",
+    "aposentadoria e pensão por morte do cônjuge, com redução do valor do benefício menos vantajoso, por faixas.",
+    "duas pensões por morte deixadas por cônjuges no próprio Regime Geral, ambas pagas integralmente.",
+    "aposentadoria programada e seguro-desemprego, durante o prazo de pagamento deste."
+   ],
+   "c": 2,
+   "x": "Aposentadoria (direito do próprio segurado) e pensão por morte do cônjuge (direito de dependente) PODEM ser acumuladas. Desde a EC nº 103/2019, porém, recebe-se integralmente o benefício mais vantajoso e apenas uma parte do outro, calculada por faixas de salário mínimo. A A é vedada: o auxílio substitui a renda do trabalho, papel que a aposentadoria já cumpre. A B é vedada mesmo que os acidentes sejam diferentes: a lei proíbe mais de um auxílio-acidente. A D é vedada: no mesmo regime, não se acumulam pensões deixadas por cônjuge ou companheiro, e a pessoa escolhe a mais vantajosa. A E também é vedada: o seguro-desemprego, em regra, não se acumula com benefício de prestação continuada, salvo exceções como pensão por morte e auxílio-acidente.",
+   "f": "Lei nº 8.213/1991, art. 124, I, V, VI e parágrafo único; EC nº 103/2019, art. 24."
+  },
+  {
+   "id": "20261219-013",
+   "m": "legt",
+   "r": "Reforma Tributária: Comitê Gestor do IBS (art. 156-B da Constituição)",
+   "e": "A Emenda Constitucional nº 132/2023 criou o Comitê Gestor do Imposto sobre Bens e Serviços (IBS). A respeito dessa entidade, nos termos da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "Cabe ao Comitê Gestor, entre outras competências, decidir o contencioso administrativo relativo ao IBS.",
+    "Cabe ao Comitê Gestor arrecadar o IBS e também a CBS, repassando à União a parcela que lhe pertence.",
+    "O Comitê Gestor é órgão subordinado ao Ministério da Fazenda, que aprova o seu orçamento.",
+    "A instância máxima de deliberação do Comitê Gestor é formada, em partes iguais, por representantes da União, dos Estados e dos Municípios.",
+    "Cabe ao Comitê Gestor fixar, por resolução, a alíquota própria do IBS de cada Estado e de cada Município."
+   ],
+   "c": 0,
+   "x": "Estados, Distrito Federal e Municípios exercem, por meio do Comitê Gestor, três competências administrativas sobre o IBS: editar regulamento único e uniformizar a interpretação e a aplicação da legislação; arrecadar, efetuar as compensações e distribuir o produto; e DECIDIR O CONTENCIOSO ADMINISTRATIVO. A B erra porque a CBS é contribuição da União, administrada por ela, fora do Comitê. A C erra porque ele é entidade pública sob regime especial, com independência técnica, administrativa, orçamentária e financeira. A D erra porque a União não tem assento: são 27 membros representando Estados e DF e 27 representando Municípios e DF. A E erra porque cada ente fixa a sua alíquota própria por lei específica, e não o Comitê por resolução.",
+   "f": "CF/88, art. 156-B, caput, I a III, e §§ 1º e 3º, e art. 156-A, § 1º, V (incluídos pela EC nº 132/2023)."
+  },
+  {
+   "id": "20261219-014",
+   "m": "ci",
+   "r": "OMC: modos de prestação de serviços no GATS",
+   "e": "Considere três operações internacionais de serviços:\n\nI. Uma consultora, no Brasil, elabora um parecer e o envia por meio eletrônico a um cliente no Chile.\nII. Um turista estrangeiro vem ao Brasil e aqui realiza tratamento odontológico.\nIII. Um banco brasileiro abre uma subsidiária em outro país para atender os clientes locais.\n\nSegundo o Acordo Geral sobre o Comércio de Serviços (GATS), os modos de prestação das situações I, II e III são, respectivamente,",
+   "a": [
+    "consumo no exterior, comércio transfronteiriço e presença comercial.",
+    "comércio transfronteiriço, movimento de pessoas físicas e presença comercial.",
+    "presença comercial, consumo no exterior e comércio transfronteiriço.",
+    "comércio transfronteiriço, consumo no exterior e presença comercial.",
+    "comércio transfronteiriço, consumo no exterior e movimento de pessoas físicas."
+   ],
+   "c": 3,
+   "x": "Para achar o modo, pergunte: quem (ou o que) cruza a fronteira? MODO 1, comércio transfronteiriço: só o serviço cruza, como o parecer enviado por meio eletrônico (I). MODO 2, consumo no exterior: o CONSUMIDOR se desloca até o país do prestador, como o turista que se trata no Brasil (II). MODO 3, presença comercial: a EMPRESA prestadora se instala no outro país, como a subsidiária do banco (III). MODO 4, movimento de pessoas físicas: o PRESTADOR, pessoa física, viaja temporariamente para prestar o serviço. A B é a mais tentadora: na situação II há uma pessoa que viaja, mas é o consumidor, não o prestador. A E erra na III, pois abrir subsidiária é presença comercial. A A troca a I com a II, e a C troca a I com a III.",
+   "f": "Acordo Geral sobre o Comércio de Serviços (GATS), Artigo I, parágrafo 2."
+  },
+  {
+   "id": "20261219-015",
+   "m": "adu",
+   "r": "Regimes especiais: entreposto aduaneiro na importação",
+   "e": "Uma empresa pretende armazenar, em recinto alfandegado de uso público, mercadoria estrangeira admitida no regime especial de entreposto aduaneiro na importação, enquanto busca compradores. Com base no Regulamento Aduaneiro (Decreto nº 6.759/2009), assinale a afirmativa correta.",
+   "a": [
+    "A admissão no regime isenta definitivamente a mercadoria dos tributos federais, ainda que ela seja depois despachada para consumo no País.",
+    "Vencido o prazo de vigência do regime, há 45 dias para dar à mercadoria uma das destinações previstas, sob pena de ser considerada abandonada.",
+    "A mercadoria pode permanecer no regime por prazo indeterminado, enquanto o recinto estiver alfandegado.",
+    "A mercadoria entrepostada só pode ser reexportada, sendo proibido o seu despacho para consumo.",
+    "Vencido o prazo de vigência do regime, a mercadoria é automaticamente nacionalizada, com cobrança dos tributos em dobro."
+   ],
+   "c": 1,
+   "x": "O entreposto na importação permite armazenar mercadoria estrangeira com SUSPENSÃO dos tributos federais. A regra geral de prazo é de até 1 ano, prorrogável até o total de 2 anos e, em situações especiais, até 3 anos. Vencido o prazo, o interessado tem 45 DIAS para destinar a mercadoria: despacho para consumo, reexportação, exportação ou transferência para outro regime. Se nada fizer, ela é considerada ABANDONADA. A A confunde suspensão com isenção: no despacho para consumo, os tributos suspensos são devidos. A C erra porque, no armazenamento comum em recinto de uso público, há prazo máximo. A D erra porque o consumo no País é uma das destinações possíveis. A E inventa uma nacionalização automática e uma cobrança em dobro que não existem.",
+   "f": "Decreto nº 6.759/2009 (Regulamento Aduaneiro), arts. 404, 408 e 409."
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-20",
+ "titulo": "Questões do dia 20/12/2026",
+ "questoes": [
+  {
+   "id": "20261220-001",
+   "m": "port",
+   "r": "Classes de palavras: verbos no futuro do subjuntivo",
+   "e": "Um revisor examinou cinco frases de um manual interno. Assinale a única em que a forma verbal está de acordo com a norma-padrão.",
+   "a": [
+    "Se o auditor ver alguma irregularidade, deverá registrá-la.",
+    "Quando a chefia intervier no caso, todos serão avisados.",
+    "Se a empresa manter o erro, receberá nova intimação.",
+    "Quando o contribuinte propor um acordo, a equipe o analisará.",
+    "Se os técnicos se deterem nesse ponto, o relatório atrasará."
+   ],
+   "c": 1,
+   "x": "Depois de “se” e “quando”, com ideia de futuro, usa-se o FUTURO DO SUBJUNTIVO. Ele se forma a partir da 3ª pessoa do plural do pretérito perfeito, sem o “-am”: eles intervieram → quando ela INTERVIER. “Intervir” segue o verbo “vir”, e por isso a B está correta. As outras usam o infinitivo no lugar do subjuntivo. Na A, o verbo “ver” (eles viram) pede “se o auditor VIR”: é a forma que mais engana, porque parece ser do verbo “vir”. Na C, “manter” segue “ter” (mantiveram): “se a empresa MANTIVER”. Na D, “propor” segue “pôr” (propuseram): “quando o contribuinte PROPUSER”. Na E, “deter” também segue “ter” (detiveram): “se os técnicos se DETIVEREM”.",
+   "f": "Morfologia verbal: formação do futuro do subjuntivo e conjugação dos verbos derivados de ter, pôr e vir."
+  },
+  {
+   "id": "20261220-002",
+   "m": "ingl",
+   "r": "Gramática: comparativos paralelos (the more..., the more...)",
+   "e": "Read the text: “Customs officers can only clear a shipment after checking its documents. For this reason, the earlier an importer files them, __________ the goods are released.” Choose the option that correctly completes the text.",
+   "a": [
+    "the most quickly",
+    "more quickly",
+    "as quickly as",
+    "the more quickly",
+    "the quickly"
+   ],
+   "c": 3,
+   "x": "Para dizer que duas coisas variam juntas (“quanto mais..., mais...”), o inglês repete a estrutura THE + COMPARATIVO nas duas partes: “the earlier an importer files them, THE MORE QUICKLY the goods are released” (quanto mais cedo o importador os entrega, mais rapidamente as mercadorias são liberadas). A B é a mais tentadora, pois traz o comparativo, mas falta o “the”, obrigatório também na segunda parte. A A usa o superlativo (“o mais rapidamente”), que não expressa variação proporcional. A C é comparação de igualdade e exigiria um segundo termo depois de “as”. A E põe “the” antes de um advérbio sem forma comparativa.",
+   "f": "Gramática inglesa: double comparatives (the + comparative..., the + comparative...)."
+  },
+  {
+   "id": "20261220-003",
+   "m": "rlm",
+   "r": "Probabilidade: distribuição de Poisson",
+   "e": "O número de declarações com erro que chegam a uma unidade segue uma distribuição de Poisson, com média de 1 declaração por hora. Considerando e⁻² ≈ 0,135, a probabilidade de que, em um período de 2 horas, chegue no máximo 1 declaração com erro é de aproximadamente",
+   "a": [
+    "0,135.",
+    "0,270.",
+    "0,405.",
+    "0,595.",
+    "0,736."
+   ],
+   "c": 2,
+   "x": "Primeiro, ajuste a média ao período pedido: se chega 1 por hora, em 2 horas a média é λ = 2. Na Poisson, P(X = k) = e^(−λ) · λ^k / k!. “No máximo 1” significa 0 OU 1: P(0) = e⁻² = 0,135 e P(1) = e⁻² · 2 = 0,270. Somando: 0,135 + 0,270 = 0,405. A A calcula só a chance de não chegar nenhuma. A B calcula só a chance de chegar exatamente 1, esquecendo o zero. A D é o complemento (1 − 0,405), isto é, a chance de chegarem 2 ou mais. A E é a pegadinha principal: usa λ = 1, sem adaptar a média ao período de 2 horas (2 · e⁻¹ ≈ 0,736).",
+   "f": "Distribuição de Poisson: P(X = k) = e^(−λ) · λ^k / k!, com λ proporcional ao tamanho do intervalo."
+  },
+  {
+   "id": "20261220-004",
+   "m": "const",
+   "r": "Organização do Estado: criação de Municípios (art. 18, § 4º)",
+   "e": "Os moradores de um distrito distante da sede municipal querem que ele se separe e forme um novo Município. Consultado sobre o caminho a seguir, um advogado respondeu com base no texto da Constituição Federal. Assinale a opção que apresenta a orientação correta.",
+   "a": [
+    "A criação deve ser feita por lei complementar federal, cabendo ao Estado apenas opinar sobre o desmembramento.",
+    "A consulta popular prévia deve ouvir somente os moradores do distrito que pretende se emancipar.",
+    "A criação é feita por lei estadual e submetida, depois de publicada, a referendo da população envolvida.",
+    "Os estudos de viabilidade municipal, quando favoráveis, dispensam a consulta à população.",
+    "A criação é feita por lei estadual, no período fixado em lei complementar federal, após estudos de viabilidade e plebiscito com as populações dos Municípios envolvidos."
+   ],
+   "c": 4,
+   "x": "A Constituição exige quatro elementos: (1) LEI ESTADUAL que crie o Município; (2) período determinado por LEI COMPLEMENTAR FEDERAL; (3) divulgação prévia de ESTUDOS DE VIABILIDADE MUNICIPAL; e (4) PLEBISCITO, ou seja, consulta ANTES da lei, às populações dos Municípios envolvidos. A E reúne todos. A A troca os papéis: a lei complementar federal fixa apenas o período, e quem cria é a lei estadual. A B é muito tentadora, mas a consulta alcança as populações dos Municípios envolvidos, e não só a área que quer se separar. A C erra porque o referendo é posterior ao ato, e aqui a consulta é prévia. A D erra porque estudos e plebiscito são exigências cumulativas: um não substitui o outro.",
+   "f": "CF/88, art. 18, § 4º (redação da EC nº 15/1996)."
+  },
+  {
+   "id": "20261220-005",
+   "m": "adm",
+   "r": "Serviços públicos: parcerias público-privadas (Lei 11.079/2004)",
+   "e": "Um Estado quer contratar uma empresa para construir um centro administrativo e, por 20 anos, prestar nele serviços de manutenção, limpeza e vigilância. O contrato vale R$ 300 milhões. Não haverá cobrança de tarifa: a remuneração virá só do Estado, que usará diretamente os serviços. Com base na Lei nº 11.079/2004, assinale a afirmativa correta.",
+   "a": [
+    "O contrato pode ser celebrado como concessão administrativa, modalidade em que a Administração é a usuária direta ou indireta dos serviços.",
+    "O contrato deve ser celebrado como concessão patrocinada, pois há contraprestação em dinheiro paga pelo parceiro público.",
+    "O contrato só pode ser celebrado como concessão comum, pois as parcerias público-privadas exigem cobrança de tarifa dos usuários.",
+    "O contrato não pode ser celebrado como parceria público-privada, pois o prazo máximo permitido é de 10 anos.",
+    "A sociedade de propósito específico que vai gerir o objeto pode ser constituída depois da assinatura do contrato."
+   ],
+   "c": 0,
+   "x": "A parceria público-privada (PPP) tem duas modalidades. Na concessão ADMINISTRATIVA, a Administração é a usuária direta ou indireta dos serviços, ainda que o contrato envolva obra ou instalação de bens: é o caso do centro administrativo. Na concessão PATROCINADA, há tarifa paga pelos usuários MAIS contraprestação do parceiro público. A B é a pegadinha: contraprestação pública existe nas duas; o que caracteriza a patrocinada é ela se somar à tarifa. A C inverte a regra: a concessão comum é a que não tem contraprestação pecuniária do poder público, e a PPP administrativa dispensa tarifa. A D erra porque o prazo da PPP vai de 5 a 35 anos, incluída eventual prorrogação. A E erra porque a sociedade de propósito específico deve ser constituída ANTES da celebração do contrato.",
+   "f": "Lei nº 11.079/2004, art. 2º, §§ 1º a 4º, art. 5º, I, e art. 9º."
+  },
+  {
+   "id": "20261220-006",
+   "m": "eco",
+   "r": "Política fiscal: resultado primário e resultado nominal",
+   "e": "Em determinado ano, um ente público registrou, em R$ milhões, as receitas: tributos, 800; serviços e aluguéis, 120; juros recebidos, 30; e operações de crédito, 50. As despesas foram: pessoal e custeio, 700; investimentos, 160; juros da dívida, 120; e amortização da dívida, 40. Todos os valores foram efetivamente recebidos ou pagos no ano. Os resultados primário e nominal foram, respectivamente,",
+   "a": [
+    "superávit de 60 e déficit de 20.",
+    "superávit de 60 e déficit de 30.",
+    "superávit de 90 e déficit de 30.",
+    "superávit de 220 e superávit de 130.",
+    "déficit de 20 e déficit de 110."
+   ],
+   "c": 1,
+   "x": "O resultado PRIMÁRIO compara só receitas e despesas NÃO financeiras. Receitas primárias: 800 + 120 = 920. Despesas primárias: 700 + 160 = 860. Resultado: 920 − 860 = +60 (superávit). O resultado NOMINAL soma a ele os juros: +60 + 30 (recebidos) − 120 (pagos) = −30 (déficit). Operações de crédito e amortizações ficam fora dos dois, pois apenas aumentam ou reduzem a dívida. A A chega a −20 porque mistura tudo (1.000 − 1.020), incluindo empréstimos e amortização. A C soma os juros recebidos ao primário (60 + 30), mas eles são receita financeira. A D esquece os investimentos, que são despesa primária. A E toma o total geral como primário e ainda desconta os juros de novo. Repare: um ente pode economizar no primário e, mesmo assim, ter déficit nominal por causa dos juros.",
+   "f": "Finanças públicas, critério “acima da linha”: resultado primário = receitas primárias − despesas primárias; resultado nominal = resultado primário + juros recebidos − juros pagos."
+  },
+  {
+   "id": "20261220-007",
+   "m": "agp",
+   "r": "Accountability: vertical, horizontal e societal",
+   "e": "Considere três situações:\n\nI. Um Tribunal de Contas julga irregulares as contas de um gestor e lhe aplica multa.\nII. Os eleitores deixam de reeleger um prefeito por causa do seu mau desempenho.\nIII. Uma associação de moradores, com apoio da imprensa, denuncia falhas em uma obra e pressiona o governo a corrigi-las.\n\nEssas situações exemplificam, respectivamente, a accountability",
+   "a": [
+    "vertical, horizontal e societal.",
+    "horizontal, societal e vertical.",
+    "societal, vertical e horizontal.",
+    "vertical, societal e horizontal.",
+    "horizontal, vertical e societal."
+   ],
+   "c": 4,
+   "x": "Accountability é o dever de prestar contas e de responder pelos próprios atos. A HORIZONTAL ocorre entre órgãos do próprio Estado, quando um fiscaliza o outro e pode sancioná-lo: é o Tribunal de Contas (I). A VERTICAL é a relação entre governados e governantes, cujo principal instrumento é o voto, com que o eleitor premia ou pune (II). A SOCIETAL é o controle feito por associações, movimentos e imprensa, que denunciam e pressionam entre uma eleição e outra (III). A A é a troca mais comum: “vertical” não se refere a um órgão que está “acima” do gestor, e sim ao controle que vem dos cidadãos pelo voto. A B erra ao trocar a II com a III: o voto é o instrumento típico da vertical, enquanto a pressão de associações, sem voto nem poder de sanção jurídica direta, é a societal.",
+   "f": "Teoria da accountability: dimensões vertical e horizontal (O’Donnell) e accountability societal (Smulovitz e Peruzzotti)."
+  },
+  {
+   "id": "20261220-008",
+   "m": "dados",
+   "r": "Visualização: eixo truncado em gráfico de barras",
+   "e": "Um relatório mostra, em gráfico de barras, que o tempo médio de atendimento passou de 50 para 52 minutos. O eixo vertical começa em 48 minutos, e não em zero. Ao ver o gráfico, um gestor concluiu que o tempo dobrou. Assinale a afirmativa correta.",
+   "a": [
+    "O gestor tem razão, pois a altura das barras sempre representa a proporção real entre os valores.",
+    "O gráfico está adequado, pois em barras o eixo deve começar perto do menor valor, para destacar diferenças.",
+    "O eixo truncado fez a segunda barra parecer o dobro da primeira, embora o aumento real tenha sido de 4%.",
+    "O problema seria resolvido trocando as barras por um gráfico de pizza com os dois tempos médios.",
+    "O erro está nos dados, pois um gráfico com valores corretos não pode induzir a conclusões erradas."
+   ],
+   "c": 2,
+   "x": "Em gráfico de barras, o leitor compara COMPRIMENTOS. Com o eixo começando em 48, a primeira barra fica com altura 2 (50 − 48) e a segunda, com altura 4 (52 − 48): visualmente, o dobro. O aumento real, porém, foi de 2 sobre 50, ou 4%. Por isso, em barras, o eixo deve partir do ZERO. A A só valeria se o eixo começasse em zero. A B ensina justamente o que causa a distorção: destacar diferenças pequenas ampliando a escala engana em barras (em gráficos de linha, um eixo que não começa em zero pode ser aceitável, se bem sinalizado). A D erra porque a pizza mostra partes de um todo, e duas médias não formam um todo. A E erra porque dados corretos, mal representados, também induzem a conclusões falsas.",
+   "f": "Boas práticas de visualização de dados: linha de base zero em gráficos de barras e proporcionalidade entre o elemento visual e o valor."
+  },
+  {
+   "id": "20261220-009",
+   "m": "cont",
+   "r": "Ativo não circulante mantido para venda (CPC 31)",
+   "e": "Em 1º/10/X1, uma companhia classificou uma máquina como mantida para venda, pois todos os requisitos do CPC 31 foram atendidos. Nessa data, a máquina tinha custo de R$ 800.000,00 e depreciação acumulada de R$ 300.000,00, sem perda por desvalorização. O valor justo era de R$ 470.000,00, e as despesas de venda, de R$ 20.000,00. Até a classificação, a depreciação era de R$ 10.000,00 por mês. Em 31/12/X1, a máquina ainda não havia sido vendida, e o valor justo e as despesas de venda eram os mesmos. No balanço dessa data, a máquina deve ser apresentada por",
+   "a": [
+    "R$ 450.000,00.",
+    "R$ 470.000,00.",
+    "R$ 480.000,00.",
+    "R$ 490.000,00.",
+    "R$ 500.000,00."
+   ],
+   "c": 0,
+   "x": "O ativo mantido para venda é medido pelo MENOR entre o valor contábil e o valor justo menos as despesas de venda. Valor contábil: 800.000 − 300.000 = 500.000. Valor justo líquido: 470.000 − 20.000 = 450.000. O menor é 450.000, e a diferença de 50.000 vai para o resultado como perda. Além disso, a partir da classificação a DEPRECIAÇÃO CESSA; por isso, em 31/12, sem mudança nos valores, a máquina continua por 450.000. A B esquece de descontar as despesas de venda. A C desconta as despesas do valor contábil (500.000 − 20.000), e não do valor justo. A D soma as despesas ao valor justo em vez de subtrair. A E mantém o valor contábil e ignora a perda. Quem continuasse a depreciar por três meses chegaria a 420.000, também errado.",
+   "f": "CPC 31 (Ativo Não Circulante Mantido para Venda e Operação Descontinuada): mensuração pelo menor entre valor contábil e valor justo menos despesas de venda; vedação à depreciação após a classificação."
+  },
+  {
+   "id": "20261220-010",
+   "m": "aud",
+   "r": "Respostas aos riscos: testes de controle (NBC TA 330)",
+   "e": "Ao auditar uma companhia, Renata identificou risco significativo no reconhecimento de receitas. Ela pretende confiar nos controles que a empresa mantém sobre esse risco. Os controles foram testados na auditoria do ano anterior, funcionaram bem e não mudaram desde então. Nos termos da NBC TA 330, Renata",
+   "a": [
+    "pode usar a evidência do ano anterior, pois controles sem mudança só precisam ser testados uma vez a cada três auditorias.",
+    "pode dispensar os procedimentos substantivos sobre as receitas, se os controles forem considerados efetivos.",
+    "pode concluir que os controles são efetivos com base apenas em indagação à administração.",
+    "deve testar, no período corrente, a efetividade operacional desses controles.",
+    "não pode confiar nos controles, pois riscos significativos só admitem procedimentos substantivos."
+   ],
+   "c": 3,
+   "x": "Quando o auditor planeja confiar em controles sobre um risco SIGNIFICATIVO, deve testá-los no PERÍODO CORRENTE, mesmo que não tenham mudado. A A é a grande pegadinha: a regra de testar ao menos uma vez a cada três auditorias existe, mas vale para controles que não mudaram e que não tratam de risco significativo. A B erra porque, seja qual for o risco avaliado, o auditor deve executar procedimentos substantivos para cada classe de transações, saldo de conta e divulgação relevante; controle efetivo pode reduzir a extensão, mas não eliminar. A C erra porque a indagação sozinha não basta: deve ser combinada com outros procedimentos, como inspeção, observação ou reexecução. A E erra porque a norma permite confiar nos controles, desde que testados no período.",
+   "f": "NBC TA 330 (Resposta do Auditor aos Riscos Avaliados), itens 10, 14, 15 e 18."
+  },
+  {
+   "id": "20261220-011",
+   "m": "trib",
+   "r": "Administração tributária: certidões (arts. 205 a 207 do CTN)",
+   "e": "A empresa Delta quer participar de uma licitação e precisa provar a sua regularidade fiscal perante a União. Ela tem dois débitos tributários: um está parcelado, com as prestações em dia, e o outro já foi constituído, mas ainda não venceu. Com base no Código Tributário Nacional, assinale a afirmativa correta.",
+   "a": [
+    "Delta tem direito a certidão negativa, pois o parcelamento extingue o crédito tributário.",
+    "Delta só obterá prova de regularidade se depositar o montante integral dos dois débitos.",
+    "Delta tem direito a certidão em que constem os débitos, mas que produz os mesmos efeitos da certidão negativa.",
+    "Delta receberá certidão positiva sem efeito de regularidade, pois a existência de qualquer débito impede esse efeito.",
+    "Delta deve aguardar até 30 dias, prazo que o Código fixa para o fornecimento da certidão negativa."
+   ],
+   "c": 2,
+   "x": "É a chamada certidão POSITIVA COM EFEITOS DE NEGATIVA. Pelo CTN, tem os mesmos efeitos da negativa a certidão de que constem créditos: (1) NÃO VENCIDOS; (2) em curso de cobrança executiva com PENHORA efetivada; ou (3) com exigibilidade SUSPENSA. O débito parcelado está suspenso, e o outro ainda não venceu: Delta se enquadra nos dois pontos. A A erra porque o parcelamento SUSPENDE a exigibilidade, não extingue o crédito; o débito existe e aparece na certidão. A B erra porque o depósito integral é apenas uma das causas de suspensão, e o parcelamento é outra, suficiente por si. A D ignora a regra do art. 206. A E erra o prazo: a certidão deve ser fornecida em até 10 dias da entrada do requerimento na repartição.",
+   "f": "CTN, art. 151, II e VI, art. 205, parágrafo único, e art. 206."
+  },
+  {
+   "id": "20261220-012",
+   "m": "prev",
+   "r": "Benefícios: decadência e prescrição (art. 103 da Lei 8.213/1991)",
+   "e": "Pedro, maior e capaz, recebeu a primeira prestação da sua aposentadoria do Regime Geral em março de 2019. Em novembro de 2026, descobriu que o INSS errou o cálculo da renda inicial e ajuizou ação para revisar o ato de concessão e cobrar as diferenças. Nunca havia feito pedido de revisão. Com base na Lei nº 8.213/1991 e na jurisprudência do Superior Tribunal de Justiça, assinale a afirmativa correta.",
+   "a": [
+    "O direito à revisão já decaiu, pois o prazo é de cinco anos, contados do recebimento da primeira prestação.",
+    "O direito à revisão não decaiu, mas estão prescritas as diferenças vencidas há mais de cinco anos do ajuizamento da ação.",
+    "O direito à revisão não decaiu, e Pedro pode cobrar todas as diferenças desde março de 2019.",
+    "O prazo de decadência só começou em novembro de 2026, quando Pedro tomou conhecimento do erro.",
+    "Se Pedro tivesse pedido a revisão ao INSS, o prazo de decadência recomeçaria do zero a partir desse pedido."
+   ],
+   "c": 1,
+   "x": "Há dois prazos diferentes. DECADÊNCIA: 10 anos para revisar o ato de concessão, contados do primeiro dia do mês seguinte ao recebimento da primeira prestação. No caso, começou em 1º/4/2019, e em novembro de 2026 ainda não terminou. PRESCRIÇÃO: 5 anos para cobrar parcelas vencidas. Assim, Pedro revisa o benefício, mas só recebe as diferenças dos cinco anos anteriores à ação. A A aplica à revisão o prazo das parcelas. A C acerta a decadência, mas esquece a prescrição. A D erra o início da contagem: vale o recebimento da primeira prestação, e não a descoberta do erro. A E contraria a tese do STJ: o prazo de dez anos é único e não se suspende, não se interrompe nem se renova com pedido administrativo de revisão.",
+   "f": "Lei nº 8.213/1991, art. 103, caput e parágrafo único; STJ, Tema Repetitivo 1.370."
+  },
+  {
+   "id": "20261220-013",
+   "m": "legt",
+   "r": "IRPJ: pessoas jurídicas obrigadas ao lucro real (art. 14 da Lei 9.718/1998)",
+   "e": "Cinco empresas, que funcionaram durante todo o ano-calendário anterior, querem apurar o IRPJ pelo lucro presumido. Considerando apenas os dados informados e o art. 14 da Lei nº 9.718/1998, pode fazer essa opção a empresa que",
+   "a": [
+    "obteve receita total de R$ 90 milhões no ano-calendário anterior, com a venda de móveis no mercado interno.",
+    "atua como sociedade corretora de títulos e valores mobiliários, com receita total anual de R$ 20 milhões.",
+    "presta, de forma cumulativa e contínua, os serviços próprios de factoring, com receita total anual de R$ 10 milhões.",
+    "tem receita total anual de R$ 30 milhões e recebe lucros de uma filial que mantém em outro país.",
+    "obteve receita total de R$ 60 milhões no ano-calendário anterior, parte dela com a exportação direta de calçados que fabrica no Brasil."
+   ],
+   "c": 4,
+   "x": "A lei obriga ao LUCRO REAL, entre outras, as empresas com receita total acima de R$ 78 milhões no ano anterior, as do setor financeiro, as de factoring e as que têm lucros, rendimentos ou ganhos de capital ORIUNDOS DO EXTERIOR. A fabricante de calçados não cai em nenhum caso: fica abaixo do limite, e vender para fora não significa ter lucro gerado no exterior, pois a atividade é exercida no Brasil. Essa é a pegadinha que separa a E da D: na D, a filial estrangeira gera lucro lá fora, o que obriga ao lucro real mesmo com receita baixa. A A supera o limite de R$ 78 milhões. A B e a C são obrigadas pela ATIVIDADE, seja qual for a receita: corretora de títulos e factoring não podem optar pelo presumido.",
+   "f": "Lei nº 9.718/1998, art. 13 e art. 14, I, II, III e VI; Ato Declaratório Interpretativo SRF nº 5/2001 (exportação direta não impede a opção pelo lucro presumido)."
+  },
+  {
+   "id": "20261220-014",
+   "m": "ci",
+   "r": "OMC: Acordo sobre Medidas Sanitárias e Fitossanitárias (SPS)",
+   "e": "Um país membro da OMC suspeita que certa fruta importada possa trazer uma praga às suas lavouras, mas as provas científicas sobre o risco ainda são insuficientes. Segundo o Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias (SPS), esse país",
+   "a": [
+    "pode adotar medida provisória com base na informação pertinente disponível, devendo buscar mais dados e rever a medida em prazo razoável.",
+    "não pode adotar nenhuma medida enquanto não houver prova científica conclusiva do risco.",
+    "pode adotar medida definitiva, sem necessidade de revisão, pois a proteção fitossanitária dispensa base científica.",
+    "só pode adotar medida idêntica à prevista em norma internacional, vedado nível de proteção mais alto.",
+    "só pode adotar a medida depois de autorização do Órgão de Solução de Controvérsias da OMC."
+   ],
+   "c": 0,
+   "x": "A regra do Acordo SPS é que a medida se baseie em princípios científicos e não seja mantida sem evidência suficiente. Há, porém, uma saída para a incerteza: quando a evidência é INSUFICIENTE, o membro pode agir PROVISORIAMENTE com a informação pertinente disponível, desde que procure obter dados adicionais e reveja a medida em prazo razoável. A B ignora essa exceção e exigiria esperar o dano. A C cai no extremo oposto: a base científica é exigida, e a medida provisória precisa ser revista. A D erra porque o membro pode adotar nível de proteção mais alto que o das normas internacionais, se houver justificativa científica ou avaliação de risco adequada. A E inventa uma autorização prévia: o Órgão de Solução de Controvérsias atua em disputas já instauradas.",
+   "f": "Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias (OMC), Artigo 2.2, Artigo 3.3 e Artigo 5.7."
+  },
+  {
+   "id": "20261220-015",
+   "m": "adu",
+   "r": "Imposto de Importação: hipóteses de não incidência (art. 71 do Regulamento Aduaneiro)",
+   "e": "A respeito da incidência do Imposto de Importação, nos termos do Regulamento Aduaneiro (Decreto nº 6.759/2009), assinale a afirmativa correta.",
+   "a": [
+    "O imposto incide sobre mercadoria corretamente descrita nos documentos de transporte que chegue ao País por erro comprovado de expedição, ainda que seja devolvida ao exterior.",
+    "O imposto incide sobre mercadoria estrangeira destruída sob controle aduaneiro, sem ônus para a Fazenda Nacional, antes do desembaraço.",
+    "O imposto incide sobre mercadoria nacional enviada ao exterior em consignação e que retorne por não ter sido vendida no prazo autorizado.",
+    "O imposto, em regra, não incide sobre mercadoria objeto de pena de perdimento, mas incide se ela tiver sido consumida ou revendida.",
+    "O imposto não incide sobre mercadoria objeto de pena de perdimento, mesmo que ela não seja localizada."
+   ],
+   "c": 3,
+   "x": "Se a mercadoria é objeto de PERDIMENTO, ela passa à União, e por isso, em regra, não se cobra o imposto. A lógica muda quando o perdimento não pode ser efetivado: se a mercadoria NÃO FOR LOCALIZADA, tiver sido CONSUMIDA ou REVENDIDA, o imposto incide. Logo, a D está correta, e a E erra por ignorar essa exceção. A A descreve hipótese de não incidência: erro comprovado de expedição, com redestinação ou devolução ao exterior. A B também: destruição sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço. A C erra porque a mercadoria nacional que retorna é, em regra, considerada estrangeira, mas a lei excetua alguns casos, entre eles o da consignação não vendida no prazo autorizado.",
+   "f": "Decreto nº 6.759/2009 (Regulamento Aduaneiro), art. 70, I, e art. 71, I, III e VI; Decreto-Lei nº 37/1966, art. 1º."
+  }
+ ]
+}

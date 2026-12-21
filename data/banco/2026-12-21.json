@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-21",
+ "titulo": "Questões do dia 21/12/2026",
+ "questoes": [
+  {
+   "id": "20261221-001",
+   "m": "port",
+   "r": "Sintaxe: predicativo do sujeito e predicativo do objeto",
+   "e": "Em cada frase abaixo, um termo foi escrito em maiúsculas. Assinale a alternativa em que esse termo exerce a função de predicativo do objeto.",
+   "a": [
+    "Os fiscais chegaram CANSADOS à alfândega depois da operação.",
+    "A chefia designou um servidor EXPERIENTE para o caso.",
+    "A comissão julgou IMPROCEDENTE a impugnação apresentada.",
+    "O processo permanece PARADO desde o mês de março.",
+    "A equipe analisou documentos IMPORTANTES retirados do cofre."
+   ],
+   "c": 2,
+   "x": "O predicativo do objeto atribui uma qualidade ao objeto direto por meio de um verbo transitivo (julgar, considerar, achar, eleger). O teste prático é trocar o objeto por pronome: “a comissão julgou-a IMPROCEDENTE”. O termo continua lá, porque não faz parte do objeto, e sim do predicado: é predicativo do objeto (C). Na A, “cansados” se refere ao sujeito “os fiscais” num verbo intransitivo: é predicativo do sujeito (predicado verbo-nominal). Na D, “permanece” é verbo de ligação, e “parado” é predicativo do sujeito. Na B e na E, o pronome engole o adjetivo (“designou-o”, “analisou-os”), sinal de que “experiente” e “importantes” são adjuntos adnominais, partes do próprio objeto.",
+   "f": "Sintaxe da oração: predicativo do sujeito, predicativo do objeto e adjunto adnominal (teste da substituição do objeto pelo pronome oblíquo)."
+  },
+  {
+   "id": "20261221-002",
+   "m": "ingl",
+   "r": "Gramática: quantificadores (little, a little, few, a few)",
+   "e": "Read the text: “The audit team started the review late on Friday. They had __________ time left, so they could not check all the invoices before the deadline.” Choose the option that correctly completes the text.",
+   "a": [
+    "little",
+    "a little",
+    "few",
+    "a few",
+    "many"
+   ],
+   "c": 0,
+   "x": "“Time” é substantivo incontável, então só cabem “little” ou “a little” (“few”, “a few” e “many” acompanham contáveis no plural, como “few invoices”), o que elimina C, D e E. A diferença entre os dois que sobram é de sentido: “little” (sem artigo) é negativo, significa “pouco, quase nenhum, insuficiente”; “a little” é positivo, significa “um pouco, algum, o suficiente”. A segunda frase diz que, por isso, a equipe NÃO conseguiu conferir todas as notas: a ideia é de falta de tempo, logo “little” (A). A B é a mais tentadora, mas “a little time left” sugeriria que ainda havia algum tempo útil, o que não combina com a consequência negativa introduzida por “so”.",
+   "f": "Gramática inglesa: quantifiers com substantivos contáveis e incontáveis (little/a little; few/a few; many/much)."
+  },
+  {
+   "id": "20261221-003",
+   "m": "rlm",
+   "r": "Probabilidade: evento complementar (pelo menos um sucesso)",
+   "e": "Em uma operação, três cargas são selecionadas para conferência física. A probabilidade de que a conferência de cada carga revele alguma irregularidade é de 20%, de forma independente das demais. A probabilidade de que pelo menos uma das três cargas apresente irregularidade é:",
+   "a": [
+    "0,008",
+    "0,600",
+    "0,512",
+    "0,488",
+    "0,384"
+   ],
+   "c": 3,
+   "x": "“Pelo menos um” se resolve pelo complementar: P(pelo menos uma) = 1 − P(nenhuma). A chance de uma carga estar regular é 1 − 0,2 = 0,8. Como as conferências são independentes, P(nenhuma irregular) = 0,8 × 0,8 × 0,8 = 0,512. Logo, P(pelo menos uma) = 1 − 0,512 = 0,488 (D). A C (0,512) é justamente a probabilidade de nenhuma irregularidade, erro de quem esquece de subtrair de 1. A B soma 0,2 + 0,2 + 0,2, o que não vale porque os eventos não são mutuamente exclusivos. A A (0,2³) é a chance de as três serem irregulares, e a E (3 × 0,2 × 0,8² = 0,384) é a chance de exatamente uma.",
+   "f": "Probabilidade: regra do evento complementar, P(A) = 1 − P(não A), e regra do produto para eventos independentes."
+  },
+  {
+   "id": "20261221-004",
+   "m": "const",
+   "r": "Direitos fundamentais: extradição (art. 5º, LI e LII)",
+   "e": "Um Estado estrangeiro formulou ao Brasil pedidos de extradição envolvendo pessoas de diferentes nacionalidades. À luz da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "O brasileiro nato pode ser extraditado quando o crime for hediondo ou equiparado.",
+    "O brasileiro naturalizado pode ser extraditado por qualquer crime comum, ainda que praticado depois da naturalização.",
+    "O estrangeiro pode ser extraditado por crime político, desde que exista tratado de extradição com o Estado requerente.",
+    "O brasileiro naturalizado nunca pode ser extraditado, porque tem os mesmos direitos do brasileiro nato.",
+    "O brasileiro naturalizado pode ser extraditado por comprovado envolvimento em tráfico ilícito de entorpecentes, ainda que posterior à naturalização, na forma da lei."
+   ],
+   "c": 4,
+   "x": "A Constituição traz três regras. 1) Brasileiro nato: nunca é extraditado, sem exceção (a A está errada; a natureza hedionda do crime não muda nada). 2) Brasileiro naturalizado: pode ser extraditado em dois casos, crime comum praticado ANTES da naturalização ou comprovado envolvimento em tráfico ilícito de entorpecentes, este a qualquer tempo, na forma da lei. Por isso a E está correta e a B erra ao admitir crime comum posterior. A D também erra: a própria Constituição distingue nato e naturalizado nesse ponto. 3) Estrangeiro: não será extraditado por crime político ou de opinião, proibição que nenhum tratado afasta (C errada).",
+   "f": "CF/1988, art. 5º, LI e LII."
+  },
+  {
+   "id": "20261221-005",
+   "m": "adm",
+   "r": "Lei 8.112/1990: formas de vacância",
+   "e": "Ao estudar a Lei 8.112/1990, um candidato montou listas de institutos ligados ao cargo público. Assinale a alternativa que contém apenas formas de vacância do cargo público.",
+   "a": [
+    "Reintegração, exoneração e demissão.",
+    "Exoneração, readaptação e posse em outro cargo inacumulável.",
+    "Aposentadoria, reversão e falecimento.",
+    "Demissão, recondução e promoção.",
+    "Aproveitamento, falecimento e exoneração."
+   ],
+   "c": 1,
+   "x": "Vacância é a desocupação do cargo. O art. 33 da Lei 8.112/1990 lista: exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento. A B traz só itens dessa lista. A pegadinha está nas formas de PROVIMENTO (art. 8º), que ocupam o cargo: nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução. Reintegração (A), reversão (C), recondução (D) e aproveitamento (E) são provimento, não vacância. Note que promoção e readaptação aparecem nas duas listas: o servidor deixa um cargo vago e, ao mesmo tempo, provê outro.",
+   "f": "Lei 8.112/1990, arts. 8º e 33."
+  },
+  {
+   "id": "20261221-006",
+   "m": "eco",
+   "r": "Elasticidade-renda da demanda e classificação dos bens",
+   "e": "Em determinada região, a renda média das famílias aumentou 10%, e, mantidos constantes os preços e os demais fatores, a quantidade demandada de certo bem caiu 4%. Com base nessas informações, assinale a afirmativa correta.",
+   "a": [
+    "O bem é normal de luxo, com elasticidade-renda igual a 2,5.",
+    "O bem é normal e necessário, com elasticidade-renda igual a 0,4.",
+    "O bem é inferior, com elasticidade-renda igual a −0,4.",
+    "O bem é necessariamente de Giffen, pois a quantidade caiu quando a renda subiu.",
+    "O bem é inferior, com elasticidade-renda igual a −2,5."
+   ],
+   "c": 2,
+   "x": "Elasticidade-renda = variação % da quantidade ÷ variação % da renda = −4% ÷ 10% = −0,4. Sinal negativo significa bem inferior: a família compra menos dele quando fica mais rica (C). A E inverte a divisão (10 ÷ 4) e erra o valor. A B esquece o sinal: elasticidade positiva entre 0 e 1 seria bem normal necessário. A A seria bem de luxo (elasticidade maior que 1). A D é a pegadinha: todo bem de Giffen é inferior, mas nem todo inferior é de Giffen. Giffen se define pela reação ao PREÇO (demanda sobe quando o preço sobe), informação que o enunciado não dá.",
+   "f": "Microeconomia: elasticidade-renda da demanda (Ey = ΔQ% / ΔY%); bens normais (necessários e de luxo), inferiores e de Giffen."
+  },
+  {
+   "id": "20261221-007",
+   "m": "agp",
+   "r": "Liderança: transformacional e transacional",
+   "e": "Helena chefia uma equipe de fiscalização. Ela compartilha com os servidores uma visão de futuro para a unidade, serve de exemplo de conduta, incentiva que questionem procedimentos antigos e propõe soluções novas, e acompanha individualmente o desenvolvimento de cada um. O estilo de Helena corresponde, segundo Bass, à liderança:",
+   "a": [
+    "transformacional.",
+    "transacional, baseada em recompensa contingente.",
+    "laissez-faire.",
+    "autocrática.",
+    "situacional, no estilo determinar."
+   ],
+   "c": 0,
+   "x": "Bass descreve a liderança transformacional por quatro componentes, todos presentes no caso: influência idealizada (servir de exemplo), motivação inspiracional (visão de futuro), estímulo intelectual (questionar procedimentos e propor soluções) e consideração individualizada (atenção ao desenvolvimento de cada um). Logo, A. A B é a mais tentadora: a liderança transacional se apoia em trocas, recompensando metas cumpridas e corrigindo desvios, sem buscar mudar valores e aspirações. A C é a ausência de liderança. A D concentra decisões no chefe, o oposto de estimular questionamentos. A E (Hersey e Blanchard) é um estilo diretivo, de instruções detalhadas, indicado para liderados de baixa maturidade.",
+   "f": "Teoria da liderança transformacional e transacional (Burns; Bass); modelo situacional de Hersey e Blanchard."
+  },
+  {
+   "id": "20261221-008",
+   "m": "dados",
+   "r": "Tipos de dados: escalas de medida (nominal, ordinal, intervalar e de razão)",
+   "e": "Um analista montou uma base com quatro variáveis: (I) unidade da federação de domicílio do contribuinte; (II) faixa de risco fiscal, classificada como baixa, média ou alta; (III) temperatura, em graus Celsius, registrada no armazém alfandegado; (IV) valor do tributo devido, em reais. A classificação correta das escalas de medida de I, II, III e IV é, respectivamente:",
+   "a": [
+    "nominal, nominal, razão e razão.",
+    "ordinal, ordinal, intervalar e intervalar.",
+    "nominal, ordinal, razão e intervalar.",
+    "nominal, intervalar, intervalar e razão.",
+    "nominal, ordinal, intervalar e razão."
+   ],
+   "c": 4,
+   "x": "Nominal: categorias sem ordem (UF). Ordinal: categorias com ordem, mas sem distância numérica definida (baixa < média < alta). Intervalar: números com distâncias iguais, mas zero arbitrário; 0 °C não é ausência de temperatura, por isso não se pode dizer que 20 °C é o dobro de 10 °C. Razão: zero absoluto, que significa ausência da grandeza, permitindo dizer que R$ 200 é o dobro de R$ 100. Logo, E. A C inverte as duas últimas, erro comum de quem acha que toda medida numérica é de razão. A D trata a faixa de risco como intervalar, mas não há distância mensurável entre baixa e média. A A ignora a ordem da faixa de risco.",
+   "f": "Estatística e ciência de dados: escalas de mensuração de Stevens (nominal, ordinal, intervalar e de razão)."
+  },
+  {
+   "id": "20261221-009",
+   "m": "cont",
+   "r": "Depreciação: método da soma dos dígitos dos anos",
+   "e": "Uma empresa adquiriu uma máquina por R$ 50.000, com valor residual estimado de R$ 5.000 e vida útil de 4 anos. A depreciação é calculada pelo método da soma dos dígitos dos anos, em ordem decrescente. O valor contábil da máquina ao final do 2º ano de uso é:",
+   "a": [
+    "R$ 27.500.",
+    "R$ 13.500.",
+    "R$ 15.000.",
+    "R$ 18.500.",
+    "R$ 31.500."
+   ],
+   "c": 3,
+   "x": "Valor depreciável = custo − residual = 50.000 − 5.000 = 45.000. Soma dos dígitos: 1 + 2 + 3 + 4 = 10. Em ordem decrescente: ano 1 = 4/10 × 45.000 = 18.000; ano 2 = 3/10 × 45.000 = 13.500. Depreciação acumulada = 31.500. Valor contábil = 50.000 − 31.500 = 18.500 (D). A E (31.500) é a depreciação acumulada, não o valor contábil. A B (13.500) é só a despesa do 2º ano. A A usa o método linear (45.000 ÷ 4 = 11.250 por ano; 50.000 − 22.500). A C esquece o valor residual e aplica 7/10 sobre 50.000.",
+   "f": "CPC 27 (Ativo Imobilizado): valor depreciável e métodos de depreciação; método da soma dos dígitos dos anos."
+  },
+  {
+   "id": "20261221-010",
+   "m": "aud",
+   "r": "Objetivos gerais do auditor: segurança razoável e ceticismo (NBC TA 200)",
+   "e": "Durante um treinamento sobre a NBC TA 200, foram apresentadas afirmações sobre os objetivos gerais do auditor independente. Assinale a afirmativa correta.",
+   "a": [
+    "A auditoria fornece segurança absoluta de que as demonstrações contábeis estão livres de distorção relevante.",
+    "Segurança razoável é um nível elevado, mas não absoluto, de segurança, já que a auditoria tem limitações inerentes.",
+    "Ceticismo profissional significa partir do pressuposto de que a administração da entidade é desonesta.",
+    "A elaboração das demonstrações contábeis auditadas é responsabilidade do auditor independente.",
+    "O auditor pode deixar de aplicar um procedimento necessário sempre que ele for demorado ou caro."
+   ],
+   "c": 1,
+   "x": "A NBC TA 200 exige que o auditor obtenha segurança razoável, um nível alto, mas não absoluto, porque há limitações inerentes: uso de testes por amostragem, julgamentos e estimativas, possibilidade de conluio e fraude. Por isso a B está certa e a A erra ao falar em segurança absoluta. A C distorce o ceticismo profissional: é uma postura questionadora e alerta, sem presumir nem a desonestidade nem a honestidade inquestionável da administração. A D inverte papéis: a administração elabora as demonstrações; o auditor opina sobre elas. A E contraria a norma, segundo a qual dificuldade, tempo ou custo, por si sós, não justificam omitir um procedimento sem alternativa.",
+   "f": "NBC TA 200 (R1): objetivos gerais do auditor independente e condução da auditoria em conformidade com normas de auditoria."
+  },
+  {
+   "id": "20261221-011",
+   "m": "trib",
+   "r": "Responsabilidade por sucessão: aquisição de fundo de comércio (art. 133 do CTN)",
+   "e": "A empresa Alfa adquiriu o fundo de comércio da empresa Beta e continuou a explorar a mesma atividade no local, sob outra razão social. Quatro meses após a venda, Beta iniciou nova atividade em outro ramo de comércio. Quanto aos tributos relativos ao fundo adquirido, devidos até a data da aquisição, e sem se tratar de alienação judicial, assinale a afirmativa correta.",
+   "a": [
+    "Alfa responde subsidiariamente com Beta.",
+    "Alfa responde integralmente, porque continuou a mesma atividade.",
+    "Alfa não responde, porque passou a operar sob outra razão social.",
+    "Alfa só responderia se Beta tivesse iniciado nova atividade no mesmo ramo.",
+    "Alfa responde solidariamente com Beta, mas apenas pelas multas."
+   ],
+   "c": 0,
+   "x": "Pelo art. 133 do CTN, quem adquire fundo de comércio e continua a exploração, sob a mesma ou outra razão social (por isso a C está errada), responde pelos tributos relativos ao fundo devidos até a data do ato: I) integralmente, se o alienante cessar a exploração; II) subsidiariamente com o alienante, se este prosseguir na exploração ou iniciar, dentro de seis meses da alienação, nova atividade no mesmo OU em outro ramo. Como Beta voltou a atuar em quatro meses, a responsabilidade de Alfa é subsidiária (A). A B seria correta só se Beta tivesse encerrado as atividades. A D erra porque a lei não exige o mesmo ramo. A E inventa solidariedade restrita a multas.",
+   "f": "CTN, art. 133, I e II."
+  },
+  {
+   "id": "20261221-012",
+   "m": "prev",
+   "r": "Segurados: segurado especial (art. 12, VII, da Lei 8.212/1991)",
+   "e": "Uma família explora pequena propriedade rural em regime de economia familiar, sem empregados permanentes. Sobre o enquadramento dessas pessoas como segurados especiais da Previdência Social, assinale a afirmativa correta.",
+   "a": [
+    "O produtor rural pessoa física pode ser segurado especial ainda que explore área de até 10 módulos fiscais.",
+    "O regime de economia familiar fica descaracterizado se houver qualquer ajuda eventual de terceiros.",
+    "O pescador artesanal não pode ser segurado especial, pois não explora atividade agropecuária.",
+    "O segurado especial contribui sobre seu salário de contribuição, nos mesmos moldes do contribuinte individual.",
+    "O filho maior de 16 anos que comprovadamente trabalhe com o grupo familiar pode ser segurado especial."
+   ],
+   "c": 4,
+   "x": "A Lei 8.212/1991 inclui como segurado especial, além do produtor rural, o cônjuge ou companheiro e o filho maior de 16 anos (ou equiparado) que comprovadamente trabalhem com o grupo familiar, o que torna a E correta. A A erra o limite: a área explorada pode ser de até 4 módulos fiscais. A B contraria a própria definição de regime de economia familiar, que admite o auxílio eventual de terceiros (a lei permite até a contratação de empregados por prazo determinado, dentro de limites). A C erra porque o pescador artesanal está expressamente previsto. A D confunde a forma de custeio: o segurado especial contribui sobre a receita bruta da comercialização da produção, não sobre salário de contribuição.",
+   "f": "Lei 8.212/1991, art. 12, VII, e § 1º; art. 25 (contribuição sobre a receita da comercialização da produção)."
+  },
+  {
+   "id": "20261221-013",
+   "m": "legt",
+   "r": "Processo administrativo fiscal: nulidades (arts. 59 e 60 do Decreto 70.235/1972)",
+   "e": "Na impugnação a um auto de infração, o contribuinte alegou diversas nulidades. Considerando o Decreto 70.235/1972, assinale a afirmativa correta.",
+   "a": [
+    "Qualquer incorreção ou omissão no auto de infração acarreta, necessariamente, a sua nulidade.",
+    "A decisão proferida por autoridade competente nunca é nula, ainda que tenha havido preterição do direito de defesa.",
+    "Quando puder decidir o mérito a favor do sujeito passivo a quem aproveitaria a nulidade, a autoridade não a pronunciará nem mandará repetir o ato.",
+    "O auto de infração lavrado por pessoa incompetente é apenas anulável e pode ser convalidado pela chefia.",
+    "A nulidade de qualquer ato alcança todos os atos do processo, inclusive os anteriores a ele."
+   ],
+   "c": 2,
+   "x": "O art. 59 declara nulos os atos e termos lavrados por pessoa incompetente e os despachos e decisões proferidos por autoridade incompetente ou com preterição do direito de defesa. Assim, a D erra ao falar em mera anulabilidade, e a B erra porque a preterição do direito de defesa gera nulidade mesmo com autoridade competente. O § 3º do art. 59 traz a regra da C: se o mérito puder ser decidido a favor de quem se beneficiaria da nulidade, ela não é pronunciada (economia processual). A A contraria o art. 60: outras irregularidades e omissões não geram nulidade e são sanadas quando prejudicarem o sujeito passivo. A E contraria o § 1º do art. 59: a nulidade só atinge os atos posteriores que dela dependam ou sejam consequência.",
+   "f": "Decreto 70.235/1972, art. 59, I e II, §§ 1º e 3º, e art. 60."
+  },
+  {
+   "id": "20261221-014",
+   "m": "ci",
+   "r": "Mercosul: Protocolo de Ouro Preto e estrutura institucional",
+   "e": "Sobre o Protocolo de Ouro Preto, de 1994, e a estrutura institucional do Mercosul, assinale a afirmativa correta.",
+   "a": [
+    "O Protocolo de Ouro Preto criou o Mercosul e fixou o prazo para a formação do mercado comum.",
+    "O Protocolo atribuiu ao Mercosul personalidade jurídica de direito internacional e definiu uma estrutura institucional de natureza intergovernamental.",
+    "As decisões dos órgãos do Mercosul são tomadas por maioria simples dos Estados Partes.",
+    "A Comissão de Comércio é o órgão superior, responsável pela condução política do processo de integração.",
+    "O Protocolo instituiu órgãos supranacionais, cujas normas se aplicam diretamente nos Estados Partes, sem necessidade de incorporação."
+   ],
+   "c": 1,
+   "x": "O Mercosul foi criado pelo Tratado de Assunção (1991), não por Ouro Preto (A errada). O Protocolo de Ouro Preto definiu a estrutura institucional do bloco e lhe deu personalidade jurídica de direito internacional (B correta). Os órgãos são intergovernamentais, não supranacionais: as normas, em regra, precisam ser incorporadas aos ordenamentos internos (E errada), e as decisões são tomadas por consenso e com a presença de todos os Estados Partes (C errada). O órgão superior, encarregado da condução política, é o Conselho do Mercado Comum; o Grupo Mercado Comum é o executivo, e a Comissão de Comércio assiste o GMC na política comercial comum (D errada).",
+   "f": "Protocolo de Ouro Preto (1994), arts. 1º, 2º, 3º, 34 e 37; Tratado de Assunção (1991)."
+  },
+  {
+   "id": "20261221-015",
+   "m": "adu",
+   "r": "Regimes aduaneiros especiais: loja franca",
+   "e": "Uma empresa pretende operar sob o regime aduaneiro especial de loja franca. Assinale a afirmativa correta sobre esse regime.",
+   "a": [
+    "Permite vender apenas mercadorias estrangeiras, pois as nacionais não se beneficiam do regime.",
+    "Admite pagamento exclusivamente em moeda estrangeira conversível.",
+    "Pode ser instalada em qualquer ponto da zona secundária de município que possua aeroporto internacional.",
+    "Permite a estabelecimento instalado em zona primária de porto ou aeroporto alfandegado vender mercadoria nacional ou estrangeira a passageiro em viagem internacional.",
+    "Permite a venda a qualquer pessoa residente no País, ainda que não esteja em viagem internacional, desde que pague o imposto de importação."
+   ],
+   "c": 3,
+   "x": "Loja franca (o conhecido free shop de portos e aeroportos) é o regime que permite a estabelecimento instalado em zona primária de porto ou aeroporto alfandegado vender mercadoria nacional ou estrangeira a passageiro em viagem internacional, com a mercadoria estrangeira admitida com suspensão de tributos (D). A A erra porque mercadoria nacional também pode ser vendida. A B reproduz a regra antiga: a legislação passou a admitir pagamento em moeda nacional ou estrangeira. A C erra o local: o regime pressupõe zona primária (há também as lojas francas de fronteira, mas em cidades gêmeas definidas em lei, não em qualquer município com aeroporto). A E foge da essência do regime, que se destina a quem está em viagem internacional.",
+   "f": "Decreto-Lei 1.455/1976, art. 15; Regulamento Aduaneiro (Decreto 6.759/2009), regime de loja franca."
+  }
+ ]
+}

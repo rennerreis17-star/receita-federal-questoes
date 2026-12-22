@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-22",
+ "titulo": "Questões do dia 22/12/2026",
+ "questoes": [
+  {
+   "id": "20261222-001",
+   "m": "port",
+   "r": "Semântica: ambiguidade estrutural",
+   "e": "Na redação de relatórios fiscais, a ambiguidade deve ser evitada, pois um mesmo trecho pode admitir duas leituras. Assinale a alternativa em que a frase NÃO apresenta ambiguidade.",
+   "a": [
+    "O auditor viu o contribuinte saindo da repartição.",
+    "O auditor, saindo da repartição, viu o contribuinte.",
+    "O chefe informou ao analista que seu pedido de férias fora negado.",
+    "A secretária comunicou à diretora que ela seria transferida.",
+    "O fiscal analisou os contratos e as notas fiscais antigas."
+   ],
+   "c": 1,
+   "x": "Na B, o gerúndio “saindo da repartição” está isolado por vírgulas logo depois do sujeito, funcionando como oração reduzida que se refere a “o auditor”: só há uma leitura possível. Na A, a mesma oração reduzida vem depois do objeto, e não se sabe quem saía da repartição, o auditor ou o contribuinte. Na C, o possessivo “seu” pode remeter ao chefe ou ao analista; na D, o pronome “ela” pode retomar a secretária ou a diretora. Na E, o adjetivo “antigas” concorda com o termo mais próximo (concordância atrativa), e fica em aberto se só as notas eram antigas ou também os contratos. A ambiguidade estrutural nasce da posição dos termos, por isso se resolve reordenando a frase ou explicitando o referente.",
+   "f": "Semântica e estilística: ambiguidade por posição de termos, por pronome possessivo e pessoal e por concordância atrativa do adjetivo."
+  },
+  {
+   "id": "20261222-002",
+   "m": "ingl",
+   "r": "Compreensão: propósito e tom do autor",
+   "e": "Read the text and answer the question.\n\n“Pre-filled tax returns are often praised as a gift to taxpayers: the agency gathers data from employers and banks, and the citizen simply checks and submits. Yet convenience can breed complacency. When a form arrives already completed, many people click ‘confirm’ without reading it, and errors made by third parties quietly become the taxpayer’s own responsibility. Agencies that adopt pre-filling should therefore pair it with clear warnings and simple ways to correct mistakes.”\n\nThe author’s main purpose is to",
+   "a": [
+    "celebrate pre-filled returns as an innovation that eliminates filing errors.",
+    "argue that pre-filled returns should be abolished because they harm taxpayers.",
+    "describe, in neutral terms, how tax agencies collect data from employers and banks.",
+    "acknowledge a benefit of pre-filled returns while warning of a risk and recommending safeguards.",
+    "blame employers and banks for most of the errors found in tax returns."
+   ],
+   "c": 3,
+   "x": "O texto segue a estrutura clássica de concessão e ressalva: reconhece a vantagem (“praised as a gift”, conveniência), introduz a crítica com “Yet” (a conveniência gera acomodação e o contribuinte assume erros de terceiros) e fecha com uma recomendação marcada por “therefore … should pair it with clear warnings”. Isso é exatamente a alternativa D. A A está errada porque o autor diz o contrário: os erros continuam e passam a ser do contribuinte. A B exagera: o autor não pede a extinção, pede salvaguardas. A C descreve só a primeira frase e ignora o tom crítico. A E distorce: os terceiros podem errar, mas o foco é o descuido de quem confirma sem ler.",
+   "f": "Leitura e interpretação: identificação do propósito do autor por meio de marcadores de contraste (yet) e de conclusão (therefore) e do modal should para recomendação."
+  },
+  {
+   "id": "20261222-003",
+   "m": "rlm",
+   "r": "Combinatória: arranjo simples com restrição",
+   "e": "Uma equipe de fiscalização tem 8 servidores, entre eles Ana. Para uma operação, serão escolhidos três servidores distintos para as funções de coordenador, subcoordenador e secretário. Sabendo que Ana não pode ocupar a função de secretário, o número de maneiras diferentes de fazer a escolha é",
+   "a": [
+    "294.",
+    "336.",
+    "252.",
+    "56.",
+    "210."
+   ],
+   "c": 0,
+   "x": "As funções são diferentes, então a ordem importa: é arranjo. Sem restrição, há 8 × 7 × 6 = 336 escolhas (alternativa B, a armadilha de quem esquece a condição). Comece pela função restrita: o secretário pode ser qualquer um dos 7 servidores que não são Ana; o coordenador, qualquer um dos 7 restantes (Ana volta a ser opção); o subcoordenador, qualquer um dos 6 que sobram: 7 × 7 × 6 = 294. Pelo complementar: casos com Ana secretária = 7 × 6 = 42, e 336 − 42 = 294. A C (7 × 6 × 6 = 252) e a E (7 × 6 × 5 = 210) excluem Ana de todas as funções ou erram o número de candidatos; a D (56) é combinação C(8,3), que ignora a diferença entre as funções.",
+   "f": "Princípio fundamental da contagem e arranjo simples: A(n,p) = n!/(n − p)!; contagem pelo complementar."
+  },
+  {
+   "id": "20261222-004",
+   "m": "const",
+   "r": "Poder Executivo: substituição, sucessão e dupla vacância (arts. 79 a 83)",
+   "e": "A respeito da substituição e da sucessão do Presidente da República, assinale a afirmativa correta, de acordo com a Constituição Federal.",
+   "a": [
+    "Vagando os cargos de Presidente e de Vice-Presidente no terceiro ano do mandato, far-se-á eleição direta noventa dias depois de aberta a última vaga.",
+    "Em caso de impedimento do Presidente e do Vice-Presidente, será chamado ao exercício da Presidência, em primeiro lugar, o Presidente do Senado Federal.",
+    "Os eleitos em razão da vacância dos cargos de Presidente e de Vice-Presidente iniciarão novo mandato de quatro anos.",
+    "O Presidente da República pode ausentar-se do País por até trinta dias sem licença do Congresso Nacional.",
+    "Vagando os cargos de Presidente e de Vice-Presidente nos dois primeiros anos do mandato, far-se-á eleição noventa dias depois de aberta a última vaga, e os eleitos apenas completarão o período de seus antecessores."
+   ],
+   "c": 4,
+   "x": "Na dupla vacância, o art. 81 distingue dois momentos. Nos dois primeiros anos do mandato, há eleição direta 90 dias depois de aberta a última vaga; nos dois últimos anos, a eleição é feita pelo Congresso Nacional, 30 dias depois da última vaga, na forma da lei. Em ambos os casos os eleitos só completam o período dos antecessores (mandato-tampão, art. 81, § 2º). Por isso a E está certa e a C está errada. A A erra porque o terceiro ano já está nos dois últimos anos do mandato: a eleição é indireta, em 30 dias. A B inverte a ordem do art. 80: primeiro o Presidente da Câmara, depois o do Senado e, por último, o do STF. A D erra o prazo: sem licença do Congresso, a ausência não pode passar de 15 dias, sob pena de perda do cargo (art. 83).",
+   "f": "Constituição Federal, arts. 79, 80, 81, caput e §§ 1º e 2º, e 83."
+  },
+  {
+   "id": "20261222-005",
+   "m": "adm",
+   "r": "Poder de polícia: ciclo e delegação a pessoas de direito privado (Tema 532 do STF)",
+   "e": "Determinado Município criou, por lei, uma sociedade de economia mista de capital majoritariamente público para fiscalizar o trânsito e aplicar multas, atividade que ela exerce com exclusividade e fora de qualquer regime de concorrência. A respeito do poder de polícia e de sua delegação, assinale a afirmativa correta.",
+   "a": [
+    "O poder de polícia jamais pode ser delegado a pessoa jurídica de direito privado, ainda que integrante da Administração indireta, por ser atividade típica de Estado.",
+    "Segundo o STF, é possível delegar a essa entidade todas as fases do ciclo de polícia, inclusive a ordem de polícia, que consiste na criação primária das limitações.",
+    "Segundo o STF, é constitucional a delegação, por lei, do poder de polícia a pessoa jurídica de direito privado integrante da Administração indireta, de capital majoritariamente público, que preste exclusivamente serviço público de atuação própria do Estado em regime não concorrencial, inclusive para a aplicação de multas.",
+    "A autoexecutoriedade está presente em todos os atos de polícia, de modo que a multa aplicada pela entidade pode ser cobrada diretamente do patrimônio do infrator, sem necessidade de execução judicial.",
+    "Uma concessionária privada de rodovia pode aplicar multas de trânsito sempre que o contrato de concessão o autorizar, independentemente de lei."
+   ],
+   "c": 2,
+   "x": "O ciclo de polícia tem quatro fases: ordem (a norma que cria a limitação), consentimento (licença, autorização), fiscalização e sanção. No Tema 532 da repercussão geral, o STF admitiu a delegação, por meio de lei, das fases de consentimento, fiscalização e sanção a pessoas jurídicas de direito privado da Administração indireta que tenham capital majoritariamente público e prestem exclusivamente serviço público próprio de Estado em regime não concorrencial. Esse é o caso do enunciado, e a C está certa. A A ignora esse entendimento. A B erra porque a ordem de polícia, por ser criação primária de limitações, não é delegável. A D erra porque a autoexecutoriedade não alcança a cobrança forçada de multa, que depende de execução fiscal. A E erra porque a delegação exige lei e entidade da Administração indireta, não basta um contrato com empresa privada.",
+   "f": "STF, RE 633.782 (Tema 532 da repercussão geral); conceito de poder de polícia no CTN, art. 78."
+  },
+  {
+   "id": "20261222-006",
+   "m": "eco",
+   "r": "Orçamento: princípios orçamentários",
+   "e": "Sobre os princípios orçamentários previstos na Constituição Federal e na Lei nº 4.320/1964, assinale a afirmativa correta.",
+   "a": [
+    "O princípio da exclusividade proíbe, sem exceção, que a lei orçamentária anual contenha qualquer dispositivo estranho à previsão da receita e à fixação da despesa.",
+    "O princípio da universalidade determina que a lei orçamentária anual contenha todas as receitas e despesas dos Poderes, fundos, órgãos e entidades da Administração.",
+    "O princípio da não afetação veda a vinculação da receita de qualquer tributo a órgão, fundo ou despesa.",
+    "Pelo princípio da anualidade, os créditos especiais e extraordinários nunca podem ter vigência além do exercício financeiro em que foram autorizados.",
+    "O princípio do orçamento bruto permite que as receitas sejam registradas pelo valor líquido, já deduzidas as despesas de arrecadação."
+   ],
+   "c": 1,
+   "x": "A universalidade exige que todas as receitas e despesas constem da lei orçamentária (Lei 4.320, arts. 2º a 4º; na Constituição, a LOA abrange os orçamentos fiscal, de investimento das estatais e da seguridade social, art. 165, § 5º). Por isso a B está certa. A A esquece as exceções do art. 165, § 8º: a LOA pode autorizar a abertura de créditos suplementares e a contratação de operações de crédito, inclusive por antecipação de receita. A C generaliza indevidamente: o art. 167, IV, veda a vinculação da receita de impostos, não de todos os tributos (taxas e contribuições podem ser vinculadas). A D ignora o art. 167, § 2º: créditos especiais e extraordinários autorizados nos últimos quatro meses do exercício podem ser reabertos no exercício seguinte. A E inverte o orçamento bruto, que exige registro pelo valor total, sem deduções (Lei 4.320, art. 6º).",
+   "f": "Constituição Federal, arts. 165, §§ 5º e 8º, e 167, IV e § 2º; Lei nº 4.320/1964, arts. 2º a 6º."
+  },
+  {
+   "id": "20261222-007",
+   "m": "agp",
+   "r": "Avaliação de desempenho: vieses do avaliador (efeito halo)",
+   "e": "Paulo, chefe de uma seção da Receita, costuma ser rigoroso nas avaliações de desempenho e deu notas medianas à maioria da equipe. Ao avaliar Lúcia, porém, impressionado com a pontualidade exemplar da servidora, atribuiu-lhe nota máxima em todos os quesitos, inclusive em qualidade dos relatórios, embora os relatórios dela tivessem sido devolvidos várias vezes ao longo do ano por erros. O erro de avaliação cometido por Paulo é denominado",
+   "a": [
+    "tendência central.",
+    "leniência.",
+    "efeito de recência.",
+    "erro de contraste.",
+    "efeito halo."
+   ],
+   "c": 4,
+   "x": "No efeito halo, uma característica marcante do avaliado (positiva ou negativa) contamina a avaliação de todos os outros quesitos. Foi o que houve: a pontualidade de Lúcia levou Paulo a dar nota máxima até em qualidade dos relatórios, apesar das devoluções por erro. Logo, a resposta é a E. Não é leniência (B), que é a tendência de ser benevolente com todos os avaliados, e o enunciado diz que Paulo é rigoroso com a equipe. Não é tendência central (A), que é concentrar as notas no meio da escala para evitar extremos; aqui houve nota máxima. Não é recência (C), porque o critério não foi um fato recente: as falhas ocorreram ao longo do ano. O erro de contraste (D) consiste em avaliar alguém em comparação com o colega avaliado antes, e não com o padrão.",
+   "f": "Gestão de pessoas: avaliação de desempenho e erros do avaliador (efeito halo, leniência, tendência central, recência e contraste)."
+  },
+  {
+   "id": "20261222-008",
+   "m": "dados",
+   "r": "IA generativa: tokens e janela de contexto",
+   "e": "Uma analista colou, de uma só vez, o texto integral de um processo de 900 páginas em um assistente baseado em modelo de linguagem de grande porte (LLM) e pediu um resumo. O resumo tratou bem das primeiras partes, mas não mencionou nenhum fato das centenas de páginas finais, e o modelo chegou a afirmar que o documento terminava em um despacho da página 300. A explicação mais plausível e a providência adequada são:",
+   "a": [
+    "o texto excedeu a janela de contexto do modelo, isto é, o limite de tokens que ele consegue considerar de uma vez; convém dividir o documento em partes, resumir cada uma e depois consolidar, ou usar recuperação de trechos relevantes.",
+    "a temperatura estava baixa demais, o que impede o modelo de ler textos longos; basta aumentá-la para o máximo.",
+    "o modelo sofreu sobreajuste (overfitting) às primeiras páginas durante a conversa; é preciso retreiná-lo com o processo completo.",
+    "cada token corresponde sempre a uma página inteira, e o modelo só aceita 300 tokens; o problema se resolve convertendo o texto para PDF.",
+    "o modelo aprendeu permanentemente o início do processo e apagou da memória o final; é necessário reiniciar o servidor."
+   ],
+   "c": 0,
+   "x": "LLMs processam texto em tokens (pedaços de palavras), e cada modelo tem uma janela de contexto, o máximo de tokens que considera em uma interação. O que excede esse limite é truncado ou ignorado, e o modelo pode até afirmar com segurança que o documento acaba antes do fim real, uma forma de alucinação induzida. A solução prática é dividir o material (resumir por blocos e consolidar) ou usar recuperação (RAG), enviando só os trechos pertinentes: alternativa A. A B erra: a temperatura regula a aleatoriedade da geração, não a quantidade de texto lida. A C confunde conceitos: sobreajuste ocorre no treinamento, e o modelo não é treinado durante a conversa. A D erra a noção de token, que é uma fração de palavra, não uma página. A E erra porque o modelo não aprende permanentemente com o que o usuário cola no chat.",
+   "f": "Fundamentos de IA generativa: tokenização, janela de contexto, truncamento, alucinação e geração aumentada por recuperação (RAG)."
+  },
+  {
+   "id": "20261222-009",
+   "m": "cont",
+   "r": "Propriedade para investimento (CPC 28): método do valor justo",
+   "e": "Em 1º/1/X1, a Cia. Alfa adquiriu um edifício para obter renda de aluguel, pagando R$ 2.000.000, além de R$ 100.000 de custos de transação (escritura, registro e honorários). A companhia adota o método do valor justo para suas propriedades para investimento. Em 31/12/X1, o valor justo do edifício era de R$ 2.300.000. Desconsiderando as receitas de aluguel e os efeitos tributários, o efeito da mensuração do edifício nas demonstrações de X1 é:",
+   "a": [
+    "ganho de R$ 300.000 no resultado; saldo do ativo de R$ 2.300.000.",
+    "ganho de R$ 200.000 em outros resultados abrangentes; saldo do ativo de R$ 2.300.000.",
+    "despesa de depreciação no resultado; saldo do ativo inferior a R$ 2.100.000.",
+    "ganho de R$ 200.000 no resultado; saldo do ativo de R$ 2.300.000.",
+    "nenhum efeito no resultado; saldo do ativo de R$ 2.100.000."
+   ],
+   "c": 3,
+   "x": "A propriedade para investimento é mensurada inicialmente pelo custo, incluídos os custos de transação: 2.000.000 + 100.000 = 2.100.000. Depois, pelo método do valor justo, o ativo é ajustado ao valor justo, sem depreciação, e a variação vai para o resultado do período: 2.300.000 − 2.100.000 = 200.000 de ganho. Logo, a D está certa. A A erra porque esquece de capitalizar os custos de transação e calcula o ganho sobre 2.000.000. A B confunde com a lógica de reavaliação (CPC 27), em que o ganho iria para outros resultados abrangentes; no CPC 28, a variação do valor justo afeta o resultado. A C descreve o método do custo, que não foi o escolhido. A E ignora a mensuração subsequente ao valor justo.",
+   "f": "CPC 28 – Propriedade para Investimento, itens 20, 30, 33 e 35."
+  },
+  {
+   "id": "20261222-010",
+   "m": "aud",
+   "r": "Planejamento da auditoria (NBC TA 300): estratégia global e plano de auditoria",
+   "e": "Sobre o planejamento da auditoria de demonstrações contábeis, nos termos da NBC TA 300, assinale a afirmativa correta.",
+   "a": [
+    "O planejamento é uma fase isolada, concluída antes do início dos procedimentos, e não pode ser alterado no curso do trabalho.",
+    "O plano de auditoria é mais genérico que a estratégia global e é ele que define o alcance, a época e a direção da auditoria.",
+    "A estratégia global estabelece o alcance, a época e a direção da auditoria e orienta o plano de auditoria, que descreve a natureza, a época e a extensão dos procedimentos de avaliação de risco e dos procedimentos adicionais.",
+    "É vedado ao auditor discutir elementos do planejamento com a administração da entidade, porque isso compromete a eficácia da auditoria.",
+    "Em auditorias recorrentes, o planejamento é dispensável, pois o auditor já conhece a entidade."
+   ],
+   "c": 2,
+   "x": "A NBC TA 300 separa dois produtos do planejamento. A estratégia global, mais ampla, define alcance, época e direção da auditoria e serve de guia para o plano. O plano de auditoria, mais detalhado, descreve natureza, época e extensão dos procedimentos de avaliação de risco e dos procedimentos adicionais. Essa é a afirmativa C. A B inverte os papéis. A A erra porque o planejamento é contínuo e iterativo: estratégia e plano devem ser atualizados quando surgem fatos novos ou resultados inesperados. A D exagera: o auditor pode discutir elementos do planejamento com a administração para facilitar o trabalho, só deve tomar cuidado para não tornar os procedimentos previsíveis demais. A E erra porque a norma se aplica também a trabalhos recorrentes; a experiência anterior só torna o planejamento mais eficiente.",
+   "f": "NBC TA 300 (R1) – Planejamento da Auditoria de Demonstrações Contábeis, itens 7, 9 e 10, e orientações de aplicação."
+  },
+  {
+   "id": "20261222-011",
+   "m": "trib",
+   "r": "Suspensão do crédito: moratória (arts. 152 a 155 do CTN)",
+   "e": "Sobre a moratória, causa de suspensão da exigibilidade do crédito tributário, assinale a afirmativa correta, de acordo com o Código Tributário Nacional.",
+   "a": [
+    "A moratória em caráter individual pode ser concedida por despacho da autoridade administrativa, independentemente de autorização em lei.",
+    "A concessão de moratória em caráter individual gera direito adquirido ao beneficiado, que não pode tê-la revogada.",
+    "A lei concessiva de moratória não pode circunscrever sua aplicabilidade a determinada região do território da entidade tributante.",
+    "A União pode conceder moratória em caráter geral de tributos estaduais e municipais em qualquer hipótese, por ser o ente central da Federação.",
+    "Revogada a moratória individual porque o beneficiado agiu com dolo, o crédito é cobrado com juros de mora e penalidade, e o tempo entre a concessão e a revogação não se computa para fins de prescrição."
+   ],
+   "c": 4,
+   "x": "O art. 155 do CTN diz que a moratória individual não gera direito adquirido e é revogada de ofício quando o beneficiado não cumpria ou deixou de cumprir as condições. Com dolo ou simulação, cobra-se o crédito com juros de mora e penalidade, e o tempo entre concessão e revogação não conta para a prescrição. Sem dolo, cobra-se sem penalidade, e a revogação só cabe antes de prescrito o direito. A E está certa. A A erra porque a moratória individual depende de lei autorizadora (art. 152, II). A B contraria o art. 155, caput. A C contraria o art. 152, parágrafo único, que permite limitar a moratória a determinada região ou a determinada classe ou categoria de sujeitos passivos. A D erra porque a moratória heterônoma da União só é possível quando concedida simultaneamente para os tributos federais e para as obrigações de direito privado (art. 152, I, b).",
+   "f": "CTN, arts. 151, I, 152, 153, 154 e 155."
+  },
+  {
+   "id": "20261222-012",
+   "m": "prev",
+   "r": "Custeio: decadência e prescrição das contribuições (Súmula Vinculante 8)",
+   "e": "Durante fiscalização de uma empresa, a equipe da Receita discute qual é o prazo para constituir e cobrar contribuições previdenciárias patronais não declaradas. Assinale a afirmativa correta.",
+   "a": [
+    "Aplicam-se os prazos de cinco anos do CTN, pois os dispositivos da Lei nº 8.212/1991 que fixavam prazos de dez anos foram declarados inconstitucionais pelo STF, já que prescrição e decadência tributárias são matérias reservadas a lei complementar.",
+    "Continua válido o prazo decadencial de dez anos da Lei nº 8.212/1991, pois a lei ordinária pode dispor livremente sobre as contribuições sociais.",
+    "As contribuições previdenciárias não têm natureza tributária, de modo que se aplicam os prazos gerais do Código Civil.",
+    "O prazo é de trinta anos, por analogia ao regime aplicado aos depósitos do FGTS.",
+    "O prazo de decadência é de dez anos e o de prescrição é de cinco anos, conforme a Lei nº 8.212/1991."
+   ],
+   "c": 0,
+   "x": "As contribuições previdenciárias são tributos (contribuições sociais do art. 195 da CF). O art. 146, III, b, da Constituição reserva à lei complementar as normas gerais sobre obrigação, lançamento, crédito, prescrição e decadência tributários. Por isso o STF editou a Súmula Vinculante 8, que declarou inconstitucionais os arts. 45 e 46 da Lei 8.212/1991, que previam dez anos para decadência e prescrição; depois a LC 128/2008 os revogou. Valem os cinco anos do CTN (arts. 150, § 4º, 173 e 174), e a A está certa. A B e a E insistem nos prazos decenais já afastados. A C nega a natureza tributária das contribuições, contrariando a jurisprudência do STF. A D usa uma analogia indevida: o FGTS não é tributo, e as contribuições seguem as regras do CTN.",
+   "f": "CF, arts. 146, III, b, e 195; Súmula Vinculante 8 do STF; CTN, arts. 150, § 4º, 173 e 174; LC nº 128/2008."
+  },
+  {
+   "id": "20261222-013",
+   "m": "legt",
+   "r": "Reforma Tributária: princípios do art. 145, § 3º, da Constituição (EC 132/2023)",
+   "e": "A Emenda Constitucional nº 132/2023 incluiu na Constituição Federal um rol expresso de princípios que o Sistema Tributário Nacional deve observar (art. 145, § 3º). Assinale a alternativa que contém apenas princípios expressamente arrolados nesse dispositivo.",
+   "a": [
+    "Simplicidade, transparência, neutralidade e progressividade.",
+    "Justiça tributária, cooperação, legalidade estrita e capacidade contributiva.",
+    "Simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente.",
+    "Transparência, eficiência, seletividade e defesa do consumidor.",
+    "Simplicidade, cooperação, não cumulatividade e anterioridade."
+   ],
+   "c": 2,
+   "x": "O art. 145, § 3º, incluído pela EC 132/2023, determina que o Sistema Tributário Nacional observe cinco princípios: simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente. A lista completa está na C. O § 4º complementa: as alterações na legislação tributária buscarão atenuar efeitos regressivos. As outras alternativas misturam princípios do rol com ideias que existem em outros pontos do sistema, mas não nesse parágrafo. Capacidade contributiva está no § 1º do mesmo artigo; legalidade e anterioridade estão no art. 150; não cumulatividade e seletividade são técnicas de certos tributos; neutralidade é um vetor do IBS e da CBS, e não item do § 3º. É a típica pegadinha da FGV: alternativas que começam certas e terminam com um intruso.",
+   "f": "Constituição Federal, art. 145, §§ 3º e 4º, incluídos pela EC nº 132/2023."
+  },
+  {
+   "id": "20261222-014",
+   "m": "ci",
+   "r": "Incoterms 2020: regra DPU (Delivered at Place Unloaded)",
+   "e": "Uma exportadora brasileira vendeu máquinas a um importador estrangeiro na condição DPU, com entrega em terminal designado no porto de destino, conforme os Incoterms 2020. Assinale a afirmativa correta sobre essa operação.",
+   "a": [
+    "O risco passa ao comprador quando as máquinas são colocadas a bordo do navio no porto de embarque.",
+    "O desembaraço de importação e o pagamento dos tributos no país de destino cabem ao vendedor.",
+    "O vendedor é obrigado a contratar seguro da carga em favor do comprador.",
+    "O vendedor assume riscos e custos até que as máquinas sejam descarregadas do meio de transporte e postas à disposição do comprador no local designado; o desembaraço de exportação cabe ao vendedor e o de importação, ao comprador.",
+    "A regra DPU substituiu, na versão de 2020, a antiga regra DDP."
+   ],
+   "c": 3,
+   "x": "DPU é a única regra dos Incoterms 2020 em que o vendedor entrega a mercadoria já descarregada no local designado de destino; até esse momento, riscos e custos (inclusive o da descarga) são dele. Como na maioria das regras, o vendedor faz o desembaraço de exportação e o comprador, o de importação. Logo, a D está certa. A A descreve a entrega do FOB. A B descreve o DDP, a única regra em que o vendedor também desembaraça a importação e paga os tributos no destino. A C erra porque a obrigação de contratar seguro em favor do comprador só existe no CIF e no CIP. A E erra porque o DPU substituiu o antigo DAT (Delivered at Terminal) da versão 2010; o DDP continua existindo.",
+   "f": "Incoterms 2020 (Câmara de Comércio Internacional), regras DPU, DAP, DDP, FOB, CIF e CIP."
+  },
+  {
+   "id": "20261222-015",
+   "m": "adu",
+   "r": "Valoração aduaneira: ordem dos métodos do Acordo de Valoração",
+   "e": "Na apuração do valor aduaneiro de uma importação, a fiscalização concluiu que o valor de transação não podia ser aceito. Sobre a aplicação dos métodos previstos no Acordo de Valoração Aduaneira (Acordo sobre a Implementação do Artigo VII do GATT 1994), assinale a afirmativa correta.",
+   "a": [
+    "Os métodos substitutivos podem ser aplicados em qualquer ordem, a critério da autoridade aduaneira, conforme o que for mais conveniente à fiscalização.",
+    "Aplicam-se, sucessivamente, os métodos do valor de mercadorias idênticas, de mercadorias similares, dedutivo, computado e do último recurso, sendo que a ordem entre o dedutivo e o computado pode ser invertida a pedido do importador.",
+    "A pedido do importador, pode-se inverter a ordem entre o método do valor de transação e o de mercadorias idênticas.",
+    "No método do último recurso, admite-se usar como base o preço de venda, no mercado interno do país de importação, de mercadorias produzidas nesse país.",
+    "O valor de transação é sempre inaplicável quando comprador e vendedor são vinculados, devendo-se passar automaticamente ao segundo método."
+   ],
+   "c": 1,
+   "x": "O Acordo de Valoração tem seis métodos, aplicados em ordem sequencial: 1) valor de transação; 2) valor de mercadorias idênticas; 3) valor de mercadorias similares; 4) método dedutivo, que parte do preço de revenda no país importador; 5) método computado, que parte do custo de produção; 6) último recurso, com critérios razoáveis compatíveis com o Acordo. A única inversão admitida é entre o 4º e o 5º método, a pedido do importador (art. 4 do Acordo): alternativa B. A A e a C contrariam essa ordem obrigatória. A D descreve uma das bases vedadas no último recurso (art. 7.2 do Acordo). A E erra porque a vinculação, por si só, não impede o uso do valor de transação; ele é aceito se a vinculação não influenciou o preço (art. 1.2).",
+   "f": "Acordo de Valoração Aduaneira (art. VII do GATT 1994), arts. 1º a 7º; Regulamento Aduaneiro (Decreto nº 6.759/2009)."
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-23",
+ "titulo": "Questões do dia 23/12/2026",
+ "questoes": [
+  {
+   "id": "20261223-001",
+   "m": "port",
+   "r": "Concordância verbal: verbos impessoais (haver e fazer)",
+   "e": "Ao revisar um relatório de fiscalização, Marta, analista da Receita, encontrou frases com problemas de concordância. Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "a": [
+    "Haviam muitos processos pendentes na delegacia no fim do exercício.",
+    "Deve haver novas diligências antes da conclusão do lançamento.",
+    "Fazem três anos que o contribuinte não apresenta a declaração.",
+    "Podem haver divergências entre as informações prestadas pelas empresas.",
+    "Houveram atrasos na entrega das obrigações acessórias do trimestre."
+   ],
+   "c": 1,
+   "x": "O verbo haver no sentido de existir ou acontecer e o verbo fazer indicando tempo decorrido são impessoais: não têm sujeito e ficam sempre na 3ª pessoa do singular. Quando formam locução verbal, a impessoalidade passa para o auxiliar, que também fica no singular. Por isso está correta a B: “Deve haver novas diligências”. Na D, o erro é exatamente o auxiliar no plural (“Podem haver”); o certo é “Pode haver divergências”. Na A e na E, haver significa existir/ocorrer, logo “Havia muitos processos” e “Houve atrasos”. Na C, fazer indica tempo decorrido: “Faz três anos”. Atenção: se o haver for trocado por existir, o verbo passa a concordar com o sujeito (“Existiam muitos processos”).",
+   "f": "Gramática normativa: concordância dos verbos impessoais haver (existir, ocorrer) e fazer (tempo decorrido), inclusive em locuções verbais."
+  },
+  {
+   "id": "20261223-002",
+   "m": "ingl",
+   "r": "Tempos verbais: present perfect e simple past",
+   "e": "A tax office is preparing an English version of its annual report. Choose the sentence that is grammatically correct in standard English.",
+   "a": [
+    "The agency has launched the new electronic filing system last year.",
+    "Since 2020, the number of electronic returns grew every single year.",
+    "When have you submitted your return to the tax office?",
+    "How long do you work for the customs service? For ten years.",
+    "The auditors have already reviewed most of the invoices this week."
+   ],
+   "c": 4,
+   "x": "O present perfect (have/has + particípio) liga o passado ao presente e combina com marcadores de período ainda não encerrado, como already, this week, since e for. Por isso a E está correta: “this week” ainda está em curso e “already” reforça a ideia. A A erra porque “last year” é um momento passado concluído, que exige simple past: “launched … last year”. A B erra no sentido oposto: “Since 2020” indica um período que chega até hoje, pedindo “has grown”. A C erra porque perguntas com “When” pedem um momento definido, logo simple past: “When did you submit…?”. A D usa o presente simples para uma situação que começou no passado e continua: o correto é “How long have you worked…?”.",
+   "f": "Gramática inglesa: uso do present perfect com since, for, already e this week, e do simple past com marcadores de tempo encerrado (last year, when)."
+  },
+  {
+   "id": "20261223-003",
+   "m": "rlm",
+   "r": "Porcentagem: variações percentuais sucessivas",
+   "e": "A arrecadação de certo tributo em um município aumentou 20% em 2024, em relação a 2023, e diminuiu 25% em 2025, em relação a 2024. Para que a arrecadação de 2026 volte a ser exatamente igual à de 2023, ela deverá aumentar, em relação a 2025, aproximadamente:",
+   "a": [
+    "11,1%",
+    "5,0%",
+    "10,0%",
+    "12,5%",
+    "15,0%"
+   ],
+   "c": 0,
+   "x": "Variações percentuais sucessivas se multiplicam, não se somam. Tomando a arrecadação de 2023 como 100: em 2024 ela vai a 100 × 1,20 = 120; em 2025, a 120 × 0,75 = 90. Para voltar de 90 a 100, o fator necessário é 100/90 ≈ 1,111, ou seja, um aumento de cerca de 11,1% (alternativa A). A B (5%) resulta de somar −25% e +20% e trocar o sinal, erro típico de quem soma percentuais. A C (10%) confunde a queda de 10 pontos sobre a base 100 com a variação relativa sobre a base 90: como a base atual é menor, o percentual de recuperação precisa ser maior que 10%. A D e a E não correspondem a nenhuma conta correta.",
+   "f": "Matemática financeira básica: fator de variação (1 + i) e composição de variações sucessivas, Vfinal = Vinicial × (1 + i1) × (1 + i2)."
+  },
+  {
+   "id": "20261223-004",
+   "m": "const",
+   "r": "Administração Pública: estabilidade do servidor (art. 41)",
+   "e": "Carlos foi nomeado, após aprovação em concurso público, para cargo de provimento efetivo na Administração federal. Considerando o regime de estabilidade previsto na Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "Carlos adquirirá estabilidade após dois anos de efetivo exercício, desde que aprovado no estágio probatório.",
+    "Se o cargo de Carlos, já estável, for extinto, ele será exonerado e receberá indenização proporcional ao tempo de serviço.",
+    "Uma vez estável, Carlos somente poderá perder o cargo em virtude de sentença judicial transitada em julgado.",
+    "Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho de Carlos por comissão instituída para essa finalidade.",
+    "Se Carlos, estável, for demitido e a demissão for invalidada por sentença judicial, ele será reintegrado, e o eventual ocupante da vaga, se estável, será exonerado sem direito a indenização."
+   ],
+   "c": 3,
+   "x": "O art. 41, § 4º, da Constituição exige, como condição para adquirir a estabilidade, a avaliação especial de desempenho por comissão instituída para essa finalidade: é a alternativa D. A A erra o prazo: desde a EC 19/1998 são três anos de efetivo exercício. A B erra a consequência: extinto o cargo ou declarada sua desnecessidade, o servidor estável fica em disponibilidade, com remuneração proporcional ao tempo de serviço, até ser aproveitado em outro cargo; não há exoneração. A C esquece duas hipóteses: o estável também perde o cargo por processo administrativo com ampla defesa e por procedimento de avaliação periódica de desempenho, na forma de lei complementar. A E erra o destino do ocupante da vaga: ele é reconduzido ao cargo de origem, sem indenização, aproveitado em outro cargo ou posto em disponibilidade, e não exonerado.",
+   "f": "Constituição Federal, art. 41, caput, §§ 1º a 4º (redação da EC 19/1998)."
+  },
+  {
+   "id": "20261223-005",
+   "m": "adm",
+   "r": "Organização administrativa: desconcentração e descentralização",
+   "e": "Em um mesmo ano, (I) a Receita Federal reorganizou sua estrutura interna, criando uma nova delegacia especializada, e (II) foi criada por lei uma autarquia federal para executar determinado serviço público. Sobre essas formas de distribuição de competências, assinale a afirmativa correta.",
+   "a": [
+    "A criação da nova delegacia (I) é exemplo de descentralização por serviços, pois transfere a titularidade de uma atividade a outro órgão.",
+    "A desconcentração pressupõe a criação de nova pessoa jurídica, enquanto a descentralização ocorre no interior de uma mesma pessoa jurídica.",
+    "Na situação I há desconcentração, com distribuição interna de competências e manutenção da hierarquia; na situação II há descentralização por outorga, e a autarquia se sujeita a controle finalístico (tutela), sem subordinação hierárquica.",
+    "Na descentralização por delegação (ou colaboração), a Administração transfere ao concessionário particular a titularidade do serviço público.",
+    "Entre a União e a autarquia criada na situação II há relação hierárquica, o que permite ao Ministro supervisor avocar livremente as competências da entidade."
+   ],
+   "c": 2,
+   "x": "Desconcentração é a repartição de competências dentro de uma mesma pessoa jurídica, por meio da criação de órgãos (sem personalidade própria), e preserva a hierarquia: é o caso da nova delegacia, órgão da União. Descentralização é a transferência de atividade para outra pessoa, física ou jurídica. Por outorga (ou por serviços), a lei cria ou autoriza entidade da Administração indireta e lhe transfere titularidade e execução; o vínculo é de controle finalístico, a chamada tutela ou supervisão ministerial, e não de hierarquia. Por isso a C está correta e a E está errada. A A confunde os institutos, porque órgão não é outra pessoa. A B inverte os conceitos. A D erra porque, na delegação a particulares (concessão e permissão), transfere-se apenas a execução: a titularidade continua com o poder público.",
+   "f": "Decreto-Lei 200/1967, arts. 4º e 10; doutrina de Direito Administrativo sobre desconcentração, descentralização por outorga e por delegação."
+  },
+  {
+   "id": "20261223-006",
+   "m": "eco",
+   "r": "Elasticidade-preço cruzada: bens substitutos e complementares",
+   "e": "Um estudo da administração tributária estimou que, quando o preço do bem X aumenta 10%, coeteris paribus, a quantidade demandada do bem Y aumenta 4% e a quantidade demandada do bem Z diminui 6%. Com base nesses dados, é correto afirmar que:",
+   "a": [
+    "X e Y são bens substitutos, com elasticidade-preço cruzada de 0,4, e X e Z são bens complementares, com elasticidade-preço cruzada de −0,6.",
+    "X e Y são bens complementares, com elasticidade-preço cruzada de 0,4, e X e Z são bens substitutos, com elasticidade-preço cruzada de −0,6.",
+    "Y é um bem inferior, pois sua demanda aumentou quando o preço de X subiu.",
+    "X e Y são bens substitutos, com elasticidade-preço cruzada de 2,5, e X e Z são complementares, com elasticidade-preço cruzada de −1,67.",
+    "Como as elasticidades cruzadas são, em módulo, menores que 1, os bens X, Y e Z são independentes entre si."
+   ],
+   "c": 0,
+   "x": "A elasticidade-preço cruzada mede a variação percentual da quantidade demandada de um bem dividida pela variação percentual do preço de outro. Para Y: 4% / 10% = 0,4; para Z: −6% / 10% = −0,6. Sinal positivo indica substitutos (o consumidor troca X por Y quando X encarece); sinal negativo indica complementares (encarecendo X, cai o consumo de X e também de Z, usado junto). Logo, a A está correta e a B troca os sinais. A D inverte a fórmula, colocando a variação do preço no numerador (10/4 e 10/−6). A C confunde elasticidade cruzada com elasticidade-renda: bem inferior é aquele cuja demanda cai quando a renda sobe. A E erra porque independência exige elasticidade cruzada igual (ou muito próxima) de zero; o módulo menor que 1 só indica reação pouco intensa.",
+   "f": "Microeconomia: elasticidade-preço cruzada da demanda, Exy = (ΔQy/Qy) / (ΔPx/Px); sinal positivo, substitutos; negativo, complementares; nulo, independentes."
+  },
+  {
+   "id": "20261223-007",
+   "m": "agp",
+   "r": "Motivação: teoria dos dois fatores de Herzberg",
+   "e": "A chefe de uma unidade da Receita reformou o ambiente físico, negociou melhorias na remuneração e melhorou o relacionamento com a equipe. Meses depois, uma pesquisa mostrou que as queixas diminuíram, mas o entusiasmo e o empenho dos servidores não aumentaram. À luz da teoria dos dois fatores de Herzberg, assinale a interpretação correta.",
+   "a": [
+    "O resultado contraria a teoria, pois fatores higiênicos adequados deveriam gerar motivação duradoura.",
+    "A remuneração é um fator motivacional intrínseco e, por isso, deveria ter elevado o empenho da equipe.",
+    "Satisfação e insatisfação são extremos de um mesmo contínuo; ao reduzir a insatisfação, a chefe necessariamente aumentou a satisfação.",
+    "Reconhecimento, responsabilidade e crescimento profissional são fatores higiênicos e já foram atendidos pelas medidas adotadas.",
+    "Os fatores higiênicos, ligados ao contexto do trabalho, apenas evitam a insatisfação; para elevar a motivação, a chefe deveria atuar sobre fatores motivacionais, ligados ao conteúdo do cargo, como reconhecimento, responsabilidade e crescimento."
+   ],
+   "c": 4,
+   "x": "Herzberg separa dois conjuntos de fatores. Os higiênicos (extrínsecos, do contexto): salário, condições físicas, políticas da organização, supervisão, relacionamento. Quando faltam, geram insatisfação; quando presentes, só levam ao ponto de “não insatisfação”. Os motivacionais (intrínsecos, do conteúdo do cargo): realização, reconhecimento, responsabilidade, o próprio trabalho, crescimento. Esses, sim, produzem satisfação e motivação. O caso confirma a teoria: as medidas foram todas higiênicas, por isso reduziram as queixas sem aumentar o empenho. Daí a E. A A diz que o caso contraria a teoria, quando na verdade a confirma. A B classifica o salário como motivacional, e ele é higiênico. A C nega a ideia central de Herzberg: o oposto de satisfação é a ausência de satisfação, não a insatisfação. A D troca as categorias.",
+   "f": "Teoria dos dois fatores (higiênicos e motivacionais) de Frederick Herzberg."
+  },
+  {
+   "id": "20261223-008",
+   "m": "dados",
+   "r": "Aprendizado de máquina: acurácia em bases desbalanceadas",
+   "e": "Uma equipe testou um modelo de classificação em 10.000 declarações já auditadas, das quais 100 eram fraudulentas. O modelo classificou todas as 10.000 declarações como regulares. Sobre o desempenho desse modelo, assinale a afirmativa correta.",
+   "a": [
+    "Com acurácia de 99%, o modelo é excelente para selecionar declarações para auditoria e pode ser adotado sem ajustes.",
+    "Apesar da acurácia de 99%, a revocação (recall) para a classe fraude é zero, pois o modelo não identificou nenhuma das 100 declarações fraudulentas; em bases desbalanceadas, a acurácia isolada é enganosa.",
+    "A acurácia do modelo é de apenas 1%, pois ele errou todas as declarações fraudulentas.",
+    "A precisão do modelo para a classe fraude é de 99%, igual à sua acurácia.",
+    "O problema é de sobreajuste (overfitting) e se resolve aumentando a complexidade do modelo."
+   ],
+   "c": 1,
+   "x": "Acurácia é o total de acertos sobre o total de casos: o modelo acertou as 9.900 regulares e errou as 100 fraudes, logo 9.900/10.000 = 99%. Por isso a C está errada. Mas a acurácia esconde o essencial quando uma classe é rara: a revocação da classe fraude é VP/(VP + FN) = 0/(0 + 100) = 0. O modelo não encontra nenhuma fraude, e por isso a A está errada e a B, correta. A D erra porque a precisão da classe fraude é VP/(VP + FP), e o modelo não fez nenhuma previsão positiva (0/0): a métrica nem está definida, muito menos vale 99%. A E erra o diagnóstico: o modelo apenas repete a classe majoritária, o que não é sobreajuste. Em bases desbalanceadas, use revocação, precisão, F1 e matriz de confusão, e técnicas como reamostragem ou pesos por classe.",
+   "f": "Métricas de classificação: acurácia = (VP + VN)/total; revocação = VP/(VP + FN); precisão = VP/(VP + FP); paradoxo da acurácia em classes desbalanceadas."
+  },
+  {
+   "id": "20261223-009",
+   "m": "cont",
+   "r": "Estoques (CPC 16): valor realizável líquido",
+   "e": "Em 31/12, uma indústria tinha em estoque produtos em elaboração com custo contabilizado de R$ 50.000. Para concluí-los serão necessários gastos estimados de R$ 7.000. O preço de venda estimado dos produtos acabados é de R$ 56.000, e as despesas de venda estimadas somam R$ 4.000. De acordo com o CPC 16 (R1), o estoque deve ser apresentado no balanço por:",
+   "a": [
+    "R$ 50.000, sem ajuste, pois o preço de venda estimado supera o custo.",
+    "R$ 56.000, valor de venda estimado, com reconhecimento de ganho de R$ 6.000.",
+    "R$ 50.000, sem ajuste, pois o valor realizável líquido é de R$ 52.000.",
+    "R$ 45.000, com reconhecimento de perda de R$ 5.000 no resultado do período.",
+    "R$ 45.000, com reconhecimento da redução de R$ 5.000 diretamente em outros resultados abrangentes, no patrimônio líquido."
+   ],
+   "c": 3,
+   "x": "Os estoques são mensurados pelo menor valor entre o custo e o valor realizável líquido (VRL). O VRL é o preço de venda estimado menos os custos estimados para concluir o produto e as despesas estimadas para vendê-lo: 56.000 − 7.000 − 4.000 = 45.000. Como o VRL (45.000) é menor que o custo (50.000), o estoque é reduzido em 5.000, e essa redução é despesa do período, no resultado: alternativa D. A A compara o custo com o preço bruto e ignora os gastos ainda necessários. A C desconta só as despesas de venda e esquece o custo para completar (56.000 − 4.000 = 52.000). A B viola o critério do menor valor, porque estoque não se reavalia para cima. A E erra o destino da perda, que vai para o resultado e não para o PL. Se o VRL se recuperar depois, a redução pode ser revertida até o limite do custo.",
+   "f": "CPC 16 (R1) – Estoques, itens 6 (definição de valor realizável líquido), 9 (menor valor entre custo e VRL) e 34 (reconhecimento da redução como despesa)."
+  },
+  {
+   "id": "20261223-010",
+   "m": "aud",
+   "r": "Materialidade para execução da auditoria (NBC TA 320)",
+   "e": "Ao planejar a auditoria das demonstrações de uma empresa, a equipe definiu a materialidade para as demonstrações como um todo e a materialidade para execução da auditoria. Segundo a NBC TA 320, é correto afirmar que:",
+   "a": [
+    "A materialidade para execução deve ser fixada em valor superior à materialidade para as demonstrações como um todo, para dar margem de segurança ao auditor.",
+    "Uma vez determinada no planejamento, a materialidade não pode ser revista no curso da auditoria, sob pena de comprometer a comparabilidade dos testes.",
+    "A materialidade para execução é fixada em valor inferior à materialidade para as demonstrações como um todo, para reduzir a um nível adequadamente baixo a probabilidade de que as distorções não corrigidas e não detectadas, em conjunto, excedam esta última.",
+    "A determinação da materialidade considera exclusivamente aspectos quantitativos, sendo irrelevante a natureza da distorção.",
+    "A norma fixa percentual obrigatório de 5% do lucro antes dos tributos como materialidade para as demonstrações como um todo."
+   ],
+   "c": 2,
+   "x": "A materialidade para execução é um valor menor que a materialidade global. Ela existe porque o auditor não consegue identificar todas as distorções: várias distorções pequenas, cada uma abaixo do limite global, podem somar mais que ele. Fixar um valor inferior reduz a um nível adequadamente baixo o risco de que o agregado das distorções não corrigidas e não detectadas ultrapasse a materialidade global: é a definição da C e mostra por que a A está errada. A B erra porque a norma manda revisar a materialidade quando o auditor toma conhecimento de informações que a teriam alterado no início. A D ignora que distorções podem ser relevantes pela natureza, não só pelo valor. A E erra porque a norma só dá exemplos de referenciais e percentuais; a escolha depende do julgamento profissional.",
+   "f": "NBC TA 320 – Materialidade no Planejamento e na Execução da Auditoria (definição de materialidade para execução, determinação com uso de referencial e revisão ao longo da auditoria)."
+  },
+  {
+   "id": "20261223-011",
+   "m": "trib",
+   "r": "Competência tributária e capacidade tributária ativa (arts. 7º e 8º do CTN)",
+   "e": "Lei federal atribuiu a uma autarquia as funções de arrecadar e fiscalizar determinada contribuição instituída pela União. Sobre a competência tributária e a capacidade tributária ativa, assinale a afirmativa correta, segundo o Código Tributário Nacional.",
+   "a": [
+    "A União poderia, por lei, delegar à autarquia também a competência para instituir a contribuição e fixar sua alíquota.",
+    "Uma vez conferida por lei, a atribuição das funções de arrecadar e fiscalizar é irrevogável, em respeito à segurança jurídica.",
+    "Se a União cometer a um banco privado o encargo de arrecadar a contribuição, haverá delegação de capacidade tributária ativa a pessoa de direito privado.",
+    "Se a União não instituir um imposto de sua competência, os Estados poderão instituí-lo, por aplicação do princípio da subsidiariedade.",
+    "A atribuição das funções de arrecadar ou fiscalizar tributos conferida por uma pessoa jurídica de direito público a outra compreende as garantias e os privilégios processuais que competem à pessoa jurídica que a conferiu."
+   ],
+   "c": 4,
+   "x": "Competência tributária, que é o poder de instituir o tributo por lei, é indelegável. O que se pode atribuir a outra pessoa jurídica de direito público é a capacidade tributária ativa, ou seja, as funções de arrecadar ou fiscalizar tributos ou de executar leis e atos em matéria tributária. Essa atribuição leva junto as garantias e os privilégios processuais de quem a conferiu (art. 7º, § 1º): alternativa E. A A erra porque instituir o tributo e fixar alíquota é exercer competência, que não se delega. A B contraria o § 2º: a atribuição pode ser revogada a qualquer tempo, por ato unilateral de quem a conferiu. A C contraria o § 3º: cometer a pessoa de direito privado o encargo de arrecadar não é delegação. A D contraria o art. 8º: o não exercício da competência não a transfere a outro ente.",
+   "f": "CTN, art. 7º, caput e §§ 1º a 3º, e art. 8º."
+  },
+  {
+   "id": "20261223-012",
+   "m": "prev",
+   "r": "Crimes previdenciários: apropriação indébita previdenciária (art. 168-A do CP)",
+   "e": "O sócio-administrador de uma empresa descontou da remuneração dos empregados as contribuições previdenciárias devidas por eles, mas deixou de repassá-las à previdência social no prazo legal. Sobre o crime de apropriação indébita previdenciária, assinale a afirmativa correta.",
+   "a": [
+    "É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.",
+    "A configuração do crime exige a comprovação de que o agente incorporou os valores ao seu patrimônio pessoal, com intenção de tê-los como seus.",
+    "O crime é punido com detenção de seis meses a dois anos, por ser de menor potencial ofensivo.",
+    "O crime somente se configura se o não repasse se prolongar por mais de doze meses consecutivos.",
+    "Por se tratar de crime contra a seguridade social, o processo e o julgamento competem à Justiça Estadual."
+   ],
+   "c": 0,
+   "x": "O art. 168-A, § 2º, do Código Penal prevê a extinção da punibilidade quando o agente, espontaneamente, declara, confessa e paga as contribuições e presta as informações devidas antes do início da ação fiscal: alternativa A. A B está errada porque a jurisprudência do STF e do STJ entende que basta o dolo genérico de deixar de repassar o valor descontado; não se exige o ânimo de ter a coisa como sua (animus rem sibi habendi). A C erra a pena, que é de reclusão de 2 a 5 anos e multa, e não detenção. A D inventa um prazo mínimo: o crime se consuma quando o repasse não é feito no prazo e na forma legal ou convencional. A E erra a competência: a contribuição é devida à União, por isso o crime é julgado pela Justiça Federal (art. 109, IV, da Constituição).",
+   "f": "Código Penal, art. 168-A, caput e § 2º (incluído pela Lei 9.983/2000); Constituição Federal, art. 109, IV."
+  },
+  {
+   "id": "20261223-013",
+   "m": "legt",
+   "r": "IRPF: dedução de despesas médicas",
+   "e": "Ana, contribuinte do Imposto de Renda da Pessoa Física que opta pelas deduções legais na declaração de ajuste anual, quer saber quais despesas médicas pode deduzir. De acordo com a Lei 9.250/1995, assinale a afirmativa correta.",
+   "a": [
+    "As despesas médicas estão sujeitas ao mesmo limite anual individual aplicável às despesas com instrução.",
+    "Medicamentos comprados em farmácia, desde que acompanhados de receita médica, são dedutíveis como despesa médica.",
+    "Pagamentos a dentistas, psicólogos e fisioterapeutas são dedutíveis sem limite de valor, desde que relativos ao tratamento da própria contribuinte ou de seus dependentes e não cobertos por reembolso.",
+    "Valores pagos ao médico e depois reembolsados pelo plano de saúde podem ser deduzidos integralmente, pois a despesa foi efetivamente realizada.",
+    "Mensalidades de academia de ginástica são dedutíveis quando a atividade física for recomendada por médico."
+   ],
+   "c": 2,
+   "x": "O art. 8º, II, “a”, da Lei 9.250/1995 permite deduzir pagamentos a médicos, dentistas, psicólogos, fisioterapeutas, fonoaudiólogos, terapeutas ocupacionais e hospitais, além de exames, aparelhos ortopédicos e próteses, sem limite de valor. Mas a dedução se restringe ao tratamento do contribuinte e de seus dependentes e não alcança valores cobertos por seguro ou reembolsados. Por isso a C está correta e a D, errada: o valor reembolsado não onerou o contribuinte. A A confunde as regras, porque só as despesas com instrução têm limite anual. A B erra porque medicamentos só entram quando integram a conta do hospital; comprados em farmácia, mesmo com receita, não são dedutíveis. A E erra porque academia não está entre as despesas previstas em lei, ainda que haja recomendação médica.",
+   "f": "Lei 9.250/1995, art. 8º, II, “a” e “b”, e § 2º."
+  },
+  {
+   "id": "20261223-014",
+   "m": "ci",
+   "r": "Câmbio: regimes cambiais (fixo, flutuante e flutuação suja)",
+   "e": "Sobre os regimes cambiais adotados pelos países e suas consequências para a política econômica, assinale a afirmativa correta.",
+   "a": [
+    "No regime de câmbio fixo, o banco central não precisa manter reservas internacionais, pois a taxa é definida por decreto e não depende do mercado.",
+    "No regime de flutuação suja (ou administrada), a taxa de câmbio é determinada predominantemente pelo mercado, mas o banco central intervém ocasionalmente, comprando ou vendendo divisas para reduzir a volatilidade.",
+    "No regime de câmbio flutuante puro, o banco central fixa diariamente a taxa de câmbio de acordo com a meta de inflação.",
+    "Em regime de câmbio fixo com livre mobilidade de capitais, a política monetária é plenamente autônoma e eficaz para alterar o nível de renda.",
+    "No regime de bandas cambiais, a taxa flutua livremente, sem limites, e o banco central atua apenas para fixar a taxa de juros."
+   ],
+   "c": 1,
+   "x": "Na flutuação suja, a oferta e a demanda de divisas determinam a taxa, mas o banco central faz intervenções pontuais (compra e venda de moeda estrangeira, swaps) para suavizar oscilações, sem defender um nível fixo: alternativa B. A A está errada porque manter o câmbio fixo exige reservas: o banco central precisa vender divisas quando há excesso de demanda e comprá-las quando há excesso de oferta. A C descreve o oposto do câmbio flutuante puro, em que não há intervenção e o mercado define a taxa. A D contraria o modelo Mundell-Fleming e o trilema: com câmbio fixo e livre mobilidade de capitais, o banco central perde autonomia monetária, porque precisa ajustar juros e moeda para sustentar a paridade. A E erra porque, nas bandas, a taxa flutua apenas entre um piso e um teto, e o banco central intervém nesses limites.",
+   "f": "Macroeconomia aberta: regimes cambiais (fixo, flutuante, flutuação administrada e bandas) e modelo Mundell-Fleming (trilema da política macroeconômica)."
+  },
+  {
+   "id": "20261223-015",
+   "m": "adu",
+   "r": "Imposto de Importação: base de cálculo e alíquotas",
+   "e": "Uma empresa importará dois lotes de mercadorias: um sujeito a alíquota ad valorem e outro sujeito a alíquota específica do Imposto de Importação. Sobre a base de cálculo e as alíquotas desse imposto, assinale a afirmativa correta.",
+   "a": [
+    "Quando a alíquota for ad valorem, a base de cálculo será a quantidade de mercadoria expressa na unidade de medida estabelecida.",
+    "O aumento das alíquotas do Imposto de Importação pelo Poder Executivo deve respeitar a anterioridade nonagesimal, embora seja dispensada a anterioridade anual.",
+    "O Poder Executivo pode alterar livremente as alíquotas do Imposto de Importação, sem condições ou limites fixados em lei.",
+    "Quando a alíquota for ad valorem, a base de cálculo será o valor aduaneiro; quando for específica, será a quantidade de mercadoria expressa na unidade de medida estabelecida.",
+    "A base de cálculo do imposto é o valor FOB da mercadoria declarado pelo importador, sem inclusão de frete e seguro internacionais."
+   ],
+   "c": 3,
+   "x": "O Regulamento Aduaneiro distingue a base de cálculo conforme o tipo de alíquota: valor aduaneiro, quando a alíquota é ad valorem (percentual); quantidade de mercadoria na unidade de medida estabelecida, quando a alíquota é específica (valor fixo por unidade). É a alternativa D, e a A inverte a regra. A B está errada porque o Imposto de Importação é exceção às duas anterioridades, a anual e a nonagesimal (art. 150, § 1º, da Constituição). A C também erra: o art. 153, § 1º, permite ao Executivo alterar as alíquotas, mas atendidas as condições e os limites estabelecidos em lei. A E erra porque, no Brasil, o valor aduaneiro inclui o custo de transporte e de seguro da mercadoria até o porto, aeroporto ou ponto de fronteira de entrada no território aduaneiro; não é o simples valor FOB.",
+   "f": "Regulamento Aduaneiro (Decreto 6.759/2009), arts. 75 e 77; Constituição Federal, arts. 150, § 1º, e 153, § 1º."
+  }
+ ]
+}

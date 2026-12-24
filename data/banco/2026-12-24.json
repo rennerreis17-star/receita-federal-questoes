@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-24",
+ "titulo": "Questões do dia 24/12/2026",
+ "questoes": [
+  {
+   "id": "20261224-001",
+   "m": "port",
+   "r": "Regência verbal: aspirar, visar, assistir, implicar e obedecer",
+   "e": "Ao revisar a minuta de um parecer, Helena, analista da Receita, marcou frases com possíveis desvios de regência verbal. Assinale a alternativa em que a regência do verbo está de acordo com a norma-padrão.",
+   "a": [
+    "O auditor aspirava o cargo de delegado desde que tomou posse.",
+    "O parecer visava à uniformização dos procedimentos de fiscalização.",
+    "Os servidores assistiram a palestra sobre a reforma tributária.",
+    "A nova regra implica em aumento da arrecadação no próximo exercício.",
+    "Todos os contribuintes devem obedecer as normas da legislação tributária."
+   ],
+   "c": 1,
+   "x": "Alguns verbos mudam de regência conforme o sentido. Visar, no sentido de pretender ou ter como objetivo, é transitivo indireto e exige a preposição a; diante do substantivo feminino uniformização, a preposição se funde com o artigo e surge a crase: “visava à uniformização”. Por isso a B está correta. Na A, aspirar no sentido de desejar também pede a preposição a: “aspirava ao cargo” (sem preposição, aspirar significa inspirar, sorver). Na C, assistir no sentido de ver ou presenciar é transitivo indireto: “assistiram à palestra”. Na D, implicar no sentido de acarretar é transitivo direto, sem a preposição em: “implica aumento”. Na E, obedecer é transitivo indireto: “obedecer às normas”.",
+   "f": "Gramática normativa: regência verbal dos verbos visar (pretender), aspirar (desejar), assistir (ver), implicar (acarretar) e obedecer."
+  },
+  {
+   "id": "20261224-002",
+   "m": "ingl",
+   "r": "Gramática: wish (desejos e arrependimentos)",
+   "e": "Read the text and answer.\n\n“Two years ago, the local tax office decided not to digitize its archives. Today, auditors spend hours looking for old paper files. ‘I wish we had invested in digital records back then,’ said one auditor. ‘And I wish the new system were ready now, but it will only be launched next year.’”\n\nAccording to the text, it is correct to state that the auditor",
+   "a": [
+    "is satisfied with the decision not to digitize the archives.",
+    "says that the new system is already working, although it is slow.",
+    "confirms that the office invested in digital records two years ago.",
+    "regrets a past decision and would like the new system to be available at present.",
+    "explains that the new system was launched last year, as he had wished."
+   ],
+   "c": 3,
+   "x": "A estrutura wish + past perfect (I wish we had invested) expressa arrependimento sobre algo do passado: o investimento não foi feito, e o auditor lamenta isso. Já wish + simple past (I wish the new system were ready now) expressa um desejo irreal sobre o presente: o sistema não está pronto agora. Por isso a D está correta. A A contradiz o arrependimento. A C inverte o sentido: had invested indica justamente o que não aconteceu. A B e a E erram porque o texto diz que o sistema só será lançado no próximo ano (will only be launched next year), ou seja, nem funciona hoje nem foi lançado no ano passado.",
+   "f": "Gramática inglesa: wish + past perfect (arrependimento sobre o passado) e wish + simple past/were (desejo irreal sobre o presente)."
+  },
+  {
+   "id": "20261224-003",
+   "m": "rlm",
+   "r": "Equivalências: negação da bicondicional",
+   "e": "Considere a proposição: “O contribuinte será autuado se, e somente se, omitir receitas.” Assinale a alternativa que apresenta a negação lógica dessa proposição.",
+   "a": [
+    "O contribuinte será autuado e não omitirá receitas, ou omitirá receitas e não será autuado.",
+    "O contribuinte não será autuado se, e somente se, não omitir receitas.",
+    "Se o contribuinte omitir receitas, então não será autuado.",
+    "O contribuinte não será autuado e não omitirá receitas.",
+    "O contribuinte será autuado ou omitirá receitas."
+   ],
+   "c": 0,
+   "x": "Sejam p: “será autuado” e q: “omitirá receitas”. A bicondicional p ↔ q é verdadeira quando p e q têm o mesmo valor lógico; sua negação é verdadeira exatamente quando têm valores diferentes, o que equivale à disjunção exclusiva: (p ∧ ~q) ∨ (q ∧ ~p). É o que diz a A. A B é uma armadilha: ~p ↔ ~q é equivalente à própria proposição original, e não à sua negação. A C (q → ~p) não é a negação: quando p e q são ambos falsos, a original é verdadeira e a C também é verdadeira, mas a negação deveria ter valor oposto em todas as linhas da tabela. A D só descreve um caso em que a original é verdadeira, e a E não exclui o caso p e q verdadeiros. Outra forma equivalente da negação: p ↔ ~q.",
+   "f": "Lógica proposicional: ~(p ↔ q) ≡ (p ∧ ~q) ∨ (~p ∧ q) ≡ p ↔ ~q ≡ p ⊻ q; e ~p ↔ ~q ≡ p ↔ q."
+  },
+  {
+   "id": "20261224-004",
+   "m": "const",
+   "r": "TCU: composição e escolha dos Ministros (art. 73)",
+   "e": "Em grupo de estudos, servidores da Receita Federal discutiam a composição do Tribunal de Contas da União. De acordo com a Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "O Tribunal de Contas da União é integrado por onze Ministros, tem sede no Distrito Federal e jurisdição em todo o território nacional.",
+    "Todos os Ministros do Tribunal de Contas da União são escolhidos pelo Presidente da República, após aprovação pelo Senado Federal.",
+    "Para a nomeação, exige-se mais de cinco anos de exercício de função ou de efetiva atividade profissional que exija notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública.",
+    "Os Ministros do Tribunal de Contas da União têm as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Supremo Tribunal Federal.",
+    "Dos Ministros escolhidos pelo Presidente da República, dois o serão, alternadamente, dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo critérios de antiguidade e merecimento."
+   ],
+   "c": 4,
+   "x": "O TCU é integrado por nove Ministros (não onze, o que torna a A errada). Um terço deles (três) é escolhido pelo Presidente da República, com aprovação do Senado, e dois terços (seis) pelo Congresso Nacional; por isso a B está errada. Dos três escolhidos pelo Presidente, dois vêm, alternadamente, dentre auditores (ministros substitutos) e membros do Ministério Público junto ao TCU, indicados em lista tríplice pelo Tribunal, por antiguidade e merecimento: é a E, correta. A C erra o prazo: a Constituição exige mais de dez anos de exercício de função ou atividade profissional. A D erra o paradigma: os Ministros do TCU se equiparam aos Ministros do Superior Tribunal de Justiça, não aos do STF.",
+   "f": "CF/1988, art. 73, caput, §§ 1º, 2º e 3º."
+  },
+  {
+   "id": "20261224-005",
+   "m": "adm",
+   "r": "Responsabilidade civil do Estado: ação regressiva e Tema 940 do STF",
+   "e": "Durante o expediente, Rui, motorista de uma autarquia federal, avançou o sinal vermelho com o veículo oficial e colidiu com o carro de Celso, causando-lhe prejuízo. Celso pretende ser indenizado. Considerando a Constituição Federal e a jurisprudência do Supremo Tribunal Federal, assinale a afirmativa correta.",
+   "a": [
+    "Celso pode escolher ajuizar a ação diretamente contra Rui, contra a autarquia ou contra ambos em litisconsórcio.",
+    "A autarquia somente será condenada se Celso comprovar que Rui agiu com dolo ou culpa.",
+    "A ação deve ser proposta contra a autarquia, que responde objetivamente, assegurado a ela o direito de regresso contra Rui se ele tiver agido com dolo ou culpa.",
+    "A autarquia poderá exercer o direito de regresso contra Rui independentemente de dolo ou culpa, pois a responsabilidade do Estado é objetiva.",
+    "Por integrar a Administração indireta, a autarquia responde apenas subsidiariamente, depois de esgotado o patrimônio de Rui."
+   ],
+   "c": 2,
+   "x": "O art. 37, § 6º, da Constituição consagra a responsabilidade objetiva das pessoas jurídicas de direito público e das de direito privado prestadoras de serviço público pelos danos que seus agentes, nessa qualidade, causarem a terceiros. No Tema 940, o STF fixou a tese da dupla garantia: a vítima deve acionar o Estado (ou a prestadora), sendo o agente parte ilegítima para a ação indenizatória, e o ente tem direito de regresso contra o agente nos casos de dolo ou culpa. Por isso a C está correta e a A está errada. A B erra ao exigir prova de culpa da vítima, o que contraria a responsabilidade objetiva. A D erra porque o regresso contra o agente é subjetivo, depende de dolo ou culpa. A E inverte a lógica: a responsabilidade da autarquia é direta, não subsidiária.",
+   "f": "CF/1988, art. 37, § 6º; STF, Tema 940 da repercussão geral (RE 1.027.633)."
+  },
+  {
+   "id": "20261224-006",
+   "m": "eco",
+   "r": "Política fiscal: efeito deslocamento (crowding out) no modelo IS-LM",
+   "e": "Em uma economia fechada, representada pelo modelo IS-LM, o governo aumenta seus gastos sem que o Banco Central altere a oferta de moeda. A respeito dos efeitos dessa política, assinale a afirmativa correta.",
+   "a": [
+    "Se a curva LM for vertical (caso clássico), o aumento dos gastos eleva a taxa de juros e desloca integralmente o investimento privado, sem alterar a renda de equilíbrio.",
+    "Se a economia estiver na armadilha da liquidez (LM horizontal), o efeito deslocamento será total e a política fiscal será ineficaz.",
+    "Quanto mais sensível à taxa de juros for o investimento privado, menor será o efeito deslocamento.",
+    "A expansão dos gastos públicos reduz a taxa de juros de equilíbrio, o que estimula o investimento privado.",
+    "O efeito deslocamento decorre da redução da oferta de moeda causada automaticamente pelo aumento dos gastos públicos."
+   ],
+   "c": 0,
+   "x": "O aumento dos gastos públicos desloca a IS para a direita. Com oferta de moeda constante, a maior renda eleva a demanda por moeda e, portanto, a taxa de juros, o que reduz o investimento privado: é o efeito deslocamento (crowding out). No caso clássico, a LM é vertical (demanda por moeda insensível aos juros): a renda não pode subir, e todo o gasto público adicional é compensado pela queda do investimento; por isso a A está correta. A B inverte o caso extremo: na armadilha da liquidez (LM horizontal) os juros não sobem, o crowding out é nulo e a política fiscal tem eficácia máxima. A C também inverte: quanto mais sensível aos juros for o investimento, maior a queda dele e maior o deslocamento. A D erra porque os juros sobem, e a E porque a oferta de moeda não muda; o que muda é a demanda por moeda.",
+   "f": "Macroeconomia: modelo IS-LM; eficácia da política fiscal nos casos clássico (LM vertical) e keynesiano extremo (armadilha da liquidez)."
+  },
+  {
+   "id": "20261224-007",
+   "m": "agp",
+   "r": "Gestão da mudança: modelo de Kurt Lewin",
+   "e": "Ao implantar um novo sistema de controle de processos, o chefe de uma delegacia da Receita adotou três etapas. Primeiro, reuniu a equipe, apresentou os problemas do método antigo e discutiu as razões da mudança, para reduzir resistências. Em seguida, treinou os servidores e colocou o novo sistema em operação. Por fim, revisou as normas internas, criou indicadores de uso e passou a reconhecer as boas práticas, para que o novo comportamento se consolidasse. Essas etapas correspondem, respectivamente, a",
+   "a": [
+    "planejamento, organização e controle, funções do processo administrativo clássico.",
+    "recongelamento, mudança e descongelamento, conforme o modelo de Kurt Lewin.",
+    "planejamento, execução e verificação, que esgotam as fases do ciclo PDCA.",
+    "descongelamento, mudança (ou movimento) e recongelamento, conforme o modelo de Kurt Lewin.",
+    "descongelamento, recongelamento e mudança, conforme o modelo de Kurt Lewin."
+   ],
+   "c": 3,
+   "x": "O modelo de Lewin descreve a mudança organizacional em três fases. No descongelamento, as pessoas percebem a necessidade de mudar e as velhas práticas são questionadas, reduzindo as forças restritivas (é a reunião que expõe os problemas do método antigo). Na mudança, ou movimento, novos comportamentos e técnicas são aprendidos e adotados (treinamento e implantação). No recongelamento, o novo padrão é incorporado e estabilizado por normas, indicadores e reforço positivo. Logo, a D está correta. A B e a E citam as fases certas, mas na ordem errada. A A confunde a gestão da mudança com as funções administrativas. A C está errada porque o PDCA tem quatro fases (inclui a ação corretiva) e não trata da consolidação cultural descrita.",
+   "f": "Teoria de gestão da mudança: modelo de três fases de Kurt Lewin (descongelamento, mudança e recongelamento)."
+  },
+  {
+   "id": "20261224-008",
+   "m": "dados",
+   "r": "LGPD: agentes de tratamento (controlador, operador e encarregado)",
+   "e": "Uma autarquia federal decidiu criar uma base de dados de contribuintes para cruzamento de informações e contratou uma empresa de tecnologia para hospedar e processar esses dados, estritamente conforme as instruções da autarquia. Além disso, a autarquia designou um servidor para atuar como canal de comunicação com os titulares dos dados e com a Autoridade Nacional de Proteção de Dados (ANPD). À luz da Lei 13.709/2018 (LGPD), assinale a afirmativa correta.",
+   "a": [
+    "A empresa contratada é a controladora, pois é ela quem executa efetivamente as operações de tratamento.",
+    "A autarquia é a controladora, a empresa contratada é a operadora e o servidor designado atua como encarregado.",
+    "O servidor designado é o operador, pois atua em nome do controlador perante a ANPD.",
+    "O encarregado e o operador são, segundo a LGPD, os agentes de tratamento.",
+    "Como a autarquia é pessoa jurídica de direito público, a LGPD não se aplica ao tratamento realizado pela empresa contratada."
+   ],
+   "c": 1,
+   "x": "A LGPD distingue os papéis pelo poder de decisão. Controlador é a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões sobre o tratamento: aqui, a autarquia, que decidiu criar a base e definiu sua finalidade. Operador é quem realiza o tratamento em nome do controlador: a empresa contratada, que segue as instruções recebidas. Encarregado é a pessoa indicada para atuar como canal de comunicação entre controlador, titulares e ANPD: o servidor designado. Logo, a B está correta. A A erra porque executar o tratamento não torna alguém controlador. A D erra porque agentes de tratamento são o controlador e o operador, e não o encarregado. A E erra porque a LGPD se aplica também ao Poder Público, com regras próprias nos arts. 23 a 32.",
+   "f": "Lei 13.709/2018 (LGPD), art. 5º, VI, VII, VIII e IX; arts. 23 a 32 (tratamento pelo Poder Público)."
+  },
+  {
+   "id": "20261224-009",
+   "m": "cont",
+   "r": "Ativo biológico (CPC 29): valor justo menos despesa de venda",
+   "e": "Em 1º/1/X1, uma empresa agropecuária adquiriu um lote de bezerros por R$ 200.000, que correspondia ao valor justo do lote nessa data. As despesas estimadas para vender o lote eram de R$ 10.000. Em 31/12/X1, o valor justo do lote era de R$ 260.000, e as despesas estimadas de venda continuavam em R$ 10.000. Desconsiderando nascimentos, mortes e quaisquer outros custos, e sabendo que o valor justo pode ser mensurado de forma confiável, o valor do ativo biológico no balanço de 31/12/X1 e o efeito líquido no resultado de X1 são, respectivamente:",
+   "a": [
+    "R$ 260.000 e ganho de R$ 60.000 no resultado.",
+    "R$ 200.000 e nenhum efeito no resultado, pois o ativo é mantido ao custo até a venda.",
+    "R$ 250.000 e ganho líquido de R$ 50.000 reconhecido em outros resultados abrangentes.",
+    "R$ 250.000 e ganho de R$ 60.000 no resultado.",
+    "R$ 250.000 e ganho líquido de R$ 50.000 no resultado."
+   ],
+   "c": 4,
+   "x": "Pelo CPC 29, o ativo biológico é mensurado, no reconhecimento inicial e em cada data de balanço, pelo valor justo menos a despesa de venda, e os ganhos e perdas dessa mensuração vão para o resultado do período. Na compra: 200.000 − 10.000 = 190.000, gerando perda de 10.000 já no reconhecimento inicial (pagou 200.000 por um ativo registrado a 190.000). Em 31/12: 260.000 − 10.000 = 250.000, ganho de 250.000 − 190.000 = 60.000. Efeito líquido: 60.000 − 10.000 = 50.000 de ganho no resultado, com ativo de 250.000. Logo, a E está correta. A A esquece de deduzir a despesa de venda. A B aplica custo histórico, o que só se admite quando o valor justo não pode ser mensurado com confiabilidade. A C erra o destino: a variação vai para o resultado, não para ORA. A D ignora a perda do reconhecimento inicial.",
+   "f": "CPC 29 (Ativo Biológico e Produto Agrícola): mensuração pelo valor justo menos a despesa de venda e reconhecimento dos ganhos e perdas no resultado do período."
+  },
+  {
+   "id": "20261224-010",
+   "m": "aud",
+   "r": "Consideração de leis e regulamentos (NBC TA 250)",
+   "e": "Na auditoria das demonstrações contábeis de uma indústria, o auditor independente avalia como deve tratar a conformidade da entidade com leis e regulamentos. De acordo com a NBC TA 250, assinale a afirmativa correta.",
+   "a": [
+    "O auditor é responsável por prevenir e detectar todos os casos de não conformidade com leis e regulamentos praticados pela entidade.",
+    "Para todas as leis e regulamentos aplicáveis à entidade, o auditor deve obter evidência de auditoria apropriada e suficiente de seu cumprimento.",
+    "Quanto às leis que têm efeito direto na determinação de valores e divulgações relevantes, como as tributárias, o auditor deve obter evidência apropriada e suficiente de seu cumprimento; quanto às demais, deve executar procedimentos específicos, como indagar a administração e inspecionar correspondências com autoridades reguladoras, para ajudar a identificar não conformidades.",
+    "Ao identificar suspeita de não conformidade, o auditor deve comunicá-la imediatamente às autoridades competentes, sem discuti-la previamente com a administração.",
+    "A norma só considera não conformidade os atos praticados pela própria administração, excluídos os atos de empregados que agem em nome da entidade."
+   ],
+   "c": 2,
+   "x": "A NBC TA 250 separa as leis em duas categorias. Para as que têm efeito direto e geralmente reconhecido sobre valores e divulgações relevantes (leis tributárias e previdenciárias, por exemplo), o auditor deve obter evidência apropriada e suficiente do cumprimento. Para as demais, que podem ter efeito relevante indireto (licenças, normas ambientais), ele executa procedimentos específicos, como indagações à administração e inspeção de correspondências com autoridades. Por isso a C está correta e a B, que estende a exigência a todas as leis, está errada. A A erra porque prevenir e detectar não conformidades é responsabilidade da administração e da governança. A D erra porque, havendo suspeita, o auditor em regra discute o assunto com a administração e, quando apropriado, com a governança. A E erra porque a não conformidade abrange atos da entidade, de sua governança, administração ou de outros que atuam em seu nome.",
+   "f": "NBC TA 250 – Consideração de Leis e Regulamentos na Auditoria de Demonstrações Contábeis."
+  },
+  {
+   "id": "20261224-011",
+   "m": "trib",
+   "r": "Responsabilidade por infrações: denúncia espontânea (art. 138 do CTN)",
+   "e": "A sociedade Beta deixou de recolher tributo federal e, antes de qualquer procedimento fiscal, procurou regularizar sua situação, invocando o benefício da denúncia espontânea. Considerando o CTN e a jurisprudência do Superior Tribunal de Justiça, assinale a afirmativa correta.",
+   "a": [
+    "A denúncia espontânea exclui a responsabilidade pela infração mesmo que o contribuinte apenas obtenha o parcelamento do débito, sem quitá-lo.",
+    "Considera-se espontânea a denúncia apresentada depois do início do procedimento de fiscalização, desde que antes da lavratura do auto de infração.",
+    "O benefício alcança o tributo sujeito a lançamento por homologação que foi regularmente declarado pelo contribuinte, mas pago a destempo.",
+    "A exclusão da responsabilidade exige que a confissão venha acompanhada do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade, quando o montante depender de apuração.",
+    "A denúncia espontânea afasta a multa punitiva, mas a multa de mora é sempre devida."
+   ],
+   "c": 3,
+   "x": "Pelo art. 138 do CTN, a responsabilidade é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante depender de apuração. É a D. A A está errada: para o STJ, o parcelamento não equivale ao pagamento exigido pelo art. 138, e o próprio CTN (art. 155-A, § 1º) diz que o parcelamento não exclui juros e multas. A B contraria o parágrafo único do art. 138: não é espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização relacionados com a infração. A C contraria a Súmula 360 do STJ: tributo declarado e pago fora do prazo não gera denúncia espontânea, porque a declaração já constituiu o crédito. A E erra porque, para o STJ, a denúncia espontânea afasta também a multa moratória.",
+   "f": "CTN, art. 138 e parágrafo único; art. 155-A, § 1º; Súmula 360 do STJ."
+  },
+  {
+   "id": "20261224-012",
+   "m": "prev",
+   "r": "Segurados: segurado facultativo",
+   "e": "Em atendimento ao público, um servidor precisou esclarecer dúvidas sobre o segurado facultativo do Regime Geral de Previdência Social (RGPS). Assinale a afirmativa correta.",
+   "a": [
+    "É vedada a filiação ao RGPS, na qualidade de segurado facultativo, de pessoa participante de regime próprio de previdência.",
+    "O síndico de condomínio remunerado pelo exercício da função pode filiar-se ao RGPS apenas como segurado facultativo.",
+    "O empregado que deseja aumentar a futura aposentadoria pode filiar-se também como facultativo no RGPS, em acréscimo à sua filiação obrigatória.",
+    "A filiação do segurado facultativo decorre automaticamente do exercício de atividade remunerada, independentemente de inscrição e de contribuição.",
+    "O segurado facultativo pode recolher contribuições relativas a competências anteriores à sua inscrição, sem limite temporal, para contar esse período."
+   ],
+   "c": 0,
+   "x": "A Constituição veda expressamente a filiação ao RGPS, como facultativo, de quem participa de regime próprio de previdência (art. 201, § 5º): a A está correta. Facultativo é quem, com a idade mínima exigida, se filia por vontade própria sem exercer atividade que o torne segurado obrigatório (por exemplo, quem cuida do lar sem renda própria ou o estudante). Por isso a C está errada: quem já é segurado obrigatório em razão do emprego não pode ser, ao mesmo tempo, facultativo no RGPS. A B erra porque o síndico remunerado (inclusive por isenção da taxa condominial) é contribuinte individual, segurado obrigatório; só o não remunerado pode ser facultativo. A D erra porque a filiação do facultativo depende de inscrição e do primeiro recolhimento em dia. A E erra porque essa filiação não retroage e não se admite pagamento de competências anteriores à inscrição.",
+   "f": "CF/1988, art. 201, § 5º; Lei 8.212/1991, arts. 12 e 14; Lei 8.213/1991, art. 13; Decreto 3.048/1999, art. 11."
+  },
+  {
+   "id": "20261224-013",
+   "m": "legt",
+   "r": "Processo administrativo fiscal: consulta (Decreto 70.235/1972)",
+   "e": "Uma empresa industrial tem dúvida sobre a interpretação da legislação de um tributo federal e pretende formular consulta à Receita Federal. Segundo as regras do Decreto 70.235/1972 sobre o processo de consulta, assinale a afirmativa correta.",
+   "a": [
+    "A apresentação da consulta suspende o prazo para recolhimento de tributo autolançado e para entrega de declaração de rendimentos.",
+    "Produz efeitos a consulta formulada por quem já estiver sob procedimento fiscal iniciado para apurar fatos relacionados com a matéria consultada.",
+    "Produz efeitos a consulta sobre fato definido como crime ou contravenção penal, desde que apresentada antes de qualquer procedimento fiscal.",
+    "Apenas o sujeito passivo pode formular consulta, sendo vedada a consulta por entidades representativas de categorias econômicas ou profissionais.",
+    "Não produz efeito a consulta quando o fato estiver disciplinado em ato normativo publicado antes de sua apresentação ou definido em disposição literal de lei."
+   ],
+   "c": 4,
+   "x": "O Decreto 70.235/1972 lista hipóteses em que a consulta não produz efeito, entre elas quando o fato já estiver disciplinado em ato normativo publicado antes da apresentação ou definido em disposição literal de lei: não há dúvida legítima a esclarecer. Por isso a E está correta. A A contraria a regra de que a consulta não suspende o prazo para recolhimento de tributo retido na fonte ou autolançado, nem para a entrega de declaração. A B e a C trazem duas outras hipóteses de ineficácia: consulta de quem está sob procedimento fiscal já iniciado sobre a matéria e consulta sobre fato definido como crime ou contravenção penal. A D erra porque, além do sujeito passivo, podem consultar os órgãos da administração pública e as entidades representativas de categorias econômicas ou profissionais.",
+   "f": "Decreto 70.235/1972, arts. 46, 49 e 52 (consulta)."
+  },
+  {
+   "id": "20261224-014",
+   "m": "ci",
+   "r": "Teorias do comércio: paradoxo de Leontief",
+   "e": "Em estudo empírico sobre o comércio dos Estados Unidos no pós-guerra, Wassily Leontief chegou a um resultado que ficou conhecido como paradoxo de Leontief. A respeito desse resultado, assinale a afirmativa correta.",
+   "a": [
+    "Leontief confirmou o modelo de Heckscher-Ohlin, ao constatar que os Estados Unidos, país abundante em capital, exportavam bens intensivos em capital.",
+    "Leontief verificou que as exportações norte-americanas eram, em média, menos intensivas em capital, em relação ao trabalho, do que os bens que competiam com as importações, resultado contrário ao previsto pelo modelo de Heckscher-Ohlin.",
+    "O paradoxo consiste na constatação de que um país com vantagem absoluta na produção de todos os bens não obtém ganhos com o comércio.",
+    "O paradoxo decorre do modelo ricardiano e mostra que diferenças na produtividade do trabalho não explicam o padrão de comércio.",
+    "Uma das explicações propostas para o paradoxo é que o trabalho norte-americano era pouco qualificado, o que tornava os Estados Unidos abundantes em mão de obra barata."
+   ],
+   "c": 1,
+   "x": "O modelo de Heckscher-Ohlin prevê que cada país exporta bens que usam intensivamente o fator em que é relativamente abundante. Como os Estados Unidos eram considerados abundantes em capital, deveriam exportar bens intensivos em capital. Leontief, porém, encontrou que a relação capital/trabalho das exportações era menor que a dos bens que competiam com as importações: é a B, correta, e a A está errada. A C confunde o paradoxo com a ideia de vantagem absoluta, e a D o atribui ao modelo ricardiano, que não trata de dotação de fatores. A E inverte uma das explicações mais citadas: o trabalho norte-americano era altamente qualificado (rico em capital humano), de modo que as exportações seriam intensivas em trabalho qualificado.",
+   "f": "Teoria do comércio internacional: modelo de Heckscher-Ohlin e o paradoxo de Leontief (teste empírico com matriz insumo-produto)."
+  },
+  {
+   "id": "20261224-015",
+   "m": "adu",
+   "r": "Regimes aduaneiros especiais: depósito alfandegado certificado",
+   "e": "Uma indústria brasileira vendeu equipamentos a uma empresa sediada no exterior, mediante contrato que prevê a entrega no território nacional, à ordem do adquirente. Os equipamentos serão depositados em recinto alfandegado e a indústria deseja que a operação seja considerada exportação, para todos os efeitos fiscais, creditícios e cambiais, já a partir do depósito, ainda que a mercadoria permaneça algum tempo no país. O regime aduaneiro especial adequado a essa situação é o",
+   "a": [
+    "drawback, na modalidade suspensão.",
+    "depósito afiançado.",
+    "depósito alfandegado certificado.",
+    "regime de exportação temporária.",
+    "regime de loja franca."
+   ],
+   "c": 2,
+   "x": "O depósito alfandegado certificado (DAC) permite considerar exportada, para todos os efeitos fiscais, creditícios e cambiais, a mercadoria nacional depositada em recinto alfandegado, vendida a pessoa sediada no exterior mediante contrato de entrega no território nacional e à ordem do adquirente. É exatamente o caso narrado: a C está correta. O drawback (A) desonera insumos importados ou adquiridos para emprego em produtos a exportar, não o produto final depositado. O depósito afiançado (B) permite estocar, com suspensão de tributos, materiais importados por empresas de transporte internacional para manutenção e reparo de seus veículos. A exportação temporária (D) pressupõe saída do país com retorno previsto, e a loja franca (E) serve à venda de mercadorias a viajantes em zona primária.",
+   "f": "Regulamento Aduaneiro (Decreto 6.759/2009), art. 493 (depósito alfandegado certificado), e disciplina dos demais regimes aduaneiros especiais."
+  }
+ ]
+}

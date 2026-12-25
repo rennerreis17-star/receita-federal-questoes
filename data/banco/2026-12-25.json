@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-25",
+ "titulo": "Questões do dia 25/12/2026",
+ "questoes": [
+  {
+   "id": "20261225-001",
+   "m": "port",
+   "r": "Crase: casos facultativos e proibidos",
+   "e": "Luísa, analista da Receita, revisava um ofício e queria identificar a frase em que o acento grave estivesse empregado corretamente e, ao mesmo tempo, pudesse ser suprimido sem violar a norma-padrão. Assinale a alternativa que atende a essas duas condições.",
+   "a": [
+    "O fiscal referiu-se à essa norma durante a reunião.",
+    "A sessão de julgamento começou às 14 horas.",
+    "O auditor entregou o relatório à sua chefe imediata.",
+    "Os contribuintes foram intimados a comparecer à delegacia.",
+    "O contribuinte ficou frente à frente com o fiscal responsável."
+   ],
+   "c": 2,
+   "x": "A crase é facultativa diante de pronome possessivo feminino no singular, porque o artigo antes do possessivo é opcional: “entregou o relatório à sua chefe” e “entregou o relatório a sua chefe” estão corretas. Por isso a C é a resposta. Na A, não se usa crase antes dos demonstrativos esse, essa, este, esta, pois eles não admitem artigo: o correto é “referiu-se a essa norma”. Na B, a crase é obrigatória na indicação de horas determinadas (“às 14 horas”). Na D, também é obrigatória: comparecer exige a preposição a e delegacia admite artigo (“vou à delegacia”). Na E, não há crase entre palavras repetidas: “frente a frente”, como “cara a cara”.",
+   "f": "Gramática normativa: crase facultativa antes de pronome possessivo feminino singular; crase proibida antes de pronome demonstrativo e entre palavras repetidas; crase obrigatória na indicação de horas."
+  },
+  {
+   "id": "20261225-002",
+   "m": "ingl",
+   "r": "Falsos cognatos: eventually, pretend e assist",
+   "e": "Read the text below and answer the question.\n\n“Taxpayers who keep filing late will eventually face heavier penalties. The agency does not pretend that the new filing system is perfect, but it expects officers to assist taxpayers in good faith while the rules are reviewed.”\n\nIn the text, the words “eventually”, “pretend” and “assist” mean, respectively:",
+   "a": [
+    "com o tempo (mais cedo ou mais tarde); alegar falsamente (fingir); ajudar.",
+    "ocasionalmente; pretender (ter a intenção de); assistir (ver).",
+    "com o tempo (mais cedo ou mais tarde); pretender (ter a intenção de); assistir (ver).",
+    "ocasionalmente; alegar falsamente (fingir); ajudar.",
+    "possivelmente; planejar; acompanhar como espectador."
+   ],
+   "c": 0,
+   "x": "As três palavras são falsos cognatos clássicos. “Eventually” não significa “eventualmente” (ocasionalmente), mas “com o tempo, no fim, mais cedo ou mais tarde”: quem continua atrasando a declaração acabará sofrendo multas maiores. “Pretend” significa “fingir, alegar falsamente”, e não “pretender” (que em inglês seria “intend”): a agência não finge que o sistema é perfeito. “Assist” significa “ajudar”, e não “assistir” no sentido de ver (que seria “watch” ou “attend”). Assim, a A é a correta. A B erra as três palavras; a C acerta só “eventually”; a D acerta “pretend” e “assist”, mas traduz “eventually” como “ocasionalmente”, que é justamente a armadilha do falso cognato.",
+   "f": "Vocabulário: falsos cognatos (eventually = finalmente, com o tempo; pretend = fingir; assist = ajudar)."
+  },
+  {
+   "id": "20261225-003",
+   "m": "rlm",
+   "r": "Combinatória: combinação com repetição",
+   "e": "Um setor da Receita vai adquirir 6 cadeiras, escolhidas entre 4 modelos disponíveis no catálogo. É permitido comprar várias cadeiras do mesmo modelo, e não é obrigatório comprar todos os modelos. Considerando que cadeiras do mesmo modelo são idênticas e que importa apenas quantas cadeiras de cada modelo serão compradas, o número de pedidos diferentes possíveis é:",
+   "a": [
+    "15",
+    "56",
+    "70",
+    "84",
+    "126"
+   ],
+   "c": 3,
+   "x": "Escolher 6 itens entre 4 tipos, com repetição e sem importar a ordem, é combinação com repetição: CR(n, p) = C(n + p − 1, p), com n = 4 tipos e p = 6 itens. Logo CR(4, 6) = C(9, 6) = C(9, 3) = (9 × 8 × 7)/(3 × 2 × 1) = 84. Outra forma de ver: é o número de soluções inteiras não negativas de x1 + x2 + x3 + x4 = 6, contadas pelo método de “bolinhas e barras” (6 bolinhas e 3 barras, C(9, 3) = 84). Por isso a D está correta. O valor 126 = C(9, 4) surge de quem troca o p pelo n no denominador; 15 = C(6, 4) ignora a repetição; 56 = C(8, 3) e 70 = C(8, 4) vêm de erro na soma n + p − 1.",
+   "f": "Análise combinatória: combinação com repetição, CR(n, p) = C(n + p − 1, p)."
+  },
+  {
+   "id": "20261225-004",
+   "m": "const",
+   "r": "Organização do Estado: bens da União e dos Estados (arts. 20 e 26)",
+   "e": "Em ação que discute a exploração de uma jazida localizada em área rural de um Estado, as partes divergem sobre a titularidade de diversos bens públicos. À luz da Constituição Federal, assinale a afirmativa correta.",
+   "a": [
+    "As terras devolutas, em qualquer hipótese, são bens da União.",
+    "Os recursos minerais, inclusive os do subsolo, são bens da União.",
+    "As águas subterrâneas são bens da União, ainda que não decorram de obras federais.",
+    "As ilhas fluviais e lacustres pertencem sempre à União, onde quer que se localizem.",
+    "As cavidades naturais subterrâneas e os sítios arqueológicos pertencem ao Município em cujo território se situem."
+   ],
+   "c": 1,
+   "x": "O art. 20, IX, da Constituição inclui entre os bens da União os recursos minerais, inclusive os do subsolo; por isso a B está correta (e o art. 176 separa a propriedade da jazida da propriedade do solo). A A está errada porque só são da União as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental (art. 20, II); as demais pertencem aos Estados (art. 26, IV). A C erra porque as águas superficiais ou subterrâneas são bens dos Estados, ressalvadas as decorrentes de obras da União (art. 26, I). A D erra porque só são da União as ilhas fluviais e lacustres nas zonas limítrofes com outros países (art. 20, IV); as demais são dos Estados (art. 26, III). A E erra porque cavidades naturais subterrâneas e sítios arqueológicos e pré-históricos são da União (art. 20, X).",
+   "f": "CF, art. 20, II, IV, IX e X; art. 26, I, III e IV."
+  },
+  {
+   "id": "20261225-005",
+   "m": "adm",
+   "r": "Atos administrativos: motivação e teoria dos motivos determinantes",
+   "e": "O dirigente de uma autarquia federal exonerou Carlos de um cargo em comissão. Embora não estivesse obrigado a justificar o ato, fez constar da portaria que a exoneração se devia à “extinção do cargo para contenção de despesas”. Duas semanas depois, nomeou outra pessoa para o mesmo cargo, que nunca chegou a ser extinto. Sobre a situação, assinale a afirmativa correta.",
+   "a": [
+    "O ato é válido, pois a exoneração de cargo em comissão é livre e dispensa motivação, de modo que o motivo declarado é irrelevante.",
+    "O ato só pode ser invalidado pelo Poder Judiciário, sendo vedado à própria Administração anulá-lo.",
+    "A Administração deve revogar o ato, pois o vício no motivo se resolve por juízo de conveniência e oportunidade.",
+    "O ato pode ser convalidado pela autoridade, pois o vício de motivo é defeito sanável.",
+    "Embora a motivação fosse dispensável, o motivo declarado vincula a validade do ato; comprovada sua falsidade, o ato é nulo."
+   ],
+   "c": 4,
+   "x": "Pela teoria dos motivos determinantes, quando a Administração declara o motivo de um ato, a validade do ato fica vinculada à existência e à veracidade desse motivo, mesmo que a lei dispensasse a motivação, como na exoneração ad nutum de cargo em comissão. Se o motivo é falso ou inexistente (o cargo não foi extinto e logo foi preenchido), o ato é nulo; por isso a E está correta. A A ignora justamente essa teoria. A B erra porque a Administração pode anular seus próprios atos ilegais pela autotutela (Súmula 473 do STF e art. 53 da Lei 9.784/1999). A C confunde revogação, que atinge ato válido por conveniência, com anulação, que atinge ato ilegal. A D erra porque o motivo falso não é vício sanável: a convalidação só alcança defeitos sanáveis, em regra de competência e de forma (art. 55 da Lei 9.784/1999).",
+   "f": "Teoria dos motivos determinantes; Lei 9.784/1999, arts. 50, 53 e 55; Súmula 473 do STF."
+  },
+  {
+   "id": "20261225-006",
+   "m": "eco",
+   "r": "LRF: despesa com pessoal e limite prudencial",
+   "e": "Um Município tem receita corrente líquida (RCL) de R$ 500 milhões. Ao final de um quadrimestre, a despesa total com pessoal do Poder Executivo municipal atingiu R$ 260 milhões. Considerando os limites da Lei de Responsabilidade Fiscal (LC 101/2000), assinale a afirmativa correta.",
+   "a": [
+    "Nenhuma restrição se aplica, pois a despesa ainda não ultrapassou o limite de 54% da RCL fixado para o Executivo municipal.",
+    "O Executivo deve eliminar o percentual excedente nos dois quadrimestres seguintes, sendo pelo menos um terço no primeiro.",
+    "Fica vedado o provimento de cargo público, a admissão ou a contratação de pessoal a qualquer título, ressalvada a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança.",
+    "Fica vedada inclusive a revisão geral anual da remuneração prevista no art. 37, X, da Constituição.",
+    "O Município fica imediatamente impedido de receber transferências voluntárias e de contratar operações de crédito."
+   ],
+   "c": 2,
+   "x": "Conta: 260/500 = 52% da RCL. O limite do Executivo municipal é 54% (art. 20, III, b); o limite prudencial é 95% desse limite: 0,95 × 54% = 51,3% (R$ 256,5 milhões). Como 52% está acima do prudencial e abaixo do máximo, aplicam-se as vedações do art. 22, parágrafo único, entre elas o provimento de cargo e a contratação de pessoal, ressalvada a reposição por aposentadoria ou falecimento nas áreas de educação, saúde e segurança (inciso IV). Por isso a C está correta. A A erra porque o prudencial já gera restrições antes do limite máximo. A B descreve a recondução do art. 23, que só se aplica quando o limite máximo é ultrapassado. A D erra porque o inciso I ressalva expressamente a revisão geral anual. A E descreve as sanções do art. 23, § 3º, que só incidem se o excesso sobre o limite máximo não for eliminado no prazo.",
+   "f": "LC 101/2000 (LRF), arts. 19, III, 20, III, b, 22, parágrafo único, e 23."
+  },
+  {
+   "id": "20261225-007",
+   "m": "agp",
+   "r": "Gestão de projetos: estrutura analítica do projeto (EAP)",
+   "e": "Paula foi designada gerente do projeto de implantação de um novo sistema de atendimento em uma unidade da Receita. Ao planejar o escopo, decidiu elaborar a estrutura analítica do projeto (EAP). Segundo as boas práticas de gerenciamento de projetos, a EAP é:",
+   "a": [
+    "a decomposição hierárquica do escopo total do trabalho a ser executado pela equipe para atingir os objetivos e criar as entregas, tendo no nível mais baixo os pacotes de trabalho.",
+    "a sequência de atividades com folga total igual a zero, que determina a menor duração possível do projeto.",
+    "o organograma que mostra a hierarquia funcional dos membros da equipe e suas linhas de autoridade.",
+    "a matriz que atribui a cada membro da equipe papéis de responsável, aprovador, consultado e informado em cada atividade.",
+    "o gráfico de barras que representa as atividades do projeto distribuídas ao longo do calendário."
+   ],
+   "c": 0,
+   "x": "A EAP (em inglês, WBS) é a decomposição hierárquica, orientada às entregas, de todo o escopo do projeto. Ela divide o trabalho em partes cada vez menores até chegar aos pacotes de trabalho, que podem ser estimados, atribuídos e controlados; com a declaração do escopo e o dicionário da EAP, forma a linha de base do escopo. Por isso a A está correta. A B descreve o caminho crítico, obtido no cronograma, não no escopo. A C descreve o organograma do projeto ou a estrutura organizacional, que trata de pessoas e não de entregas. A D descreve a matriz de responsabilidades (RACI). A E descreve o gráfico de Gantt. Note que a EAP não mostra sequência nem datas: ela diz o que será entregue, não quando.",
+   "f": "Guia PMBOK (PMI): gerenciamento do escopo, processo Criar a EAP; linha de base do escopo."
+  },
+  {
+   "id": "20261225-008",
+   "m": "dados",
+   "r": "Uso responsável de IA: viés de automação e supervisão humana",
+   "e": "Um órgão passou a usar um modelo de aprendizado de máquina que classifica declarações de contribuintes por risco. Meses depois, uma auditoria interna constatou que os servidores aceitavam quase todas as indicações do modelo sem análise própria, inclusive em casos com documentos que contrariavam claramente a classificação. O fenômeno descrito e uma medida adequada para mitigá-lo são, respectivamente:",
+   "a": [
+    "alucinação; aumentar a temperatura do modelo para gerar respostas mais variadas.",
+    "sobreajuste (overfitting); eliminar a revisão humana para não contaminar os resultados do modelo.",
+    "injeção de prompt; publicar os parâmetros do modelo para que qualquer pessoa possa auditá-lo.",
+    "viés de automação; garantir supervisão humana efetiva, com exigência de justificativa nas decisões, monitoramento do desempenho do modelo e possibilidade de revisão e contestação.",
+    "viés de confirmação do próprio modelo; treiná-lo com mais dados e dispensar a supervisão humana."
+   ],
+   "c": 3,
+   "x": "Viés de automação é a tendência humana de confiar em excesso em sistemas automatizados, aceitando suas saídas sem crítica mesmo diante de evidências contrárias. O problema está no uso, não no algoritmo em si, e a resposta é tornar a supervisão humana real: exigir que o servidor registre os fundamentos da decisão, monitorar erros do modelo, auditar amostras e permitir revisão e contestação pelo contribuinte (a LGPD, no art. 20, garante o direito de pedir revisão de decisões tomadas unicamente com base em tratamento automatizado). Por isso a D está correta. A A erra porque alucinação é a geração de conteúdo falso por modelos generativos, e aumentar a temperatura tende a piorá-la. A B erra porque sobreajuste é o modelo decorar os dados de treino, e retirar a revisão humana agravaria o problema descrito. A E erra ao propor dispensar a supervisão humana, que é justamente a salvaguarda necessária.",
+   "f": "Princípios de uso responsável de IA (supervisão humana, transparência e responsabilização); conceito de viés de automação; LGPD (Lei 13.709/2018), art. 20."
+  },
+  {
+   "id": "20261225-009",
+   "m": "cont",
+   "r": "Provisões (CPC 25): passivo contingente e ativo contingente",
+   "e": "Ao encerrar o exercício, a Cia. Alfa identificou os seguintes processos judiciais, todos com valores estimados de forma confiável: (I) ação trabalhista contra a companhia, com perda provável, de R$ 300 mil; (II) autuação tributária discutida em juízo, com perda possível, de R$ 800 mil; (III) ação movida pela companhia contra um fornecedor, com ganho provável, de R$ 500 mil; (IV) ação cível contra a companhia, com perda remota, de R$ 200 mil. De acordo com o CPC 25, a companhia deve:",
+   "a": [
+    "reconhecer provisão de R$ 1.100 mil (I e II), divulgar o ativo contingente de R$ 500 mil e não divulgar o processo IV.",
+    "reconhecer provisão de R$ 300 mil; divulgar em nota explicativa o passivo contingente de R$ 800 mil e o ativo contingente de R$ 500 mil; e não divulgar o processo IV.",
+    "reconhecer provisão de R$ 300 mil, reconhecer no balanço um ativo de R$ 500 mil e divulgar o passivo contingente de R$ 800 mil.",
+    "reconhecer provisão de R$ 300 mil e divulgar os passivos contingentes de R$ 800 mil e de R$ 200 mil, sem reconhecer nem divulgar o processo III.",
+    "reconhecer provisão de R$ 1.300 mil (I, II e IV), em respeito à prudência, e não divulgar o processo III."
+   ],
+   "c": 1,
+   "x": "Pelo CPC 25, provisão é reconhecida quando há obrigação presente, saída de recursos provável e estimativa confiável: só o processo I (R$ 300 mil). Perda possível (II) não gera provisão, mas é passivo contingente a ser divulgado em nota. Perda remota (IV) dispensa até a divulgação. Ativo contingente nunca é reconhecido no balanço enquanto a realização não for praticamente certa; quando a entrada é provável, como em III, ele é apenas divulgado. Por isso a B está correta. A A e a E provisionam perdas possíveis e remotas, o que a norma não admite. A C reconhece o ativo contingente, o que só seria possível com ganho praticamente certo (quando deixa de ser contingente). A D divulga a perda remota e omite o ativo contingente provável, que deve ser divulgado.",
+   "f": "CPC 25, itens 14, 27 a 35, 86 e 89."
+  },
+  {
+   "id": "20261225-010",
+   "m": "aud",
+   "r": "Evidências: confiabilidade da evidência de auditoria (NBC TA 500)",
+   "e": "Durante o planejamento dos testes de uma auditoria, a equipe discutiu critérios para avaliar a confiabilidade das evidências que seriam obtidas. Segundo a NBC TA 500, assinale a afirmativa correta.",
+   "a": [
+    "A evidência obtida por indagação sobre a aplicação de um controle é mais confiável que a obtida pela observação direta do auditor.",
+    "A efetividade dos controles internos da entidade é irrelevante para a confiabilidade da evidência gerada internamente.",
+    "Uma representação verbal posterior sobre o que foi decidido em reunião é mais confiável que a ata elaborada durante a própria reunião.",
+    "Cópias digitalizadas são mais confiáveis que os documentos originais, porque dificultam adulterações.",
+    "A evidência obtida de fonte independente, externa à entidade, tende a ser mais confiável que a gerada internamente, embora a confiabilidade dependa sempre das circunstâncias em que foi obtida."
+   ],
+   "c": 4,
+   "x": "A NBC TA 500 traz generalizações sobre confiabilidade, sempre sujeitas a exceções: a evidência é mais confiável quando obtida de fontes independentes externas à entidade; a gerada internamente é mais confiável quando os controles relacionados são efetivos; a obtida diretamente pelo auditor (observação) é mais confiável que a obtida indiretamente ou por inferência (indagação); a documental é mais confiável que a verbal (uma ata contemporânea supera uma representação verbal posterior); e os documentos originais são mais confiáveis que cópias ou digitalizações. Por isso a E está correta, inclusive ao ressalvar as circunstâncias. A A inverte a regra da observação versus indagação. A B contraria a norma, que liga a confiabilidade da evidência interna à efetividade dos controles. A C e a D invertem as regras sobre documentação e originais.",
+   "f": "NBC TA 500 (Evidência de Auditoria), item A31."
+  },
+  {
+   "id": "20261225-011",
+   "m": "trib",
+   "r": "Lançamento: mudança de critério jurídico (arts. 145, 146 e 149 do CTN)",
+   "e": "Em 2024, a autoridade fiscal lançou e notificou regularmente a empresa Beta, referente a fatos geradores de 2023, adotando determinado critério jurídico para classificar seus produtos. Em 2025, a administração passou a adotar outro critério, que resultaria em tributo maior, e pretende revisar o lançamento de 2024 para cobrar a diferença da própria Beta. Sobre a pretensão, assinale a afirmativa correta.",
+   "a": [
+    "A revisão é vedada, pois a modificação do critério jurídico só pode ser aplicada, em relação ao mesmo sujeito passivo, a fatos geradores ocorridos após a sua introdução.",
+    "A revisão é possível a qualquer tempo, pois a Fazenda pode corrigir erro de direito enquanto não consumada a prescrição.",
+    "A revisão é possível, pois a adoção de novo critério jurídico equivale a fato não conhecido por ocasião do lançamento anterior.",
+    "A revisão é possível, desde que realizada no prazo de cinco anos contados da notificação do lançamento original.",
+    "O lançamento regularmente notificado é imutável em qualquer hipótese, inclusive diante de impugnação do sujeito passivo."
+   ],
+   "c": 0,
+   "x": "O art. 146 do CTN protege a segurança jurídica: a modificação dos critérios jurídicos adotados pela autoridade no lançamento só vale, para o mesmo sujeito passivo, quanto a fatos geradores posteriores à sua introdução. Assim, a mudança de interpretação de 2025 não autoriza rever o lançamento de 2024; por isso a A está correta. A B erra porque a revisão de ofício só cabe nas hipóteses do art. 149 e enquanto não extinto o direito da Fazenda, e o erro de direito por mudança de critério não está entre elas. A C confunde erro de direito com erro de fato: o art. 149, VIII, trata de fato não conhecido ou não provado, não de nova interpretação. A E erra porque o art. 145 admite alteração do lançamento notificado por impugnação, recurso de ofício ou revisão de ofício nos casos do art. 149.",
+   "f": "CTN, arts. 145, 146 e 149, VIII e parágrafo único."
+  },
+  {
+   "id": "20261225-012",
+   "m": "prev",
+   "r": "Dependentes: classes e exclusão entre classes (art. 16 da Lei 8.213/1991)",
+   "e": "José, segurado do RGPS, faleceu deixando a esposa, com quem vivia, a mãe, que dependia economicamente dele e comprovou essa dependência, e um irmão de 17 anos, não emancipado, que também vivia às suas expensas. Sobre a pensão por morte, assinale a afirmativa correta.",
+   "a": [
+    "A pensão será rateada em partes iguais entre a esposa, a mãe e o irmão.",
+    "A esposa e a mãe dividirão a pensão, e o irmão será excluído por pertencer à terceira classe.",
+    "Apenas a esposa terá direito, pois a existência de dependente da primeira classe exclui os das classes seguintes, e a dependência econômica dela é presumida.",
+    "A mãe terá preferência sobre a esposa, por ter comprovado a dependência econômica.",
+    "A esposa também precisará comprovar a dependência econômica, assim como a mãe e o irmão, para concorrer à pensão."
+   ],
+   "c": 2,
+   "x": "O art. 16 da Lei 8.213/1991 divide os dependentes em três classes: I (cônjuge, companheiro e filho não emancipado menor de 21 anos ou inválido ou com deficiência intelectual, mental ou grave), II (pais) e III (irmão nas mesmas condições do filho). A existência de dependente de uma classe exclui do direito os das classes seguintes (§ 1º), e a dependência econômica da classe I é presumida, devendo ser comprovada nas demais (§ 4º). Como há esposa (classe I), só ela recebe; por isso a C está correta. A A e a B ignoram a exclusão entre classes: o rateio em partes iguais (art. 77) só ocorre entre dependentes habilitados da mesma classe. A D inverte a ordem de preferência, pois a comprovação de dependência não coloca os pais à frente da classe I. A E erra porque a dependência da esposa é presumida.",
+   "f": "Lei 8.213/1991, art. 16, I a III, §§ 1º e 4º, e art. 77."
+  },
+  {
+   "id": "20261225-013",
+   "m": "legt",
+   "r": "Simples Nacional: vedações do art. 3º, § 4º, da LC 123/2006",
+   "e": "Considere pessoas jurídicas com receita bruta anual dentro do limite das empresas de pequeno porte. De acordo com a LC 123/2006, pode, em tese, beneficiar-se do tratamento diferenciado da lei, inclusive do Simples Nacional, desde que não haja outro impedimento, a:",
+   "a": [
+    "sociedade constituída sob a forma de sociedade por ações.",
+    "sociedade cooperativa de consumo.",
+    "sociedade de cujo capital participe outra pessoa jurídica.",
+    "sociedade resultante de cisão de outra pessoa jurídica ocorrida em um dos cinco anos-calendário anteriores.",
+    "filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior."
+   ],
+   "c": 1,
+   "x": "O art. 3º, § 4º, da LC 123/2006 lista as pessoas jurídicas que não podem se beneficiar do tratamento diferenciado, mesmo com receita dentro do limite. Entre elas estão as constituídas sob a forma de cooperativas, salvo as de consumo (inciso VI): a exceção expressa torna a cooperativa de consumo admitida, e por isso a B está correta. As demais são vedações expressas: a sociedade por ações (inciso X); a sociedade de cujo capital participe outra pessoa jurídica (inciso I); a resultante ou remanescente de cisão ou outra forma de desmembramento ocorrida em um dos cinco anos-calendário anteriores (inciso IX); e a filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior (inciso II). A pegadinha está em lembrar que a vedação às cooperativas tem exceção.",
+   "f": "LC 123/2006, art. 3º, § 4º, I, II, VI, IX e X."
+  },
+  {
+   "id": "20261225-014",
+   "m": "ci",
+   "r": "GATT: cláusula de habilitação e exceções à nação mais favorecida",
+   "e": "Sobre a chamada cláusula de habilitação (enabling clause), adotada pelas partes contratantes do GATT, assinale a afirmativa correta.",
+   "a": [
+    "Exige que qualquer vantagem tarifária concedida por país desenvolvido a país em desenvolvimento seja estendida a todos os membros da OMC.",
+    "Autoriza acordos preferenciais apenas entre países desenvolvidos, como alternativa ao art. XXIV do GATT.",
+    "Corresponde ao princípio do tratamento nacional, que veda tratar o produto importado de forma menos favorável que o similar doméstico.",
+    "Foi criada pelos acordos de Marrakesh, em 1994, com vigência limitada a dez anos.",
+    "Permite, como exceção à cláusula da nação mais favorecida, tratamento tarifário preferencial a países em desenvolvimento, como no Sistema Geral de Preferências, e acordos preferenciais entre países em desenvolvimento."
+   ],
+   "c": 4,
+   "x": "A cláusula de habilitação é a decisão das partes contratantes do GATT de 1979, na Rodada Tóquio, sobre tratamento diferenciado e mais favorável aos países em desenvolvimento. Ela autoriza, como exceção permanente à nação mais favorecida (art. I do GATT), que países desenvolvidos concedam preferências tarifárias a países em desenvolvimento sem estendê-las aos demais (base do Sistema Geral de Preferências) e que países em desenvolvimento celebrem acordos preferenciais entre si. Por isso a E está correta. A A descreve o contrário: estender a todos é o que a cláusula dispensa. A B erra porque o beneficiário são os países em desenvolvimento. A C confunde a cláusula com o tratamento nacional (art. III). A D erra a origem (1979, não 1994) e não há prazo de vigência.",
+   "f": "GATT 1947, art. I; Decisão das Partes Contratantes de 28/11/1979 (Rodada Tóquio), sobre tratamento diferenciado e mais favorável aos países em desenvolvimento."
+  },
+  {
+   "id": "20261225-015",
+   "m": "adu",
+   "r": "Imposto de Exportação: base de cálculo e alíquotas",
+   "e": "Um exportador de minério consultou a Receita sobre o cálculo do Imposto de Exportação. De acordo com a legislação do imposto (Decreto-Lei 1.578/1977) e com a Constituição, assinale a afirmativa correta.",
+   "a": [
+    "A base de cálculo é o valor aduaneiro da mercadoria, em condição CIF, apurado conforme o Acordo de Valoração Aduaneira.",
+    "A majoração da alíquota pelo Poder Executivo deve observar a anterioridade nonagesimal.",
+    "Quando o preço do produto for de difícil apuração, o Auditor-Fiscal arbitrará a base de cálculo no próprio despacho, vedada a fixação de pauta de valor mínimo.",
+    "A alíquota é de 30%, facultado ao Poder Executivo reduzi-la ou aumentá-la para atender à política cambial e de comércio exterior, mas, em caso de elevação, ela não pode superar 150%.",
+    "A alíquota só pode ser alterada por lei ordinária, em razão do princípio da legalidade estrita."
+   ],
+   "c": 3,
+   "x": "O art. 3º do Decreto-Lei 1.578/1977 fixa a alíquota do Imposto de Exportação em 30%, permitindo ao Poder Executivo reduzi-la ou aumentá-la para atender aos objetivos das políticas cambial e de comércio exterior; em caso de elevação, ela não pode passar de cinco vezes esse percentual (5 × 30% = 150%). Por isso a D está correta. A A erra porque a base é o preço normal que o produto, ou seu similar, alcançaria ao tempo da exportação em venda em livre concorrência no mercado internacional (art. 2º), e não o valor aduaneiro CIF, que é próprio da importação. A B erra porque o IE é exceção às anterioridades anual e nonagesimal (CF, art. 150, § 1º). A C erra porque, nesse caso, o Poder Executivo, por ato da Camex, fixa critérios específicos ou pauta de valor mínimo. A E erra porque o art. 153, § 1º, da Constituição faculta ao Executivo alterar a alíquota, nos limites da lei.",
+   "f": "Decreto-Lei 1.578/1977, arts. 2º e 3º; CF, arts. 150, § 1º, e 153, § 1º; Regulamento Aduaneiro (Decreto 6.759/2009)."
+  }
+ ]
+}

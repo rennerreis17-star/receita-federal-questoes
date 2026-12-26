@@ -1,0 +1,246 @@
+{
+ "data": "2026-12-26",
+ "titulo": "Questões do dia 26/12/2026",
+ "questoes": [
+  {
+   "id": "20261226-001",
+   "m": "port",
+   "r": "Regência nominal",
+   "e": "Helena, analista da Receita, revisava notas técnicas e marcou as frases que tinham nomes (substantivos e adjetivos) acompanhados de complemento regido por preposição. Assinale a frase em que a regência nominal está de acordo com a norma-padrão.",
+   "a": [
+    "O auditor sempre teve aversão com reuniões que se estendem sem pauta definida.",
+    "A equipe manifestou preferência por auditorias presenciais do que por auditorias remotas.",
+    "A servidora manteve-se fiel aos princípios que regem a Administração Pública.",
+    "O novo sistema de declaração foi considerado compatível para os padrões internacionais.",
+    "O parecer foi elaborado em conformidade da legislação vigente à época dos fatos."
+   ],
+   "c": 2,
+   "x": "Regência nominal é a relação entre um nome e o complemento que ele exige, sempre por meio de preposição. O adjetivo “fiel” rege a preposição “a”: fiel a alguém, fiel a algo; por isso “fiel aos princípios” (a + os) está correto, e a C é a resposta. Na A, “aversão” rege “a” ou “por” (aversão a reuniões), não “com”. Na B, “preferência” pede “por” e a comparação se faz com “a”, nunca com “do que”: preferência por auditorias presenciais a auditorias remotas. Na D, o correto é “compatível com os padrões”. Na E, a locução é “em conformidade com a legislação” (ou “conforme a legislação”).",
+   "f": "Norma-padrão: regência nominal (fiel a; aversão a/por; preferência por... a; compatível com; em conformidade com)."
+  },
+  {
+   "id": "20261226-002",
+   "m": "ingl",
+   "r": "Vocabulário: formação de palavras (prefixos negativos)",
+   "e": "Read the text and answer the question.\n\n“The revenue agency has made it clear that the new reporting rules are not optional. Starting in March, the old paper forms will be considered invalid, and returns submitted on them will be rejected. Officials admitted that some online guides had been misleading, but they insisted that the electronic system is not unreliable, as critics claim.”\n\nThe prefix in “invalid” has the same meaning as the prefix in:",
+   "a": [
+    "unreliable.",
+    "income.",
+    "misleading.",
+    "inspection.",
+    "overestimate."
+   ],
+   "c": 0,
+   "x": "In “invalid”, the prefix in- means “not”: invalid = not valid. The prefix un- in “unreliable” has exactly the same negative meaning (not reliable), so A is the answer. In “income” and “inspection”, in- is not negative: it carries the idea of “into” (money that comes in; looking into something), a classic trap because the spelling is identical. In “misleading”, mis- means “wrongly, badly” (leading someone in the wrong direction), not simple negation. In “overestimate”, over- means “too much”. Em português: in- e un- negam; mis- indica erro; over- indica excesso.",
+   "f": "Formação de palavras em inglês: prefixos negativos (in-, un-) versus mis- (erro) e over- (excesso)."
+  },
+  {
+   "id": "20261226-003",
+   "m": "rlm",
+   "r": "Estatística: quartis, amplitude interquartil e outliers no boxplot",
+   "e": "Em um levantamento sobre o tempo, em minutos, gasto por contribuintes no preenchimento de uma declaração, obtiveram-se o primeiro quartil Q1 = 20 e o terceiro quartil Q3 = 32. Para identificar valores discrepantes (outliers), adotou-se o critério usual do diagrama de caixa: é discrepante o valor menor que Q1 − 1,5·AIQ ou maior que Q3 + 1,5·AIQ, em que AIQ é a amplitude interquartil. Assinale a afirmativa correta.",
+   "a": [
+    "A amplitude interquartil é igual a 52 minutos.",
+    "O limite inferior abaixo do qual um valor é discrepante é 8 minutos.",
+    "Um tempo de 49 minutos seria classificado como discrepante.",
+    "Um tempo de 52 minutos seria discrepante, mas um tempo de 3 minutos não seria.",
+    "Metade das observações é inferior a Q1."
+   ],
+   "c": 3,
+   "x": "A amplitude interquartil é a diferença entre os quartis: AIQ = Q3 − Q1 = 32 − 20 = 12 (a A somou os quartis, por isso está errada). Então 1,5·AIQ = 18. Limite inferior: 20 − 18 = 2; limite superior: 32 + 18 = 50. Logo 52 > 50 é discrepante e 3 > 2 não é, e a D está correta. A B errou ao subtrair apenas a AIQ (20 − 12 = 8), esquecendo o fator 1,5. A C está errada porque 49 está abaixo de 50. A E confunde Q1 com a mediana: abaixo de Q1 ficam cerca de 25% das observações; 50% ficam abaixo da mediana (Q2).",
+   "f": "Estatística descritiva: AIQ = Q3 − Q1; cercas do boxplot em Q1 − 1,5·AIQ e Q3 + 1,5·AIQ."
+  },
+  {
+   "id": "20261226-004",
+   "m": "const",
+   "r": "Orçamento: vedações orçamentárias (art. 167)",
+   "e": "Durante a análise da execução orçamentária de um ente federativo, Rafael, auditor, listou situações à luz das vedações previstas no art. 167 da Constituição Federal. Assinale a afirmativa correta.",
+   "a": [
+    "A abertura de crédito suplementar pode ser feita por decreto do Executivo, sem prévia autorização legislativa, desde que sejam indicados os recursos correspondentes.",
+    "Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.",
+    "O crédito extraordinário pode ser aberto para qualquer despesa relevante não prevista no orçamento, ainda que não seja urgente nem imprevisível.",
+    "Os créditos especiais têm vigência restrita ao exercício em que foram autorizados, mesmo quando o ato de autorização é promulgado em novembro.",
+    "É vedada a vinculação da receita de taxas e contribuições a órgão, fundo ou despesa, ressalvadas apenas as hipóteses expressas na Constituição."
+   ],
+   "c": 1,
+   "x": "A B reproduz o art. 167, § 1º: investimento plurianual só começa se estiver no PPA ou se houver lei que autorize sua inclusão, sob pena de crime de responsabilidade. A A está errada porque o art. 167, V, veda a abertura de crédito suplementar ou especial sem prévia autorização legislativa E sem indicação dos recursos: os dois requisitos são cumulativos (a autorização pode vir na própria LOA, mas é sempre legislativa). A C contraria o § 3º: o crédito extraordinário exige despesas imprevisíveis e urgentes, como guerra, comoção interna ou calamidade pública. A D ignora a exceção do § 2º: autorizado nos últimos quatro meses do exercício, o crédito especial pode ser reaberto, nos limites do saldo, no exercício seguinte. A E troca o objeto: o inciso IV veda a vinculação de receita de IMPOSTOS, não de taxas e contribuições.",
+   "f": "CF/1988, art. 167, IV e V, e §§ 1º, 2º e 3º."
+  },
+  {
+   "id": "20261226-005",
+   "m": "adm",
+   "r": "Lei 14.133/2021: modalidades de licitação (art. 28)",
+   "e": "Um órgão federal pretende escolher, mediante licitação, o melhor projeto arquitetônico para a nova sede de uma unidade de atendimento, pagando prêmio ao autor do trabalho vencedor. Ao orientar a equipe, Carla, servidora do setor de compras, deve afirmar, de acordo com a Lei 14.133/2021, que",
+   "a": [
+    "a modalidade adequada é a tomada de preços, mantida pela nova lei para contratações de valor intermediário.",
+    "deve ser adotado o pregão, modalidade que a lei permite para quaisquer obras e serviços de engenharia.",
+    "deve ser adotado o leilão, com julgamento pelo critério de menor preço.",
+    "a Administração pode, por regulamento próprio, combinar o concurso com o pregão para criar modalidade mais adequada ao caso.",
+    "a modalidade adequada é o concurso, destinado à escolha de trabalho técnico, científico ou artístico, com concessão de prêmio ou remuneração ao vencedor."
+   ],
+   "c": 4,
+   "x": "A Lei 14.133/2021 prevê cinco modalidades (art. 28): pregão, concorrência, concurso, leilão e diálogo competitivo. O concurso serve para escolher trabalho técnico, científico ou artístico, julgado por melhor técnica ou conteúdo artístico, com prêmio ou remuneração ao vencedor (art. 6º, XXXIX): é exatamente o caso do projeto arquitetônico, por isso a E. A A erra porque a tomada de preços e o convite não existem na nova lei. A B erra porque o pregão é para bens e serviços comuns e não se aplica a obras nem a serviços técnicos especializados de natureza predominantemente intelectual, salvo serviços comuns de engenharia. A C erra duas vezes: o leilão serve para alienar bens, e o critério é o maior lance. A D contraria o art. 28, § 2º, que proíbe criar outras modalidades ou combinar as existentes.",
+   "f": "Lei 14.133/2021, art. 6º (definições de concurso, leilão e pregão), art. 28 e § 2º, e art. 29, parágrafo único."
+  },
+  {
+   "id": "20261226-006",
+   "m": "eco",
+   "r": "Teoria da tributação: princípio do benefício, capacidade de pagamento e equidade",
+   "e": "Em um seminário sobre o desenho de sistemas tributários, foram feitas várias afirmações sobre os critérios de justiça na distribuição do ônus dos tributos. Assinale a afirmativa correta.",
+   "a": [
+    "Pelo princípio do benefício, cada indivíduo deve contribuir de acordo com sua capacidade de pagamento, medida pela renda, pelo consumo ou pelo patrimônio.",
+    "A equidade vertical exige que indivíduos com a mesma capacidade de pagamento suportem o mesmo ônus tributário.",
+    "A equidade vertical exige que contribuintes com maior capacidade de pagamento suportem ônus maior, e a progressividade das alíquotas é um dos instrumentos para alcançá-la.",
+    "O princípio do benefício é de fácil aplicação ao financiamento de bens públicos puros, como a defesa nacional, porque o benefício de cada cidadão é facilmente individualizável.",
+    "Um imposto é regressivo quando sua alíquota efetiva aumenta à medida que a renda do contribuinte aumenta."
+   ],
+   "c": 2,
+   "x": "O princípio da capacidade de pagamento se desdobra em equidade horizontal (iguais pagam igual) e equidade vertical (quem tem mais capacidade paga mais). A C descreve corretamente a equidade vertical; a progressividade, em que a alíquota efetiva cresce com a renda, é um meio típico de alcançá-la. A A troca os princípios: o princípio do benefício vincula a contribuição ao benefício recebido do Estado, não à capacidade de pagamento. A B define a equidade horizontal, não a vertical. A D erra porque nos bens públicos puros, não rivais e não excludentes, ninguém revela quanto se beneficia (problema do carona), o que dificulta muito o princípio do benefício. A E inverte o conceito: no imposto regressivo a alíquota efetiva cai quando a renda sobe.",
+   "f": "Teoria da tributação (Musgrave; Giambiagi e Além, Finanças Públicas): princípios do benefício e da capacidade de pagamento; equidade horizontal e vertical."
+  },
+  {
+   "id": "20261226-007",
+   "m": "agp",
+   "r": "Modelo burocrático: disfunções segundo Merton",
+   "e": "Em uma unidade de atendimento, um servidor recusa-se a receber um requerimento porque o contribuinte usou caneta azul, e não preta, como recomenda uma instrução interna antiga, ainda que o documento esteja legível e completo. Questionado, ele responde que “a regra é a regra”, mesmo reconhecendo que a recusa atrasa a solução do caso. À luz da obra de Robert Merton sobre a burocracia, o comportamento descrito ilustra",
+   "a": [
+    "a superconformidade às rotinas e a internalização das regras, que deixam de ser meios e passam a ser fins em si mesmas.",
+    "a profissionalização do funcionário, característica do tipo ideal weberiano que não se confunde com disfunção.",
+    "a ênfase em resultados típica da administração pública gerencial.",
+    "o patrimonialismo, marcado pela confusão entre o patrimônio público e o privado.",
+    "uma falha que, para Merton, decorre apenas da aplicação imperfeita do modelo e seria eliminada com o cumprimento mais rigoroso das normas."
+   ],
+   "c": 0,
+   "x": "Merton chamou de disfunções as consequências imprevistas do próprio modelo burocrático, entre elas a internalização das regras e o apego aos regulamentos, o excesso de formalismo, a superconformidade às rotinas, a resistência a mudanças e a dificuldade no atendimento ao cliente. No caso, a regra da cor da caneta virou um fim em si, mesmo prejudicando o objetivo do serviço: é a A. A B cita uma característica do tipo ideal, que não explica a recusa. A C está errada porque o modelo gerencial valoriza o resultado, que é justamente o que o servidor sacrifica. A D não se aplica, pois não há uso privado da coisa pública. A E inverte Merton: cobrar mais rigor nas regras tende a agravar a disfunção, que nasce da própria lógica burocrática.",
+   "f": "Robert K. Merton, disfunções da burocracia (Chiavenato, Introdução à Teoria Geral da Administração)."
+  },
+  {
+   "id": "20261226-008",
+   "m": "dados",
+   "r": "LGPD: bases legais para o tratamento de dados pessoais (art. 7º)",
+   "e": "A equipe de governança de dados de um órgão de administração tributária discute as hipóteses que autorizam o tratamento de dados pessoais segundo a Lei 13.709/2018 (LGPD). Assinale a afirmativa correta.",
+   "a": [
+    "O consentimento do titular é a única base legal que autoriza órgãos públicos a tratar dados pessoais de contribuintes.",
+    "O legítimo interesse do controlador pode fundamentar o tratamento de dados pessoais sensíveis, como os de saúde.",
+    "O consentimento, uma vez fornecido, não pode ser revogado enquanto durar a finalidade do tratamento.",
+    "O tratamento para proteção do crédito só é permitido quando houver consentimento expresso do titular.",
+    "O tratamento necessário ao cumprimento de obrigação legal ou regulatória pelo controlador independe de consentimento do titular, pois é base legal autônoma."
+   ],
+   "c": 4,
+   "x": "O art. 7º da LGPD lista bases legais independentes entre si. Basta uma para o tratamento ser lícito, e o consentimento é apenas uma delas. O cumprimento de obrigação legal ou regulatória pelo controlador (inciso II) dispensa o consentimento, por isso a E está correta. A A erra porque, além dessa base, a Administração conta com a execução de políticas públicas (inciso III). A B erra porque o art. 11, que trata dos dados sensíveis, não inclui o legítimo interesse entre suas hipóteses. A C contraria o art. 8º, § 5º: o consentimento pode ser revogado a qualquer momento, por manifestação expressa do titular. A D erra porque a proteção do crédito (inciso X) é base autônoma, que não depende de consentimento.",
+   "f": "Lei 13.709/2018 (LGPD), art. 7º, II, III e X; art. 8º, § 5º; art. 11."
+  },
+  {
+   "id": "20261226-009",
+   "m": "cont",
+   "r": "Instrumentos financeiros (CPC 48): custo amortizado e taxa efetiva",
+   "e": "Em 1º/1/X1, a Cia. Delta adquiriu, por R$ 95.000, um título de dívida com valor de face de R$ 100.000, vencimento em três anos e juros (cupom) de 8% ao ano sobre o valor de face, pagos em 31 de dezembro. O título foi classificado como ativo financeiro mensurado ao custo amortizado, e a taxa de juros efetiva da operação é de 10% ao ano. Desconsiderando custos de transação e perdas esperadas, a receita de juros de X1 e o saldo contábil do título em 31/12/X1, após o recebimento do cupom, são, respectivamente,",
+   "a": [
+    "R$ 8.000 e R$ 95.000.",
+    "R$ 9.500 e R$ 96.500.",
+    "R$ 9.500 e R$ 104.500.",
+    "R$ 8.000 e R$ 100.000.",
+    "R$ 10.000 e R$ 102.000."
+   ],
+   "c": 1,
+   "x": "No custo amortizado, a receita de juros é calculada pela taxa efetiva sobre o saldo contábil do início do período, e não pela taxa do cupom. Receita de X1 = 95.000 × 10% = R$ 9.500. O caixa recebido é o cupom: 100.000 × 8% = R$ 8.000. A diferença (9.500 − 8.000 = 1.500) é a amortização do deságio, que aumenta o saldo: 95.000 + 9.500 − 8.000 = R$ 96.500. Resposta: B. A A e a D reconhecem como receita só o cupom, ignorando o deságio. A C esquece de baixar o cupom recebido (95.000 + 9.500). A E aplica a taxa efetiva sobre o valor de face, e não sobre o custo amortizado. Até o vencimento, o saldo converge para os R$ 100.000 de face.",
+   "f": "CPC 48 (Instrumentos Financeiros): custo amortizado e método dos juros efetivos (Apêndice A, definições)."
+  },
+  {
+   "id": "20261226-010",
+   "m": "aud",
+   "r": "Concordância com os termos do trabalho de auditoria (NBC TA 210)",
+   "e": "Antes de aceitar uma nova auditoria das demonstrações contábeis de uma companhia, a firma em que Paulo trabalha analisa as exigências da NBC TA 210 sobre a aceitação do trabalho e a concordância com seus termos. Assinale a afirmativa correta.",
+   "a": [
+    "Os termos do trabalho podem ser acordados apenas verbalmente com a administração, sem necessidade de registro, desde que haja confiança entre as partes.",
+    "Se a administração impuser, nos termos propostos, limitação ao alcance que levaria o auditor a se abster de opinar, o auditor deve aceitar o trabalho e emitir relatório com abstenção de opinião.",
+    "A responsabilidade pela elaboração das demonstrações contábeis é repartida igualmente entre o auditor e a administração e deve constar assim na carta de contratação.",
+    "Entre as pré-condições para a auditoria estão a estrutura de relatório financeiro aceitável e a concordância da administração de que reconhece e entende sua responsabilidade pela elaboração das demonstrações, pelo controle interno necessário e por dar acesso às informações ao auditor.",
+    "Nas auditorias recorrentes, o auditor está proibido de reavaliar os termos do trabalho, que permanecem válidos enquanto durar o contrato."
+   ],
+   "c": 3,
+   "x": "A NBC TA 210 exige que o auditor confirme as pré-condições antes de aceitar o trabalho: a estrutura de relatório financeiro deve ser aceitável e a administração deve reconhecer sua responsabilidade pela elaboração das demonstrações, pelo controle interno necessário e por dar ao auditor acesso a informações e pessoas. Por isso a D. A A erra porque os termos devem constar de carta de contratação ou de outra forma adequada de acordo por escrito. A B erra porque, diante de limitação que levaria à abstenção, o auditor não deve aceitar o trabalho como auditoria, salvo se exigido por lei ou regulamento. A C erra porque elaborar as demonstrações é responsabilidade da administração; o auditor responde pela opinião. A E inverte a regra: nas auditorias recorrentes, o auditor avalia se é preciso revisar os termos.",
+   "f": "NBC TA 210 (R1): Concordância com os Termos do Trabalho de Auditoria (pré-condições, limitação imposta antes da aceitação, carta de contratação e auditorias recorrentes)."
+  },
+  {
+   "id": "20261226-011",
+   "m": "trib",
+   "r": "Extinção do crédito: consignação em pagamento (art. 164 do CTN)",
+   "e": "A empresa Alfa presta um serviço e recebe cobrança de ISS, sobre o mesmo fato gerador, de dois Municípios, cada um alegando ser o competente. Querendo pagar, mas sem saber a quem, a empresa consulta Marta, sua advogada. À luz do CTN, Marta deve informar que",
+   "a": [
+    "a empresa pode consignar judicialmente a importância e, julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em renda.",
+    "a consignação pode abranger, além do valor que a empresa se propõe pagar, outros débitos que ela não reconhece, para discuti-los no mesmo processo.",
+    "julgada improcedente a consignação, o crédito será cobrado sem juros de mora, porque o depósito demonstra a boa-fé do contribuinte.",
+    "a consignação em pagamento é modalidade de suspensão da exigibilidade do crédito tributário, prevista no art. 151 do CTN.",
+    "a exigência de tributo idêntico por mais de uma pessoa jurídica de direito público não autoriza a consignação, cabível apenas quando a autoridade se recusa a receber o pagamento."
+   ],
+   "c": 0,
+   "x": "O art. 164, III, do CTN autoriza a consignação judicial quando mais de uma pessoa jurídica de direito público exige tributo idêntico sobre o mesmo fato gerador, que é o caso. Pelo § 2º, julgada procedente, o pagamento se reputa efetuado e o valor é convertido em renda, por isso a A. A E está errada porque a recusa de recebimento (inciso I) é só uma das hipóteses. A B contraria o § 1º: a consignação só pode versar sobre o crédito que o consignante se propõe pagar. A C contraria o § 2º: julgada improcedente, no todo ou em parte, o crédito é cobrado com juros de mora, sem prejuízo das penalidades. A D confunde categorias: a consignação julgada procedente é forma de extinção (art. 156, VIII), não de suspensão.",
+   "f": "CTN, art. 164, I a III e §§ 1º e 2º; art. 156, VIII."
+  },
+  {
+   "id": "20261226-012",
+   "m": "prev",
+   "r": "Segurados: contribuinte individual (art. 12, V, da Lei 8.212/1991)",
+   "e": "Na análise de cadastros, Bruno, servidor da Receita Federal, precisa enquadrar corretamente cada pessoa nas categorias de segurado do Regime Geral de Previdência Social. Segundo a Lei 8.212/1991 e seu regulamento, é segurado obrigatório na categoria de contribuinte individual",
+   "a": [
+    "aquele que presta serviços de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial, por mais de dois dias por semana.",
+    "o brasileiro domiciliado e contratado no Brasil para trabalhar como empregado em sucursal de empresa nacional no exterior.",
+    "o síndico de condomínio eleito que não recebe nenhuma remuneração pelo exercício da função.",
+    "o ministro de confissão religiosa e o membro de instituto de vida consagrada, de congregação ou de ordem religiosa.",
+    "quem presta serviços de natureza urbana ou rural a diversas empresas, sem vínculo empregatício, com intermediação obrigatória do órgão gestor de mão de obra ou do sindicato."
+   ],
+   "c": 3,
+   "x": "O art. 12, V, “c”, da Lei 8.212/1991 inclui entre os contribuintes individuais o ministro de confissão religiosa e o membro de instituto de vida consagrada, de congregação ou de ordem religiosa: alternativa D. A A descreve o empregado doméstico (art. 12, II, e LC 150/2015). A B descreve um empregado (art. 12, I, “c”), porque há contrato de trabalho com empresa nacional. A C é pegadinha: o síndico só é contribuinte individual quando recebe remuneração (art. 12, V, “f”); sem remuneração, pode filiar-se apenas como facultativo, conforme o Regulamento da Previdência Social. A E descreve o trabalhador avulso (art. 12, VI), caracterizado pela intermediação obrigatória do OGMO ou do sindicato.",
+   "f": "Lei 8.212/1991, art. 12, I, “c”, II, V, “c” e “f”, e VI; Decreto 3.048/1999, art. 11 (segurado facultativo)."
+  },
+  {
+   "id": "20261226-013",
+   "m": "legt",
+   "r": "IRPF: ganho de capital na venda de imóvel residencial (art. 39 da Lei 11.196/2005)",
+   "e": "Sérgio, residente no Brasil, é proprietário de três imóveis residenciais. Ele vendeu um apartamento com ganho de capital e, 120 dias depois da celebração do contrato de venda, aplicou todo o valor recebido na compra de uma casa residencial em outra cidade do País. Sérgio nunca usou nenhum benefício fiscal relacionado à venda de imóveis. Sobre a tributação desse ganho de capital, assinale a afirmativa correta.",
+   "a": [
+    "O ganho é tributado, porque a isenção por reaplicação na compra de outro imóvel residencial só alcança quem possui um único imóvel.",
+    "O ganho é isento, porque o produto da venda foi aplicado na aquisição de imóvel residencial no País em até 180 dias contados da celebração do contrato; esse benefício pode ser usado uma vez a cada cinco anos.",
+    "O ganho é isento somente se a aquisição ocorrer em até 365 dias contados do recebimento da última parcela do preço.",
+    "O ganho é isento pela regra do único imóvel, que alcança alienações de até R$ 440.000, ainda que o contribuinte tenha vendido outro imóvel nos cinco anos anteriores.",
+    "Se Sérgio tivesse aplicado só parte do valor na nova casa, todo o ganho de capital seria tributado, sem proporcionalidade."
+   ],
+   "c": 1,
+   "x": "O art. 39 da Lei 11.196/2005 isenta o ganho de capital da pessoa física residente que vende imóvel residencial e aplica o produto da venda, em até 180 dias da celebração do contrato, na compra de imóvel residencial no País. A lei não exige que o vendedor tenha um único imóvel, e o § 5º limita o benefício a uma vez a cada cinco anos. Por isso a B. A A confunde essa isenção com a do único imóvel (art. 23 da Lei 9.250/1995). A C troca o prazo: são 180 dias, contados da celebração do contrato. A D omite um requisito do art. 23: além do limite de R$ 440.000, não pode ter havido outra alienação de imóvel nos cinco anos anteriores, e Sérgio, de todo modo, não tem imóvel único. A E contraria o § 2º: aplicação parcial gera tributação proporcional à parcela não aplicada.",
+   "f": "Lei 11.196/2005, art. 39, caput e §§ 2º e 5º; Lei 9.250/1995, art. 23."
+  },
+  {
+   "id": "20261226-014",
+   "m": "ci",
+   "r": "Câmbio: paridade do poder de compra (versões absoluta e relativa)",
+   "e": "A taxa de câmbio nominal está hoje em R$ 5,00 por dólar. Para o próximo ano, projeta-se inflação de 8% no Brasil e de 3% nos Estados Unidos. Considerando válida a versão relativa da paridade do poder de compra (PPC), assinale a afirmativa correta.",
+   "a": [
+    "A taxa de câmbio esperada seria de aproximadamente R$ 4,77 por dólar, com apreciação nominal do real.",
+    "Pela PPC, a taxa de câmbio nominal deve permanecer constante sempre que as inflações dos dois países forem positivas.",
+    "A taxa de câmbio real deveria variar exatamente na mesma proporção do diferencial de inflação entre os dois países.",
+    "A taxa de câmbio esperada seria de R$ 5,40 por dólar, pois apenas a inflação doméstica afeta a taxa de câmbio.",
+    "A taxa de câmbio esperada seria de aproximadamente R$ 5,24 por dólar, permanecendo constante a taxa de câmbio real."
+   ],
+   "c": 4,
+   "x": "Pela PPC relativa, a taxa nominal varia de modo a compensar o diferencial de inflação: E1 = E0 × (1 + π doméstica)/(1 + π externa) = 5,00 × 1,08/1,03 ≈ 5,00 × 1,0485 ≈ R$ 5,24. O real se deprecia cerca de 4,85% e a taxa de câmbio real (E × P*/P) fica constante, por isso a E. A A inverte o sentido: com inflação maior no Brasil, o real se deprecia, não se aprecia (4,77 ≈ 5,00 ÷ 1,0485). A B erra porque a taxa nominal só fica constante se as inflações forem iguais. A C confunde nominal com real: é a nominal que acompanha o diferencial; a real permanece estável. A D ignora a inflação externa (5,00 × 1,08).",
+   "f": "Teoria da paridade do poder de compra (Krugman e Obstfeld, Economia Internacional): PPC relativa, E1 = E0 × (1 + π)/(1 + π*)."
+  },
+  {
+   "id": "20261226-015",
+   "m": "adu",
+   "r": "Avaria e extravio de mercadoria: conceitos e responsabilidade pelo imposto",
+   "e": "Na descarga de um navio, a fiscalização constatou que faltavam volumes em relação ao manifesto de carga e que outros estavam com as embalagens danificadas. Para orientar a equipe, Lúcia, auditora-fiscal, resumiu as regras sobre avaria e extravio da legislação aduaneira. Assinale a afirmativa correta.",
+   "a": [
+    "Considera-se avaria apenas o prejuízo sofrido pela própria mercadoria, excluído o dano ao seu envoltório.",
+    "Pelo imposto relativo à mercadoria extraviada responde sempre o importador, ainda que o extravio ocorra enquanto a mercadoria está sob custódia do depositário.",
+    "Considera-se extravio toda e qualquer falta de mercadoria, ressalvados os casos de erro inequívoco ou comprovado de expedição.",
+    "A vistoria aduaneira serve apenas para constatar a avaria, sendo vedado, nesse procedimento, identificar o responsável pelo dano ou pelo extravio.",
+    "Constatado o extravio durante o transporte, o transportador fica dispensado do imposto e responde somente perante o importador, na esfera civil."
+   ],
+   "c": 2,
+   "x": "O Decreto-Lei 37/1966, art. 60, define para efeitos fiscais: dano ou avaria é qualquer prejuízo sofrido pela mercadoria OU por seu envoltório; extravio é toda e qualquer falta de mercadoria, ressalvados os casos de erro inequívoco ou comprovado de expedição. A C reproduz o segundo conceito. A A está errada porque o envoltório danificado também é avaria. A B e a E contrariam o art. 32 do mesmo decreto-lei: o transportador responde pelo imposto quando transporta mercadoria procedente do exterior ou sob controle aduaneiro, e o depositário responde pela mercadoria sob sua custódia. O importador não é responsável “sempre”, e o transportador não fica dispensado. A D erra porque a vistoria aduaneira serve justamente para verificar a avaria ou o extravio, identificar o responsável e apurar o crédito tributário.",
+   "f": "Decreto-Lei 37/1966, arts. 32 e 60; Regulamento Aduaneiro (Decreto 6.759/2009), disposições sobre vistoria aduaneira."
+  }
+ ]
+}
